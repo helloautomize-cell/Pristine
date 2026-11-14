@@ -1,0 +1,352 @@
+[
+  {
+    "source": "/pristinepoliklinic",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/pristinepoliklinic/",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/index",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/index/",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/home",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/home/",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/about-us",
+    "destination": "/dr-divya-sahai/",
+    "permanent": true
+  },
+  {
+    "source": "/about-us/",
+    "destination": "/dr-divya-sahai/",
+    "permanent": true
+  },
+  {
+    "source": "/contact-us",
+    "destination": "/contact/",
+    "permanent": true
+  },
+  {
+    "source": "/contact-us/",
+    "destination": "/contact/",
+    "permanent": true
+  },
+  {
+    "source": "/blog",
+    "destination": "/journal/",
+    "permanent": true
+  },
+  {
+    "source": "/blog/",
+    "destination": "/journal/",
+    "permanent": true
+  },
+  {
+    "source": "/gallery2",
+    "destination": "/contact/",
+    "permanent": true
+  },
+  {
+    "source": "/gallery2/",
+    "destination": "/contact/",
+    "permanent": true
+  },
+  {
+    "source": "/testimonials",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/testimonials/",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/injectable-fillers",
+    "destination": "/treatments/injectables/",
+    "permanent": true
+  },
+  {
+    "source": "/injectable-fillers/",
+    "destination": "/treatments/injectables/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-treatments",
+    "destination": "/treatments/laser/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-treatments/",
+    "destination": "/treatments/laser/",
+    "permanent": true
+  },
+  {
+    "source": "/hair-restoration",
+    "destination": "/treatments/hair-restoration/",
+    "permanent": true
+  },
+  {
+    "source": "/hair-restoration/",
+    "destination": "/treatments/hair-restoration/",
+    "permanent": true
+  },
+  {
+    "source": "/hydrafacial",
+    "destination": "/treatments/hydrating-medical-facial/",
+    "permanent": true
+  },
+  {
+    "source": "/hydrafacial/",
+    "destination": "/treatments/hydrating-medical-facial/",
+    "permanent": true
+  },
+  {
+    "source": "/anti-aging-facial",
+    "destination": "/treatments/anti-aging-facial/",
+    "permanent": true
+  },
+  {
+    "source": "/anti-aging-facial/",
+    "destination": "/treatments/anti-aging-facial/",
+    "permanent": true
+  },
+  {
+    "source": "/chemical-peels",
+    "destination": "/treatments/chemical-peels/",
+    "permanent": true
+  },
+  {
+    "source": "/chemical-peels/",
+    "destination": "/treatments/chemical-peels/",
+    "permanent": true
+  },
+  {
+    "source": "/hifu",
+    "destination": "/treatments/hifu-skin-tightening/",
+    "permanent": true
+  },
+  {
+    "source": "/hifu/",
+    "destination": "/treatments/hifu-skin-tightening/",
+    "permanent": true
+  },
+  {
+    "source": "/skin-rejuvenation",
+    "destination": "/treatments/skin-rejuvenation/",
+    "permanent": true
+  },
+  {
+    "source": "/skin-rejuvenation/",
+    "destination": "/treatments/skin-rejuvenation/",
+    "permanent": true
+  },
+  {
+    "source": "/acne-scar-reduction",
+    "destination": "/treatments/acne-scar-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/acne-scar-reduction/",
+    "destination": "/treatments/acne-scar-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/pigmentation-melasma-treatment",
+    "destination": "/treatments/pigmentation-melasma/",
+    "permanent": true
+  },
+  {
+    "source": "/pigmentation-melasma-treatment/",
+    "destination": "/treatments/pigmentation-melasma/",
+    "permanent": true
+  },
+  {
+    "source": "/dark-circles-reduction",
+    "destination": "/treatments/dark-circles-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/dark-circles-reduction/",
+    "destination": "/treatments/dark-circles-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/large-pores-minimization",
+    "destination": "/treatments/large-pores-minimisation/",
+    "permanent": true
+  },
+  {
+    "source": "/large-pores-minimization/",
+    "destination": "/treatments/large-pores-minimisation/",
+    "permanent": true
+  },
+  {
+    "source": "/dermal-fillers-for-volume-restoration",
+    "destination": "/treatments/dermal-fillers/",
+    "permanent": true
+  },
+  {
+    "source": "/dermal-fillers-for-volume-restoration/",
+    "destination": "/treatments/dermal-fillers/",
+    "permanent": true
+  },
+  {
+    "source": "/non-surgical-facelift",
+    "destination": "/treatments/non-surgical-facelift/",
+    "permanent": true
+  },
+  {
+    "source": "/non-surgical-facelift/",
+    "destination": "/treatments/non-surgical-facelift/",
+    "permanent": true
+  },
+  {
+    "source": "/botox-for-wrinkle-reduction",
+    "destination": "/treatments/anti-wrinkle-injections/",
+    "permanent": true
+  },
+  {
+    "source": "/botox-for-wrinkle-reduction/",
+    "destination": "/treatments/anti-wrinkle-injections/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-hair-removal",
+    "destination": "/treatments/laser-hair-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-hair-removal/",
+    "destination": "/treatments/laser-hair-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-pigmentation-reduction",
+    "destination": "/treatments/laser-pigmentation-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-pigmentation-reduction/",
+    "destination": "/treatments/laser-pigmentation-reduction/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-tattoo-removal",
+    "destination": "/treatments/laser-tattoo-removal/",
+    "permanent": true
+  },
+  {
+    "source": "/laser-tattoo-removal/",
+    "destination": "/treatments/laser-tattoo-removal/",
+    "permanent": true
+  },
+  {
+    "source": "/prp-gfc-therapy",
+    "destination": "/treatments/prp-gfc-therapy/",
+    "permanent": true
+  },
+  {
+    "source": "/prp-gfc-therapy/",
+    "destination": "/treatments/prp-gfc-therapy/",
+    "permanent": true
+  },
+  {
+    "source": "/advanced-regrowth",
+    "destination": "/treatments/advanced-hair-regrowth/",
+    "permanent": true
+  },
+  {
+    "source": "/advanced-regrowth/",
+    "destination": "/treatments/advanced-hair-regrowth/",
+    "permanent": true
+  },
+  {
+    "source": "/11-aug",
+    "destination": "/journal/why-hair-falls-and-what-can-help/",
+    "permanent": true
+  },
+  {
+    "source": "/11-aug/",
+    "destination": "/journal/why-hair-falls-and-what-can-help/",
+    "permanent": true
+  },
+  {
+    "source": "/4-march",
+    "destination": "/journal/laser-hair-reduction-packages-explained/",
+    "permanent": true
+  },
+  {
+    "source": "/4-march/",
+    "destination": "/journal/laser-hair-reduction-packages-explained/",
+    "permanent": true
+  },
+  {
+    "source": "/13-aug",
+    "destination": "/journal/what-causes-pigmentation/",
+    "permanent": true
+  },
+  {
+    "source": "/13-aug/",
+    "destination": "/journal/what-causes-pigmentation/",
+    "permanent": true
+  },
+  {
+    "source": "/13-aug2",
+    "destination": "/journal/ageing-well-practical-advice/",
+    "permanent": true
+  },
+  {
+    "source": "/13-aug2/",
+    "destination": "/journal/ageing-well-practical-advice/",
+    "permanent": true
+  },
+  {
+    "source": "/14-aug",
+    "destination": "/journal/medical-facials-questions-answered/",
+    "permanent": true
+  },
+  {
+    "source": "/14-aug/",
+    "destination": "/journal/medical-facials-questions-answered/",
+    "permanent": true
+  },
+  {
+    "source": "/botox-treatment-jaipur",
+    "destination": "/journal/anti-wrinkle-injections-before-your-first-session/",
+    "permanent": true
+  },
+  {
+    "source": "/botox-treatment-jaipur/",
+    "destination": "/journal/anti-wrinkle-injections-before-your-first-session/",
+    "permanent": true
+  },
+  {
+    "source": "/14-aug2",
+    "destination": "/journal/how-to-choose-a-skin-clinic-in-jaipur/",
+    "permanent": true
+  },
+  {
+    "source": "/14-aug2/",
+    "destination": "/journal/how-to-choose-a-skin-clinic-in-jaipur/",
+    "permanent": true
+  }
+]

@@ -1,0 +1,18 @@
+audited 86 FAQ answers
+over 90 words: 0
+weak first sentence: 15
+  - faq.md: "Will I see Dr. Divya herself?" opens with 'Yes.'
+  - faq.md: "Do you see men too?" opens with 'Yes.'
+  - acne-scar-reduction.md: "Is it suitable for teenagers?" opens with 'Yes.'
+  - anti-aging-facial.md: "Can I combine it with other treatments?" opens with 'Yes.'
+  - anti-wrinkle-injections.md: "Is it the same as filler?" opens with 'No.'
+  - hifu-skin-tightening.md: "Is it a facelift?" opens with 'No.'
+  - hydrating-medical-facial.md: "Can I have it before my wedding?" opens with 'Yes.'
+  - large-pores-minimisation.md: "Can pores be closed?" opens with 'No.'
+  - large-pores-minimisation.md: "Is it suitable for men?" opens with 'Yes.'
+  - laser-hair-reduction.md: "Can I wax or thread between sessions?" opens with 'No.'
+  - laser-hair-reduction.md: "Can men have it?" opens with 'Yes.'
+  - laser-tattoo-removal.md: "Can I lighten it for a cover-up?" opens with 'Yes.'
+  - non-surgical-facelift.md: "Is it as good as surgery?" opens with 'No.'
+  - non-surgical-facelift.md: "Can I do it in stages?" opens with 'Yes.'
+  - pigmentation-melasma.md: "Is laser the fastest option?" opens with 'Not always.'

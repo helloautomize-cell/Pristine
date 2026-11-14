@@ -1,0 +1,61 @@
+import type { MetadataRoute } from "next";
+import { env } from "@/lib/env";
+import {
+  getArticles,
+  getDoctor,
+  getHome,
+  getHubs,
+  getLegals,
+  getTreatments,
+} from "@/lib/content";
+
+const abs = (p: string) => `${env.SITE_URL}${p}`;
+
+/**
+ * XML sitemap (docs/04 §8). Only indexable routes; no /thank-you/, no
+ * /styleguide/. lastModified comes from real content dates
+ * (lastReviewed / dateModified / lastUpdated), never build time.
+ * Empty while SITE_INDEXABLE is false.
+ */
+export default function sitemap(): MetadataRoute.Sitemap {
+  if (!env.SITE_INDEXABLE) return [];
+
+  const out: MetadataRoute.Sitemap = [];
+  const add = (
+    path: string,
+    lastModified?: string,
+    images?: string[],
+  ) => {
+    out.push({
+      url: abs(path),
+      ...(lastModified ? { lastModified } : {}),
+      ...(images?.length ? { images: images.map(abs) } : {}),
+    });
+  };
+
+  const home = getHome().data;
+  const doctor = getDoctor().data;
+  add("/", home.lastReviewed, [
+    "/images/doctor/dr-divya-sahai-hero.jpg",
+    "/images/clinic/clinic-front.jpg",
+  ]);
+  add("/dr-divya-sahai/", doctor.lastReviewed, [
+    "/images/doctor/dr-divya-sahai-portrait.jpg",
+  ]);
+
+  add("/treatments/");
+  for (const h of getHubs().data.hubs) add(`/treatments/${h.slug}/`);
+  for (const t of getTreatments()) {
+    add(`/treatments/${t.data.slug}/`, t.data.lastReviewed, [t.data.image]);
+  }
+
+  add("/contact/");
+  add("/faq/");
+  add("/journal/");
+  for (const a of getArticles()) {
+    add(`/journal/${a.data.slug}/`, a.data.dateModified, [a.data.image]);
+  }
+  for (const l of getLegals()) add(`/${l.data.slug}/`, l.data.lastUpdated);
+
+  return out;
+}

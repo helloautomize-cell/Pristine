@@ -1,0 +1,282 @@
+
+===== PHASE 6 QA: 280/280 passed =====
+PASS  journal: 200
+PASS  journal: one h1
+PASS  journal: noindex
+PASS  journal: feat card
+PASS  journal: featured is newest (medical-facials-questions-answered)
+PASS  journal: 6 grid category chips + All  (7)
+PASS  journal: grid has 6 posts  (6)
+PASS  journal: no nested anchors
+PASS  journal: sorted newest-first, [CONFIRM] last  (medical-facials-questions-answered,ageing-well-practical-advice,what-causes-pigmentation,laser-hair-reduction-packages-explained,why-hair-falls-and-what-can-help,anti-wrinkle-injections-before-your-first-session,how-to-choose-a-skin-clinic-in-jaipur)
+PASS  journal/ageing-well-practical-advice: 200
+PASS  journal/ageing-well-practical-advice: one h1
+PASS  journal/ageing-well-practical-advice: rprog
+PASS  journal/ageing-well-practical-advice: toc links
+PASS  journal/ageing-well-practical-advice: in-brief
+PASS  journal/ageing-well-practical-advice: pull quote
+PASS  journal/ageing-well-practical-advice: reviewer box
+PASS  journal/ageing-well-practical-advice: byline
+PASS  journal/ageing-well-practical-advice: keep reading
+PASS  journal/ageing-well-practical-advice: related treatments
+PASS  journal/ageing-well-practical-advice: body link /treatments/ -> 200  (200)
+PASS  journal/anti-wrinkle-injections-before-your-first-session: 200
+PASS  journal/anti-wrinkle-injections-before-your-first-session: one h1
+PASS  journal/anti-wrinkle-injections-before-your-first-session: rprog
+PASS  journal/anti-wrinkle-injections-before-your-first-session: toc links
+PASS  journal/anti-wrinkle-injections-before-your-first-session: in-brief
+PASS  journal/anti-wrinkle-injections-before-your-first-session: pull quote
+PASS  journal/anti-wrinkle-injections-before-your-first-session: reviewer box
+PASS  journal/anti-wrinkle-injections-before-your-first-session: byline
+PASS  journal/anti-wrinkle-injections-before-your-first-session: keep reading
+PASS  journal/anti-wrinkle-injections-before-your-first-session: related treatments
+PASS  journal/anti-wrinkle-injections-before-your-first-session: body link /treatments/anti-wrinkle-injections/ -> 200  (200)
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: 200
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: one h1
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: rprog
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: toc links
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: in-brief
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: pull quote
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: reviewer box
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: byline
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: keep reading
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: related treatments
+PASS  journal/how-to-choose-a-skin-clinic-in-jaipur: body link /dr-divya-sahai/ -> 200  (200)
+PASS  journal/laser-hair-reduction-packages-explained: 200
+PASS  journal/laser-hair-reduction-packages-explained: one h1
+PASS  journal/laser-hair-reduction-packages-explained: rprog
+PASS  journal/laser-hair-reduction-packages-explained: toc links
+PASS  journal/laser-hair-reduction-packages-explained: in-brief
+PASS  journal/laser-hair-reduction-packages-explained: pull quote
+PASS  journal/laser-hair-reduction-packages-explained: reviewer box
+PASS  journal/laser-hair-reduction-packages-explained: byline
+PASS  journal/laser-hair-reduction-packages-explained: keep reading
+PASS  journal/laser-hair-reduction-packages-explained: related treatments
+PASS  journal/laser-hair-reduction-packages-explained: body link /treatments/laser-hair-reduction/ -> 200  (200)
+PASS  journal/medical-facials-questions-answered: 200
+PASS  journal/medical-facials-questions-answered: one h1
+PASS  journal/medical-facials-questions-answered: rprog
+PASS  journal/medical-facials-questions-answered: toc links
+PASS  journal/medical-facials-questions-answered: in-brief
+PASS  journal/medical-facials-questions-answered: pull quote
+PASS  journal/medical-facials-questions-answered: reviewer box
+PASS  journal/medical-facials-questions-answered: byline
+PASS  journal/medical-facials-questions-answered: keep reading
+PASS  journal/medical-facials-questions-answered: related treatments
+PASS  journal/medical-facials-questions-answered: body link /treatments/hydrating-medical-facial/ -> 200  (200)
+PASS  journal/what-causes-pigmentation: 200
+PASS  journal/what-causes-pigmentation: one h1
+PASS  journal/what-causes-pigmentation: rprog
+PASS  journal/what-causes-pigmentation: toc links
+PASS  journal/what-causes-pigmentation: in-brief
+PASS  journal/what-causes-pigmentation: pull quote
+PASS  journal/what-causes-pigmentation: reviewer box
+PASS  journal/what-causes-pigmentation: byline
+PASS  journal/what-causes-pigmentation: keep reading
+PASS  journal/what-causes-pigmentation: related treatments
+PASS  journal/what-causes-pigmentation: body link /treatments/pigmentation-melasma/ -> 200  (200)
+PASS  journal/why-hair-falls-and-what-can-help: 200
+PASS  journal/why-hair-falls-and-what-can-help: one h1
+PASS  journal/why-hair-falls-and-what-can-help: rprog
+PASS  journal/why-hair-falls-and-what-can-help: toc links
+PASS  journal/why-hair-falls-and-what-can-help: in-brief
+PASS  journal/why-hair-falls-and-what-can-help: pull quote
+PASS  journal/why-hair-falls-and-what-can-help: reviewer box
+PASS  journal/why-hair-falls-and-what-can-help: byline
+PASS  journal/why-hair-falls-and-what-can-help: keep reading
+PASS  journal/why-hair-falls-and-what-can-help: related treatments
+PASS  journal/why-hair-falls-and-what-can-help: body link /treatments/#hair -> 200  (200)
+PASS  accessibility: 200
+PASS  accessibility: one h1
+PASS  accessibility: rprog
+PASS  accessibility: toc links
+PASS  accessibility: last updated
+PASS  accessibility: contact box
+PASS  accessibility: draft callout hidden in prod
+PASS  accessibility: toc ids exist
+PASS  appointments-and-refunds: 200
+PASS  appointments-and-refunds: one h1
+PASS  appointments-and-refunds: rprog
+PASS  appointments-and-refunds: toc links
+PASS  appointments-and-refunds: last updated
+PASS  appointments-and-refunds: contact box
+PASS  appointments-and-refunds: draft callout hidden in prod
+PASS  appointments-and-refunds: toc ids exist
+PASS  editorial-policy: 200
+PASS  editorial-policy: one h1
+PASS  editorial-policy: rprog
+PASS  editorial-policy: toc links
+PASS  editorial-policy: last updated
+PASS  editorial-policy: contact box
+PASS  editorial-policy: draft callout hidden in prod
+PASS  editorial-policy: toc ids exist
+PASS  medical-disclaimer: 200
+PASS  medical-disclaimer: one h1
+PASS  medical-disclaimer: rprog
+PASS  medical-disclaimer: toc links
+PASS  medical-disclaimer: last updated
+PASS  medical-disclaimer: contact box
+PASS  medical-disclaimer: draft callout hidden in prod
+PASS  medical-disclaimer: toc ids exist
+PASS  patient-rights: 200
+PASS  patient-rights: one h1
+PASS  patient-rights: rprog
+PASS  patient-rights: toc links
+PASS  patient-rights: last updated
+PASS  patient-rights: contact box
+PASS  patient-rights: draft callout hidden in prod
+PASS  patient-rights: toc ids exist
+PASS  privacy-policy: 200
+PASS  privacy-policy: one h1
+PASS  privacy-policy: rprog
+PASS  privacy-policy: toc links
+PASS  privacy-policy: last updated
+PASS  privacy-policy: contact box
+PASS  privacy-policy: draft callout hidden in prod
+PASS  privacy-policy: toc ids exist
+PASS  terms-of-use: 200
+PASS  terms-of-use: one h1
+PASS  terms-of-use: rprog
+PASS  terms-of-use: toc links
+PASS  terms-of-use: last updated
+PASS  terms-of-use: contact box
+PASS  terms-of-use: draft callout hidden in prod
+PASS  terms-of-use: toc ids exist
+PASS  h1=1 journal  (1)
+PASS  no nested interactives journal
+PASS  no h-overflow journal
+PASS  h1=1 journal/ageing-well-practical-advice  (1)
+PASS  no nested interactives journal/ageing-well-practical-advice
+PASS  no h-overflow journal/ageing-well-practical-advice
+PASS  toc anchors resolve journal/ageing-well-practical-advice
+PASS  rprog present journal/ageing-well-practical-advice
+PASS  toc click scrolls journal/ageing-well-practical-advice
+PASS  rprog advances journal/ageing-well-practical-advice  (scaleX(0.372229) -> scaleX(1))
+PASS  h1=1 journal/anti-wrinkle-injections-before-your-first-session  (1)
+PASS  no nested interactives journal/anti-wrinkle-injections-before-your-first-session
+PASS  no h-overflow journal/anti-wrinkle-injections-before-your-first-session
+PASS  toc anchors resolve journal/anti-wrinkle-injections-before-your-first-session
+PASS  rprog present journal/anti-wrinkle-injections-before-your-first-session
+PASS  toc click scrolls journal/anti-wrinkle-injections-before-your-first-session
+PASS  rprog advances journal/anti-wrinkle-injections-before-your-first-session  (scaleX(0.37384) -> scaleX(1))
+PASS  h1=1 journal/how-to-choose-a-skin-clinic-in-jaipur  (1)
+PASS  no nested interactives journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  no h-overflow journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  toc anchors resolve journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  rprog present journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  toc click scrolls journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  rprog advances journal/how-to-choose-a-skin-clinic-in-jaipur  (scaleX(0.385985) -> scaleX(1))
+PASS  h1=1 journal/laser-hair-reduction-packages-explained  (1)
+PASS  no nested interactives journal/laser-hair-reduction-packages-explained
+PASS  no h-overflow journal/laser-hair-reduction-packages-explained
+PASS  toc anchors resolve journal/laser-hair-reduction-packages-explained
+PASS  rprog present journal/laser-hair-reduction-packages-explained
+PASS  toc click scrolls journal/laser-hair-reduction-packages-explained
+PASS  rprog advances journal/laser-hair-reduction-packages-explained  (scaleX(0.362867) -> scaleX(1))
+PASS  h1=1 journal/medical-facials-questions-answered  (1)
+PASS  no nested interactives journal/medical-facials-questions-answered
+PASS  no h-overflow journal/medical-facials-questions-answered
+PASS  toc anchors resolve journal/medical-facials-questions-answered
+PASS  rprog present journal/medical-facials-questions-answered
+PASS  toc click scrolls journal/medical-facials-questions-answered
+PASS  rprog advances journal/medical-facials-questions-answered  (scaleX(0.398548) -> scaleX(1))
+PASS  h1=1 journal/what-causes-pigmentation  (1)
+PASS  no nested interactives journal/what-causes-pigmentation
+PASS  no h-overflow journal/what-causes-pigmentation
+PASS  toc anchors resolve journal/what-causes-pigmentation
+PASS  rprog present journal/what-causes-pigmentation
+PASS  toc click scrolls journal/what-causes-pigmentation
+PASS  rprog advances journal/what-causes-pigmentation  (scaleX(0.298704) -> scaleX(1))
+PASS  h1=1 journal/why-hair-falls-and-what-can-help  (1)
+PASS  no nested interactives journal/why-hair-falls-and-what-can-help
+PASS  no h-overflow journal/why-hair-falls-and-what-can-help
+PASS  toc anchors resolve journal/why-hair-falls-and-what-can-help
+PASS  rprog present journal/why-hair-falls-and-what-can-help
+PASS  toc click scrolls journal/why-hair-falls-and-what-can-help
+PASS  rprog advances journal/why-hair-falls-and-what-can-help  (scaleX(0.247555) -> scaleX(1))
+PASS  h1=1 accessibility  (1)
+PASS  no nested interactives accessibility
+PASS  no h-overflow accessibility
+PASS  toc anchors resolve accessibility
+PASS  rprog present accessibility
+PASS  toc click scrolls accessibility
+PASS  rprog advances accessibility  (scaleX(0.318138) -> scaleX(1))
+PASS  h1=1 appointments-and-refunds  (1)
+PASS  no nested interactives appointments-and-refunds
+PASS  no h-overflow appointments-and-refunds
+PASS  toc anchors resolve appointments-and-refunds
+PASS  rprog present appointments-and-refunds
+PASS  toc click scrolls appointments-and-refunds
+PASS  rprog advances appointments-and-refunds  (scaleX(0.221328) -> scaleX(1))
+PASS  h1=1 editorial-policy  (1)
+PASS  no nested interactives editorial-policy
+PASS  no h-overflow editorial-policy
+PASS  toc anchors resolve editorial-policy
+PASS  rprog present editorial-policy
+PASS  toc click scrolls editorial-policy
+PASS  rprog advances editorial-policy  (scaleX(0.241854) -> scaleX(1))
+PASS  h1=1 medical-disclaimer  (1)
+PASS  no nested interactives medical-disclaimer
+PASS  no h-overflow medical-disclaimer
+PASS  toc anchors resolve medical-disclaimer
+PASS  rprog present medical-disclaimer
+PASS  toc click scrolls medical-disclaimer
+PASS  rprog advances medical-disclaimer  (scaleX(0.30166) -> scaleX(1))
+PASS  h1=1 patient-rights  (1)
+PASS  no nested interactives patient-rights
+PASS  no h-overflow patient-rights
+PASS  toc anchors resolve patient-rights
+PASS  rprog present patient-rights
+PASS  toc click scrolls patient-rights
+PASS  rprog advances patient-rights  (scaleX(0.234496) -> scaleX(1))
+PASS  h1=1 privacy-policy  (1)
+PASS  no nested interactives privacy-policy
+PASS  no h-overflow privacy-policy
+PASS  toc anchors resolve privacy-policy
+PASS  rprog present privacy-policy
+PASS  toc click scrolls privacy-policy
+PASS  rprog advances privacy-policy  (scaleX(0.171355) -> scaleX(1))
+PASS  h1=1 terms-of-use  (1)
+PASS  no nested interactives terms-of-use
+PASS  no h-overflow terms-of-use
+PASS  toc anchors resolve terms-of-use
+PASS  rprog present terms-of-use
+PASS  toc click scrolls terms-of-use
+PASS  rprog advances terms-of-use  (scaleX(0.211129) -> scaleX(0.996102))
+PASS  filter: hair chip shows hair posts  (1)
+PASS  filter: All restores 6 posts  (6)
+PASS  filter: aria-pressed resets  (true)
+PASS  print: header hidden  (none)
+PASS  print: footer hidden  (none)
+PASS  print: mobile bar hidden  (none)
+PASS  print: toc hidden  (none)
+PASS  print: rprog hidden  (none)
+PASS  print: body text black  (rgb(0, 0, 0))
+PASS  print: h1 + body content render
+PASS  RM: article content visible
+PASS  JS-off: article fully rendered  ({"brief":true,"pull":true,"callout":true,"review":true,"posts":3,"bodyText":3507})
+PASS  JS-off: index fully rendered
+PASS  axe zero violations journal
+PASS  axe zero violations journal/ageing-well-practical-advice
+PASS  axe zero violations journal/anti-wrinkle-injections-before-your-first-session
+PASS  axe zero violations journal/how-to-choose-a-skin-clinic-in-jaipur
+PASS  axe zero violations journal/laser-hair-reduction-packages-explained
+PASS  axe zero violations journal/medical-facials-questions-answered
+PASS  axe zero violations journal/what-causes-pigmentation
+PASS  axe zero violations journal/why-hair-falls-and-what-can-help
+PASS  axe zero violations accessibility
+PASS  axe zero violations appointments-and-refunds
+PASS  axe zero violations editorial-policy
+PASS  axe zero violations medical-disclaimer
+PASS  axe zero violations patient-rights
+PASS  axe zero violations privacy-policy
+PASS  axe zero violations terms-of-use
+PASS  no h-overflow 1440 journal
+PASS  no h-overflow 1440 article-hair-fall
+PASS  no h-overflow 1440 article-pigmentation
+PASS  no h-overflow 1440 privacy
+PASS  no h-overflow 390 journal
+PASS  no h-overflow 390 article-hair-fall
+PASS  no h-overflow 390 article-pigmentation
+PASS  no h-overflow 390 privacy
+PASS  reference server on 3200
