@@ -236,13 +236,13 @@ export function InnerFx({ children }: { children: ReactNode }) {
         );
 
         // Closing CTA.
-        gsap.from(".cta h2, .cta p, .cta .magnet-wrap, .cta .alt", {
+        gsap.from(".vp-main > *, .vp-stub", {
           y: 40,
           opacity: 0,
           duration: 1,
           ease: "expo.out",
           stagger: 0.08,
-          scrollTrigger: { trigger: ".cta", start: "top 80%" },
+          scrollTrigger: { trigger: ".vpass", start: "top 80%" },
         });
       }, root);
     });

@@ -18,9 +18,10 @@ import { LiveStatus } from "@/components/home/LiveStatus";
 import { IstClock } from "@/components/home/IstClock";
 import { HeroFx } from "@/components/home/HeroFx";
 import { HomeFx } from "@/components/home/HomeFx";
-import { CtaCanvas } from "@/components/home/CtaCanvas";
+import { PristineWay } from "@/components/home/PristineWay";
+import { ConcernCards } from "@/components/home/ConcernCards";
+import { VisitPass } from "@/components/home/VisitPass";
 import { TLink } from "@/components/home/TLink";
-import { LOUPE_INNER } from "@/components/home/loupe-inner";
 
 export function generateMetadata(): Metadata {
   const h = getHome().data;
@@ -28,24 +29,6 @@ export function generateMetadata(): Metadata {
 }
 
 /* ---------- helpers ---------- */
-
-/** Splits text into .w spans for the scroll light-up (all visible without JS). */
-function Words({ text }: { text: string }) {
-  const parts = text.split(/(\s+)/);
-  return (
-    <>
-      {parts.map((p, i) =>
-        /^\s+$/.test(p) ? (
-          <Fragment key={i}>{p}</Fragment>
-        ) : (
-          <span key={i} className="w">
-            {p}
-          </span>
-        ),
-      )}
-    </>
-  );
-}
 
 const MONTHS = [
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
@@ -133,23 +116,17 @@ const GROUPS = [
   },
 ] as const;
 
-const CONCERNS: [string, string][] = [
-  ["Acne and marks", "acne-scar-reduction"],
-  ["Pigmentation", "pigmentation-melasma"],
-  ["Hair fall", "advanced-hair-regrowth"],
-  ["Unwanted hair", "laser-hair-reduction"],
-  ["Lines and wrinkles", "anti-wrinkle-injections"],
-  ["Dull skin", "skin-rejuvenation"],
-  ["Dark circles", "dark-circles-reduction"],
-  ["Open pores", "large-pores-minimisation"],
-  ["Sagging skin", "hifu-skin-tightening"],
-];
-
-const CLINIC: [string, string, string, boolean][] = [
-  ["/images/clinic/reception.jpg", "Reception desk", "Reception", false],
+const CLINIC: [string, string, string, boolean, string?][] = [
   [
-    "/images/clinic/storefront-sign.jpg",
-    "Pristine Poliklinic entrance and signboard",
+    "/images/clinic/reception.jpg",
+    "Reception desk",
+    "Reception",
+    false,
+    "50% 65%",
+  ],
+  [
+    "/images/clinic/clinic-front.jpg",
+    "Pristine Poliklinic building and entrance, Gate 2",
     "The entrance, Gate 2",
     true,
   ],
@@ -160,21 +137,23 @@ const CLINIC: [string, string, string, boolean][] = [
     false,
   ],
   [
-    "/images/clinic/building-street.jpg",
+    "/images/clinic/clinic-street.jpg",
     "The clinic building on Bhagat Singh Marg",
     "On Bhagat Singh Marg",
     false,
+    "50% 30%",
   ],
   [
     "/images/treatments/hair-microneedling-chair.jpg",
     "Dr. Divya giving a scalp treatment at Pristine",
     "Treatment room",
     false,
+    "50% 40%",
   ],
   [
-    "/images/clinic/storefront-street.jpg",
-    "The clinic gate from the street",
-    "From the street",
+    "/images/clinic/storefront-sign.jpg",
+    "Pristine Poliklinic gate and signboard",
+    "The signboard",
     false,
   ],
 ];
@@ -198,9 +177,9 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "Call, WhatsApp or send the form. We confirm a time that suits you.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <rect x="8" y="12" width="40" height="36" rx="7" />
-        <path d="M8 22h40M18 6v10M38 6v10" />
-        <path d="M19 35l6 6 12-12" />
+        <rect pathLength={1} x="8" y="12" width="40" height="36" rx="7" />
+        <path pathLength={1} d="M8 22h40M18 6v10M38 6v10" />
+        <path pathLength={1} d="M19 35l6 6 12-12" />
       </svg>
     ),
   },
@@ -210,9 +189,9 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "Bring any creams or medicines you use. Tell Dr. Divya what bothers you and what you have tried.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <path d="M8 14h28a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H22l-8 7v-7H8a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" />
-        <path d="M46 24h4a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-3v6l-7-6h-8" />
-        <path d="M14 25h18M14 31h11" />
+        <path pathLength={1} d="M8 14h28a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H22l-8 7v-7H8a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" />
+        <path pathLength={1} d="M46 24h4a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-3v6l-7-6h-8" />
+        <path pathLength={1} d="M14 25h18M14 31h11" />
       </svg>
     ),
   },
@@ -222,12 +201,12 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "She looks closely at your skin or scalp and asks about health, sleep, diet and routine.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <circle cx="24" cy="24" r="14" />
-        <path d="M34 34l14 14" />
-        <circle cx="20" cy="21" r="1.6" />
-        <circle cx="27" cy="19" r="1.2" />
-        <circle cx="26" cy="27" r="2" />
-        <path d="M16 29q4 3 8 1" />
+        <circle pathLength={1} cx="24" cy="24" r="14" />
+        <path pathLength={1} d="M34 34l14 14" />
+        <circle pathLength={1} cx="20" cy="21" r="1.6" />
+        <circle pathLength={1} cx="27" cy="19" r="1.2" />
+        <circle pathLength={1} cx="26" cy="27" r="2" />
+        <path pathLength={1} d="M16 29q4 3 8 1" />
       </svg>
     ),
   },
@@ -237,10 +216,10 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "What she sees, the options that make sense, how many visits they usually take and the cost.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <rect x="12" y="8" width="32" height="44" rx="5" />
-        <path d="M22 8v-2h12v2" />
-        <path d="M19 22h18M19 30h18M19 38h11" />
-        <path d="M38 40l3 3 6-7" />
+        <rect pathLength={1} x="12" y="8" width="32" height="44" rx="5" />
+        <path pathLength={1} d="M22 8v-2h12v2" />
+        <path pathLength={1} d="M19 22h18M19 30h18M19 38h11" />
+        <path pathLength={1} d="M38 40l3 3 6-7" />
       </svg>
     ),
   },
@@ -250,9 +229,9 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "Some treatments can start the same day. Others need a patch test or skin preparation first.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <path d="M28 6l3.5 10L42 19.5 31.5 23 28 33l-3.5-10L14 19.5 24.5 16z" />
-        <path d="M14 40l10-10M10 50l8-4 6 6-4 8-6-2z" />
-        <path d="M44 36l2 5 5 2-5 2-2-5-5-2 5-2z" />
+        <path pathLength={1} d="M28 6l3.5 10L42 19.5 31.5 23 28 33l-3.5-10L14 19.5 24.5 16z" />
+        <path pathLength={1} d="M14 40l10-10M10 50l8-4 6 6-4 8-6-2z" />
+        <path pathLength={1} d="M44 36l2 5 5 2-5 2-2-5-5-2 5-2z" />
       </svg>
     ),
   },
@@ -262,9 +241,9 @@ const JOURNEY: { n: string; t: string; p: string; icon: React.ReactNode }[] = [
     p: "We check how your skin or hair responds and adjust. Message us on WhatsApp between visits.",
     icon: (
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <path d="M50 30a20 20 0 1 1-6-14" />
-        <path d="M45 8l-1 9-9-1" />
-        <path d="M20 30l6 6 11-12" />
+        <path pathLength={1} d="M50 30a20 20 0 1 1-6-14" />
+        <path pathLength={1} d="M45 8l-1 9-9-1" />
+        <path pathLength={1} d="M20 30l6 6 11-12" />
       </svg>
     ),
   },
@@ -360,32 +339,8 @@ export default function Home() {
       </div>
 
       <HomeFx>
-        {/* 2 · Statement */}
-        <section className="statement" aria-labelledby="say">
-          <div className="wrap">
-            <div className="kicker">
-              <i />The Pristine way
-            </div>
-            <div className="wlight" id="stmt">
-              <p className="say" id="say">
-                <Words text="Nothing here starts with a machine. It starts with a doctor looking closely at your skin, asking what changed, and telling you honestly what will help." />{" "}
-                <span className="serif">
-                  <Words text="Then, and only then, a plan." />
-                </span>
-              </p>
-              <p className="answer-p" data-answer="">
-                {home.answer}
-              </p>
-            </div>
-          </div>
-          <svg
-            className="st-art"
-            id="loupe"
-            viewBox="0 0 360 380"
-            aria-hidden="true"
-            dangerouslySetInnerHTML={{ __html: LOUPE_INNER }}
-          />
-        </section>
+        {/* 2 · The Pristine way: a first consultation, told as a story */}
+        <PristineWay />
 
         {/* 3 · Why Pristine bento */}
         <section className="why" id="why" aria-labelledby="why-h">
@@ -563,11 +518,14 @@ export default function Home() {
                   Four ways we <span className="serif">help</span>
                 </h2>
               </div>
-              <div className="hz-count" aria-hidden="true">
-                <span id="hzNo">01</span> <small>/ 04</small>
-              </div>
             </div>
-            <div className="hz-track" id="hzTrack">
+            <div
+              className="hz-track"
+              id="hzTrack"
+              tabIndex={0}
+              role="group"
+              aria-label="Treatment groups"
+            >
               {GROUPS.map((g, i) => (
                 <article
                   className="panel"
@@ -591,13 +549,13 @@ export default function Home() {
                         ))}
                     </div>
                   </div>
-                  <figure className="pr ph">
+                  <figure className="pr treatment-photo">
                     <Image
                       src={g.img}
                       alt={g.alt}
-                      width={675}
-                      height={900}
-                      sizes="(max-width: 1023px) 84vw, 33vw"
+                      width={1086}
+                      height={1448}
+                      sizes="(max-width: 1023px) 80vw, 400px"
                     />
                     <figcaption>At Pristine</figcaption>
                   </figure>
@@ -626,27 +584,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 5 · Find care by concern */}
-        <section className="concern" aria-labelledby="co-h">
-          <div className="wrap">
-            <div className="head">
-              <div className="kicker">
-                <i />
-                What patients ask for
-              </div>
-              <h2 className="h2" id="co-h" style={{ marginTop: 16 }}>
-                Find care by <span className="serif">concern</span>
-              </h2>
-            </div>
-            <ul className="pills">
-              {CONCERNS.map(([label, slug]) => (
-                <li key={slug}>
-                  <Link href={`/treatments/${slug}/`}>{label}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        {/* 5 · What patients ask for: concern-led treatment cards */}
+        <ConcernCards wa={wa} />
 
         {/* 6 · Meet your doctor (sticky chapters) */}
         <section className="dr" id="doctor" aria-labelledby="dr-h">
@@ -666,10 +605,6 @@ export default function Home() {
                 <div className="dm-tag">
                   <b>Dr. Divya Sahai</b>
                   <span>Founder, Pristine Poliklinic</span>
-                </div>
-                <div className="dm-no" aria-hidden="true">
-                  <b id="drNo">01</b>
-                  <span>/ 03</span>
                 </div>
               </div>
               <div className="dr-text">
@@ -787,13 +722,16 @@ export default function Home() {
             </div>
             <div className="wrap">
               <div className="cl-grid" id="clGrid">
-                {CLINIC.map(([src, alt, cap, hc]) => (
+                {CLINIC.map(([src, alt, cap, hc, pos]) => (
                   <figure className={`cg${hc ? " hc" : ""}`} key={src}>
                     <Image
                       src={src}
                       alt={alt}
                       fill
-                      sizes="(max-width: 860px) 50vw, 33vw"
+                      sizes={
+                        hc ? "100vw" : "(max-width: 860px) 50vw, 33vw"
+                      }
+                      style={pos ? { objectPosition: pos } : undefined}
                     />
                     <figcaption>{cap}</figcaption>
                   </figure>
@@ -820,14 +758,12 @@ export default function Home() {
                 preserveAspectRatio="none"
                 aria-hidden="true"
               >
-                <defs>
-                  <linearGradient id="gJ" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stopColor="#B9A6E8" />
-                    <stop offset="1" stopColor="#E7B8C8" />
-                  </linearGradient>
-                </defs>
                 <path className="base" id="jrBase" />
                 <path className="draw" id="jrDraw" />
+                <g className="jr-dot" id="jrDot">
+                  <circle r="16" className="halo" />
+                  <circle r="7" />
+                </g>
               </svg>
               {JOURNEY.map((s) => (
                 <div className="jstep" key={s.n}>
@@ -837,6 +773,7 @@ export default function Home() {
                   <div className="n">{s.n}</div>
                   <h3>{s.t}</h3>
                   <p>{s.p}</p>
+                  <span className="jbar" aria-hidden="true" />
                 </div>
               ))}
             </div>
@@ -972,8 +909,7 @@ export default function Home() {
                     <circle cx="182" cy="101" r="6.5" fill="#FFFFFF" />
                   </svg>
                   <span className="map-note">
-                    Static preview. The interactive map loads when you choose
-                    it.
+                    Loading the interactive map…
                   </span>
                 </MapFacade>
               </div>
@@ -1013,40 +949,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 12 · Closing CTA */}
-        <section className="cta" aria-labelledby="cta-h">
-          <CtaCanvas />
-          <h2 id="cta-h">
-            Ready when <span className="serif">you are.</span>
-          </h2>
-          <p>
-            One unhurried consultation, a clear explanation, and a plan you
-            understand. Then you decide.
-          </p>
-          <span className="magnet-wrap">
-            <Magnetic>
-              <TLink href="/contact/#book" event="book" className="magnet">
-                Book a<br />
-                consultation
-              </TLink>
-            </Magnetic>
-          </span>
-          <div className="alt">
-            <TLink href={tel} event="call" className="btn btn-line">
-              <Icon name="ph" size={18} />
-              {siteConfig.phone.display}
-            </TLink>
-            <TLink
-              href={wa}
-              event="whatsapp"
-              external
-              className="btn btn-line"
-            >
-              <Icon name="wa" size={18} />
-              WhatsApp
-            </TLink>
-          </div>
-        </section>
+        {/* 12 · Closing CTA: the consultation pass */}
+        <VisitPass tel={tel} wa={wa} />
       </HomeFx>
 
       <JsonLd graph={homeGraph()} />

@@ -4,7 +4,7 @@ const CSP = [
   "default-src 'self'",
   "img-src 'self' data: https://maps.gstatic.com https://*.googleapis.com https://*.google.com",
   "frame-src https://www.google.com https://challenges.cloudflare.com",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://challenges.cloudflare.com https://va.vercel-scripts.com",
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://challenges.cloudflare.com https://va.vercel-scripts.com`,
   "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://vitals.vercel-insights.com",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",

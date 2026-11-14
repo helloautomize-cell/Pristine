@@ -5,12 +5,12 @@ import { loadGsap, prefersReducedMotion } from "@/components/motion/gsap-client"
 
 /**
  * All home-page scroll motion in one client leaf, ported from the reference
- * index.html script. Everything outside the hero lives here: statement word
- * light-up and the loupe drift, bento reveal/spotlight/counters, the pinned
- * horizontal treatments (desktop) with its progress bar and counter, the
- * doctor's sticky three-chapter story, the clinic zoom-out grid, the drawn
- * journey rail and the section reveals. Non-GSAP interactivity (mobile
- * treatments progress, doctor auto-advance, journey path geometry, bento
+ * index.html script. Everything outside the hero lives here (the story and
+ * concern sections have their own small drivers): bento reveal/spotlight/
+ * counters, section reveals for the concern cards and the visit pass, the
+ * horizontal treatments, the doctor's sticky three-chapter story, the clinic
+ * zoom-out grid, the drawn journey rail and the section reveals. Non-GSAP
+ * interactivity (treatments progress, doctor auto-advance, journey path geometry, bento
  * spotlight) always runs; when GSAP is missing or reduced-motion is on, a
  * static fallback leaves every element in its final visible state.
  */
@@ -30,24 +30,10 @@ export function HomeFx({ children }: { children: ReactNode }) {
 
     /* ---- non-GSAP parts ------------------------------------------------- */
 
-    // Statement loupe: base position before any scroll-driven drift.
-    const sb = q<HTMLElement>("#skinBase")[0];
-    const sm = q<HTMLElement>("#skinMag")[0];
-    const lens = (tx: number) => {
-      if (!sb || !sm) return;
-      sb.setAttribute("transform", `translate(${tx} 0)`);
-      sm.setAttribute(
-        "transform",
-        `translate(180 210) scale(2.4) translate(${-180 + tx} -210)`,
-      );
-    };
-    lens(-120);
-
     // Doctor chapters: shared switcher for the pin and the mobile auto-cycle.
     const dms = q<HTMLElement>(".dm");
     const dss = q<HTMLElement>(".ds");
     const dps = q<HTMLElement>(".dr-prog i");
-    const drNo = q<HTMLElement>("#drNo")[0];
     let dcur = 0;
     const drSet = (i: number) => {
       if (i === dcur) return;
@@ -57,7 +43,6 @@ export function HomeFx({ children }: { children: ReactNode }) {
       });
       dss.forEach((s, k) => s.classList.toggle("on", k === i));
       dps.forEach((p, k) => p.classList.toggle("on", k === i));
-      if (drNo) drNo.textContent = "0" + (i + 1);
       dcur = i;
     };
     let drTimer: ReturnType<typeof setInterval> | undefined;
@@ -108,22 +93,20 @@ export function HomeFx({ children }: { children: ReactNode }) {
     window.addEventListener("resize", onResize);
     cleanups.push(() => window.removeEventListener("resize", onResize));
 
-    // Treatments strip on mobile/tablet: native swipe scroll + progress.
+    // Native swipe progress on small screens and with reduced motion.
+    const treatmentSection = q<HTMLElement>("#treatments")[0];
     const track = q<HTMLElement>("#hzTrack")[0];
     const bar = q<HTMLElement>("#hzBar")[0];
-    const hzNo = q<HTMLElement>("#hzNo")[0];
-    if (track) {
-      const onScr = () => {
-        if (window.innerWidth >= 1024) return;
-        const max = track.scrollWidth - track.clientWidth;
-        const p = max > 0 ? track.scrollLeft / max : 0;
-        if (bar) bar.style.transform = `scaleX(${p})`;
-        if (hzNo)
-          hzNo.textContent = "0" + Math.min(4, 1 + Math.floor(p * 4.4));
-      };
-      track.addEventListener("scroll", onScr, { passive: true });
-      cleanups.push(() => track.removeEventListener("scroll", onScr));
-    }
+    const onTreatmentScroll = () => {
+      if (!track || treatmentSection?.hasAttribute("data-pinned")) return;
+      const max = track.scrollWidth - track.clientWidth;
+      const p = max > 0 ? track.scrollLeft / max : 0;
+      if (bar) bar.style.transform = `scaleX(${p})`;
+    };
+    track?.addEventListener("scroll", onTreatmentScroll, { passive: true });
+    cleanups.push(() =>
+      track?.removeEventListener("scroll", onTreatmentScroll),
+    );
 
     // Bento spotlight (calm: just the light, no tilt).
     const bxs = q<HTMLElement>(".bx");
@@ -142,7 +125,6 @@ export function HomeFx({ children }: { children: ReactNode }) {
     const fallback = () => {
       jsteps.forEach((s) => s.classList.add("on"));
       if (drawP) drawP.style.strokeDashoffset = "0";
-      q<HTMLElement>(".wlight .w").forEach((w) => w.classList.add("on"));
     };
 
     /* ---- GSAP parts ------------------------------------------------------ */
@@ -157,54 +139,6 @@ export function HomeFx({ children }: { children: ReactNode }) {
       const { gsap, ScrollTrigger } = loaded;
       ctx = gsap.context(() => {
         const mm = gsap.matchMedia();
-
-        // Statement: words light up with scroll; armed only near the
-        // viewport so text keeps full contrast for users and audits.
-        const stmt = q<HTMLElement>("#stmt")[0];
-        const ws = q<HTMLElement>(".wlight .w");
-        if (stmt) {
-          ScrollTrigger.create({
-            trigger: stmt,
-            start: "top 100%",
-            end: "bottom 0%",
-            onToggle: (s: { isActive: boolean }) =>
-              stmt.classList.toggle("armed", s.isActive),
-          });
-          ScrollTrigger.create({
-            trigger: stmt,
-            start: "top 80%",
-            end: "bottom 45%",
-            scrub: true,
-            onUpdate: (s: { progress: number }) => {
-              const k = Math.round(s.progress * ws.length);
-              ws.forEach((w, i) => w.classList.toggle("on", i < k));
-            },
-          });
-          const lo = { t: -120 };
-          gsap.to(lo, {
-            t: -420,
-            ease: "none",
-            onUpdate: () => lens(lo.t),
-            scrollTrigger: {
-              trigger: ".statement",
-              start: "top 85%",
-              end: "bottom 20%",
-              scrub: true,
-            },
-          });
-          gsap.from(
-            "#loupe .lens-ring,#loupe .lens-ring2,#loupe .lens-handle,#loupe .lens-bg",
-            {
-              scale: 0.6,
-              opacity: 0,
-              transformOrigin: "180px 210px",
-              duration: 1.2,
-              ease: "expo.out",
-              stagger: 0.06,
-              scrollTrigger: { trigger: "#loupe", start: "top 85%" },
-            },
-          );
-        }
 
         // Counters (the "17" tile).
         q<HTMLElement>("[data-count]").forEach((el) => {
@@ -244,7 +178,7 @@ export function HomeFx({ children }: { children: ReactNode }) {
           scrollTrigger: { trigger: ".why", start: "top 85%" },
         });
         q<HTMLElement>(
-          ".concern .head, .lib .head, .faq .h2, .jr .h2, .jr .kicker, .visit-card, .map-card",
+          ".lib .head, .faq .h2, .jr .h2, .jr .kicker, .visit-card, .map-card",
         ).forEach((h) =>
           gsap.from(h, {
             y: 60,
@@ -282,67 +216,76 @@ export function HomeFx({ children }: { children: ReactNode }) {
             scrollTrigger: { trigger: "#qas", start: "top 85%" },
           });
         });
-        gsap.from(".pills li", {
-          y: 40,
-          opacity: 0,
-          duration: 0.9,
-          ease: "expo.out",
-          stagger: 0.05,
-          scrollTrigger: { trigger: ".pills", start: "top 90%" },
-        });
-        gsap.from(".cta h2, .cta p, .cta .magnet-wrap, .cta .alt", {
+        gsap.from(".co-intro > *", {
           y: 40,
           opacity: 0,
           duration: 1,
           ease: "expo.out",
+          stagger: 0.07,
+          scrollTrigger: { trigger: ".concern2", start: "top 80%" },
+        });
+        gsap.from(".cc", {
+          y: 80,
+          opacity: 0,
+          duration: 1.1,
+          ease: "expo.out",
+          stagger: 0.06,
+          scrollTrigger: { trigger: "#coCards", start: "top 85%" },
+        });
+        gsap.from(".vp-card", {
+          y: 80,
+          opacity: 0,
+          duration: 1.2,
+          ease: "expo.out",
+          scrollTrigger: { trigger: ".vpass", start: "top 85%" },
+        });
+        gsap.from(".vp-main > *:not(.vp-mono)", {
+          y: 36,
+          opacity: 0,
+          duration: 1,
+          ease: "expo.out",
           stagger: 0.08,
-          scrollTrigger: { trigger: ".cta", start: "top 80%" },
+          delay: 0.15,
+          scrollTrigger: { trigger: ".vpass", start: "top 80%" },
+        });
+        gsap.from(".vp-dl > div, .vp-days", {
+          x: 30,
+          opacity: 0,
+          duration: 0.9,
+          ease: "expo.out",
+          stagger: 0.08,
+          delay: 0.3,
+          scrollTrigger: { trigger: ".vpass", start: "top 80%" },
         });
 
-        // Pinned horizontal treatments (desktop only).
+        // Original desktop horizontal scroll and progress bar.
         mm.add("(min-width: 1024px)", () => {
-          const tr = q<HTMLElement>("#hzTrack")[0];
-          if (!tr) return;
-          const dist = () =>
-            tr.scrollWidth -
-            window.innerWidth +
-            parseFloat(getComputedStyle(tr).paddingLeft);
-          const tw = gsap.to(tr, {
-            x: () => -dist(),
+          if (!track || !treatmentSection) return;
+          const distance = () => Math.max(0, track.scrollWidth - track.clientWidth);
+          track.scrollLeft = 0;
+          treatmentSection.dataset.pinned = "true";
+          const tween = gsap.to(track, {
+            x: () => -distance(),
             ease: "none",
             scrollTrigger: {
-              trigger: "#treatments",
-              start: "top top",
-              end: () => "+=" + dist(),
+              trigger: treatmentSection,
+              // Let tall stages scroll fully into view before moving sideways.
+              start: "bottom bottom",
+              end: () => "+=" + distance(),
               pin: true,
               scrub: 1,
               invalidateOnRefresh: true,
               onUpdate: (s: { progress: number }) => {
                 if (bar) bar.style.transform = `scaleX(${s.progress})`;
-                if (hzNo)
-                  hzNo.textContent =
-                    "0" + Math.min(4, 1 + Math.floor(s.progress * 4.4));
               },
             },
           });
-          q<HTMLElement>(".panel").forEach((p) =>
-            gsap.fromTo(
-              p.querySelector(".pr img"),
-              { xPercent: -14, scale: 1.18 },
-              {
-                xPercent: 0,
-                scale: 1.02,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: p,
-                  containerAnimation: tw,
-                  start: "left right",
-                  end: "center center",
-                  scrub: true,
-                },
-              },
-            ),
-          );
+          return () => {
+            tween.scrollTrigger?.kill(true);
+            tween.kill();
+            gsap.set(track, { clearProps: "transform" });
+            delete treatmentSection.dataset.pinned;
+          };
         });
 
         // Doctor: pinned story on desktop, gentle reveal everywhere.
@@ -462,8 +405,17 @@ export function HomeFx({ children }: { children: ReactNode }) {
           });
         });
 
-        // Journey rail: path draws with scroll, steps light up.
+        // Journey rail: the path draws with scroll, a glowing traveller rides
+        // its tip, and each card is unveiled from the rail side, then its
+        // icon draws, its number, title and text follow, and the bar fills.
+        const dot = q<SVGGElement>("#jrDot")[0];
+        const place = (pr: number) => {
+          if (!drawP || !dot) return;
+          const pt = drawP.getPointAtLength(JL * pr);
+          dot.setAttribute("transform", `translate(${pt.x} ${pt.y})`);
+        };
         if (jw && drawP) {
+          place(0);
           ScrollTrigger.create({
             trigger: jw,
             start: "top 65%",
@@ -471,23 +423,48 @@ export function HomeFx({ children }: { children: ReactNode }) {
             scrub: true,
             onUpdate: (s: { progress: number }) => {
               drawP.style.strokeDashoffset = String(JL * (1 - s.progress));
+              place(s.progress);
             },
+            onRefresh: (s: { progress: number }) => place(s.progress),
           });
         }
-        jsteps.forEach((s) => {
+        jsteps.forEach((s, i) => {
           ScrollTrigger.create({
             trigger: s,
             start: "top 70%",
             end: "bottom 30%",
             toggleClass: "on",
+            onLeave: () => s.classList.add("done"),
+            onEnterBack: () => s.classList.remove("done"),
           });
-          gsap.from(s, {
-            y: 70,
-            opacity: 0,
-            duration: 1,
-            ease: "expo.out",
-            scrollTrigger: { trigger: s, start: "top 90%" },
+          const fromLeft = window.innerWidth <= 860 || i % 2 === 1;
+          const tl = gsap.timeline({
+            scrollTrigger: { trigger: s, start: "top 88%" },
+            defaults: { ease: "expo.out" },
           });
+          tl.fromTo(
+            s,
+            {
+              clipPath: fromLeft
+                ? "inset(0% 100% 0% 0% round 26px)"
+                : "inset(0% 0% 0% 100% round 26px)",
+              x: fromLeft ? -40 : 40,
+            },
+            {
+              clipPath: "inset(0% 0% 0% 0% round 26px)",
+              x: 0,
+              duration: 1.2,
+              // the rail node sits outside the card, so drop the clip after
+              clearProps: "clipPath",
+            },
+          )
+            // animate the svg, not .ji: .ji has a CSS transform transition
+            .from(s.querySelector(".ji svg"), { scale: 0.4, opacity: 0, duration: 0.9 }, 0.35)
+            .from(
+              [s.querySelector(".n"), s.querySelector("h3"), s.querySelector("p")],
+              { y: 26, opacity: 0, duration: 0.8, stagger: 0.08 },
+              0.4,
+            );
         });
       }, root);
     });

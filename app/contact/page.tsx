@@ -178,7 +178,7 @@ export default function ContactPage() {
 
         <section aria-label="Finding the clinic">
           <div className="bleed">
-            <MapFacade label="Load Google Map">
+            <MapFacade>
               <Image
                 src="/images/clinic/storefront-street.jpg"
                 alt="Pristine Poliklinic gate and entrance from the street"

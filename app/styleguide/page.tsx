@@ -236,7 +236,7 @@ export default function Styleguide() {
         </p>
       </Block>
 
-      <Block title="MapFacade (iframe only after click)">
+      <Block title="MapFacade (iframe loads on scroll)">
         <div style={{ maxWidth: 720 }}>
           <MapFacade image="/images/clinic/clinic-front.jpg" imageAlt="Pristine Poliklinic clinic front" />
         </div>
