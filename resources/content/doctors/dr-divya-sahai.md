@@ -8,7 +8,7 @@ name: "Dr. Divya Sahai"
 credentials: "MDS, FFAC"
 jobTitle: "Cosmetic and maxillofacial surgeon"
 role: "Founder, Pristine Poliklinic"
-answer: "Dr. Divya Sahai is a cosmetic and maxillofacial surgeon (MDS, FFAC) and the founder of Pristine Poliklinic in Tilak Nagar, Jaipur. Her surgical training is in the anatomy of the face: bone, muscle, nerves and skin. She examines every patient herself, explains the options in plain words, and performs or directly supervises every treatment."
+answer: "Dr. Divya Sahai is a cosmetic and maxillofacial surgeon (MDS, FFAC) and the founder of Pristine Poliklinic in Tilak Nagar, Jaipur, registered with the Rajasthan State Dental Council (A-5277) and in practice since 2008. Her surgical training is in the anatomy of the face: bone, muscle, nerves and skin. She examines every patient herself, explains the options in plain words, and performs or directly supervises every treatment."
 images:
   hero: "/images/doctor/dr-divya-sahai-standing-cutout.png"
   portrait: "/images/doctor/dr-divya-sahai-coat.jpg"
@@ -17,29 +17,50 @@ images:
 facts:
   - label: "Degrees"
     value: "MDS, FFAC"
-    note: "Master of Dental Surgery in oral and maxillofacial surgery, and a fellowship in facial aesthetics. [CONFIRM full titles]"
+    note: "MDS in Oral and Maxillofacial Surgery and Implantology from GDC and Hospital, Jaipur. Fellowship in Facial Aesthetics and Cosmetology (FFAC) from Apollo Hospital, Hyderabad."
   - label: "Registration"
-    value: "[CONFIRM council and number]"
+    value: "A-5277"
+    note: "Rajasthan State Dental Council (RSDC)."
   - label: "Experience"
-    value: "[CONFIRM years]"
+    value: "More than 15 years"
+    note: "In practice since 2008. Consultant maxillofacial surgeon since 2018."
   - label: "Languages"
-    value: "Hindi, English [CONFIRM]"
+    value: "English, Hindi and Rajasthani"
   - label: "Treatments offered"
     value: "17"
     note: "Across skin, injectables, laser and hair."
 timeline:
   - label: "Degree"
     title: "MDS"
-    text: "Master of Dental Surgery, with specialist training in oral and maxillofacial surgery. [CONFIRM university and year]"
+    text: "Oral and Maxillofacial Surgery and Implantology, GDC and Hospital, Jaipur (2015 to 2018)."
   - label: "Fellowship"
     title: "FFAC"
-    text: "Fellowship in facial aesthetics and cosmetology. [CONFIRM full title and institute]"
+    text: "Fellowship in Facial Aesthetics and Cosmetology, Apollo Hospital, Hyderabad."
   - label: "Registration"
-    title: "Dental council"
-    text: "Registered with the [CONFIRM state dental council and number]."
+    title: "A-5277"
+    text: "Registered with the Rajasthan State Dental Council (RSDC)."
   - label: "Clinic"
     title: "Pristine Poliklinic"
-    text: "Founded in Tilak Nagar, Jaipur. [CONFIRM year]"
+    text: "Founded by Dr. Divya in Tilak Nagar, Jaipur, in 2018."
+career:
+  - years: "2008 to 2009"
+    role: "Senior Lecturer"
+    place: "Modi Dental College, Kota"
+  - years: "2011 to 2015"
+    role: "Abhishek Hospital and Cosmetic Surgery Centre"
+    place: "Jaipur"
+  - years: "2015 to 2018"
+    role: "Post graduation, MDS"
+    place: "Oral and Maxillofacial Surgery and Implantology, GDC and Hospital, Jaipur"
+  - years: "2018 to today"
+    role: "Consultant maxillofacial surgeon"
+    place: "Founded Pristine Poliklinic, Tilak Nagar, Jaipur, in 2018"
+residencies:
+  - place: "Bhagwan Mahaveer Cancer Hospital"
+    focus: "All maxillofacial carcinomas and tumours"
+  - place: "Abhishek Hospital and Cosmetic Surgery Centre"
+    focus: "Cleft lip and palate surgeries"
+  - place: "SMS Hospital and Trauma Centre"
 habits:
   - title: "Structure before surface"
     text: "Lines, hollows and sagging often start below the skin. She looks at how the face is built before deciding whether a cream, a peel, a laser or an injectable makes sense."
@@ -57,7 +78,7 @@ reviewer: "dr-divya-sahai"
 lastReviewed: "2026-11-12"
 ---
 
-<!-- Layout: resources/design-reference/about.html (waterfall hero, word light-up intro, bento, sticky story, habits stack, credentials timeline, promise list, clinic mosaic, CTA). -->
+<!-- Layout: name-plate hero, word light-up intro, bento, sideways story, habits plate, credentials and career timeline, signed promise, clinic mosaic, CTA. Career, residencies and registration supplied by Dr. Divya on 2026-11-14. -->
 
 ## Intro (word light-up)
 
@@ -67,11 +88,11 @@ I trained to rebuild faces after injury and illness. Today I use that same knowl
 
 ### 01 · Training: The face, from the inside
 
-Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin, and how they change with age. Dr. Divya brings that training to every consultation, whether the concern is a pigment patch, thinning hair or early lines. [CONFIRM where she trained and the hospitals she has worked in]
+Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin, and how they change with age. She completed her MDS in Oral and Maxillofacial Surgery and Implantology at GDC and Hospital, Jaipur, worked as a senior resident at Bhagwan Mahaveer Cancer Hospital, Abhishek Hospital and Cosmetic Surgery Centre and SMS Hospital and Trauma Centre, and holds a fellowship from Apollo Hospital, Hyderabad. She brings that training to every consultation, whether the concern is a pigment patch, thinning hair or early lines.
 
 ### 02 · Why Pristine: Examination before treatment
 
-Many patients reached her after treatments that did not suit their skin, or after buying packages they did not need. She founded Pristine Poliklinic so that the first step is always an examination, and so patients leave knowing what is happening to their skin before anything is done to it. [CONFIRM the year Pristine opened]
+Many patients reached her after treatments that did not suit their skin, or after buying packages they did not need. She founded Pristine Poliklinic so that the first step is always an examination, and so patients leave knowing what is happening to their skin before anything is done to it. Pristine opened in Tilak Nagar in 2018.
 
 ### 03 · Today: Seventeen treatments, one doctor
 

@@ -633,19 +633,19 @@ export default function Home() {
                       <div className="fact">
                         <small>Registration</small>
                         <b>
-                          <ConfirmText text="[CONFIRM council and number]" />
+                          RSDC, A-5277
                         </b>
                       </div>
                       <div className="fact">
                         <small>Experience</small>
                         <b>
-                          <ConfirmText text="[CONFIRM years]" />
+                          Since 2008
                         </b>
                       </div>
                       <div className="fact">
                         <small>Languages</small>
                         <b>
-                          <ConfirmText text="Hindi, English [CONFIRM]" />
+                          English, Hindi, Rajasthani
                         </b>
                       </div>
                     </div>

@@ -137,6 +137,8 @@ export const Doctor = z.object({
     z.object({ label: z.string(), value: z.string(), note: z.string().optional() }),
   ),
   timeline: z.array(z.object({ label: z.string(), title: z.string(), text: z.string() })),
+  career: z.array(z.object({ years: z.string(), role: z.string(), place: z.string() })),
+  residencies: z.array(z.object({ place: z.string(), focus: z.string().optional() })),
   habits: z.array(z.object({ title: z.string(), text: z.string() })),
   promises: z.array(z.string()),
   knowsAbout: z.array(z.string()),

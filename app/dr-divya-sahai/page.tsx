@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { doctorGraph } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
-import { accent } from "@/components/accent";
 import { ConfirmText } from "@/components/ConfirmChip";
-import { Crumbs } from "@/components/Crumbs";
 import { CtaBlock } from "@/components/CtaBlock";
+import { DocHabits } from "@/components/doctor/DocHabits";
+import { DocHero } from "@/components/doctor/DocHero";
+import { DocPromise } from "@/components/doctor/DocPromise";
+import { DocStory } from "@/components/doctor/DocStory";
+import { DocV2Fx } from "@/components/doctor/DocV2Fx";
 import { DoctorFx } from "@/components/doctor/DoctorFx";
-import { Icon } from "@/components/icons/Icon";
 import { InnerFx } from "@/components/InnerFx";
-import { LiveStatus } from "@/components/home/LiveStatus";
-import { TLink } from "@/components/home/TLink";
 import { getDoctor } from "@/lib/content";
 
 export const metadata: Metadata = buildMetadata({
@@ -59,35 +59,6 @@ function chapters(body: string): Chapter[] {
     });
 }
 
-const WF: string[][] = [
-  [
-    "/images/doctor/dr-divya-sahai-standing.jpg",
-    "/images/clinic/reception.jpg",
-    "/images/doctor/dr-divya-sahai-seated.jpg",
-    "/images/clinic/waiting-area.jpg",
-  ],
-  [
-    "/images/doctor/dr-divya-sahai-editorial.jpg",
-    "/images/doctor/dr-divya-sahai-consultation.jpg",
-    "/images/doctor/dr-divya-sahai-coat.jpg",
-    "/images/clinic/storefront-sign.jpg",
-  ],
-  [
-    "/images/doctor/dr-divya-sahai-head.jpg",
-    "/images/treatments/injectable-prep.jpg",
-    "/images/doctor/dr-divya-sahai-standing.jpg",
-    "/images/treatments/laser-hair-reduction-arm.jpg",
-  ],
-];
-
-const STORY_IMGS = [
-  "/images/doctor/dr-divya-sahai-coat.jpg",
-  "/images/doctor/dr-divya-sahai-consultation.jpg",
-  "/images/treatments/hair-microneedling-chair.jpg",
-];
-
-const COLS = ["a", "b", "c"];
-
 export default function DoctorPage() {
   const doc = getDoctor();
   const d = doc.data;
@@ -95,78 +66,20 @@ export default function DoctorPage() {
   const story = chapters(doc.body);
   const practise = sec(doc.body, "Where she practises");
   const cta = sec(doc.body, "CTA");
-  const ctaSplit = cta.split(/(?<=\.)\s/, 1);
+  const ctaHead = cta.match(/^.*?\.\*?(?=\s|$)/)?.[0] ?? "Meet her *in person.*";
   const introWords = intro.replace(/\s*themselves\.\s*$/, "").split(" ");
-  const chips = [...d.credentials.split(",").map((c) => c.trim()), "Founder", d.knowsAbout[0]];
   const fact = (l: string) => d.facts.find((f) => f.label === l);
   const words = introWords.filter(Boolean);
 
   return (
     <InnerFx>
       <DoctorFx>
-        <section className="dh" aria-labelledby="h1">
-          <div className="dh-in">
-            <div className="dh-txt">
-              <div data-hero>
-                <Crumbs items={[{ label: "Dr. Divya Sahai" }]} />
-              </div>
-              <p className="dh-k" data-hero>
-                <LiveStatus variant="hero" />
-              </p>
-              <h1 className="dh-h" id="h1">
-                <span className="ln">
-                  <span>Dr. Divya</span>
-                </span>
-                <span className="ln">
-                  <span>Sahai</span>
-                </span>
-                <span className="ln">
-                  <span className="serif">surgeon first.</span>
-                </span>
-              </h1>
-              <p className="lede" data-hero data-answer>
-                {d.answer}
-              </p>
-              <div className="dh-chips" data-hero>
-                {chips.map((c) => (
-                  <span key={c}>{c}</span>
-                ))}
-              </div>
-              <div className="ph-actions" data-hero>
-                <TLink
-                  href="/contact/#book"
-                  event="book"
-                  className="btn btn-plum"
-                >
-                  Book with Dr. Divya
-                  <span className="ar">
-                    <Icon name="ar" size={18} />
-                  </span>
-                </TLink>
-                <a className="btn btn-ghost" href="#story">
-                  Read her story
-                </a>
-              </div>
-            </div>
-            <div className="wf" aria-hidden="true">
-              {WF.map((col, ci) => (
-                <div className={`wf-col ${COLS[ci]}`} key={ci}>
-                  <div className="wf-track">
-                    {[...col, ...col].map((src, i) => (
-                      <figure key={i}>
-                        <img
-                          src={src}
-                          alt=""
-                          loading={i < 2 ? "eager" : "lazy"}
-                        />
-                      </figure>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <DocHero
+          answer={d.answer}
+          credentials={d.credentials}
+          role={d.role}
+          jobTitle={d.jobTitle}
+        />
 
         <section className="dintro" aria-label="In her words">
           <div className="wrap">
@@ -244,25 +157,21 @@ export default function DoctorPage() {
               <div className="db db-yrs">
                 <small>Experience</small>
                 <b>
-                  <ConfirmText
-                    text={`More than ${fact("Experience")?.value ?? "[CONFIRM]"} years`}
-                  />
+                  <ConfirmText text={fact("Experience")?.value ?? "[CONFIRM]"} />
                 </b>
-                <p>In facial surgery and aesthetics.</p>
+                <p>{fact("Experience")?.note}</p>
               </div>
               <div className="db db-lang">
                 <small>Speaks</small>
-                <b>Hindi and English</b>
-                <p>
-                  <ConfirmText text="[CONFIRM]" />
-                </p>
+                <b>{fact("Languages")?.value}</b>
+                <p>Ask your questions in whichever you prefer.</p>
               </div>
               <div className="db db-reg">
                 <small>Registration</small>
-                <b>Dental council</b>
-                <p>
+                <b>
                   <ConfirmText text={fact("Registration")?.value ?? "[CONFIRM]"} />
-                </p>
+                </b>
+                <p>{fact("Registration")?.note}</p>
               </div>
               <figure className="db db-ph2">
                 <img
@@ -286,110 +195,9 @@ export default function DoctorPage() {
           </div>
         </section>
 
-        <section className="dstory" id="story" aria-labelledby="st-h">
-          <div className="wrap dstory-g">
-            <div className="dstory-media" aria-hidden="true">
-              {STORY_IMGS.map((src, i) => (
-                <figure className={`dsm${i === 0 ? " on" : ""}`} key={src}>
-                  <img src={src} alt="" loading="lazy" />
-                </figure>
-              ))}
-              <div className="dsm-n">
-                <b id="dsN">01</b>
-                <span> / 0{STORY_IMGS.length}</span>
-              </div>
-            </div>
-            <div className="dstory-txt">
-              <div className="kicker">
-                <i /> Her story
-              </div>
-              <h2 className="h2" id="st-h" style={{ margin: "16px 0 10px" }}>
-                Trained to rebuild faces.{" "}
-                <span className="serif">Now she helps them look rested.</span>
-              </h2>
-              {story.map((c, i) => (
-                <article className="dch" data-i={i} key={c.n}>
-                  <span className="dch-n">
-                    {c.n} · {c.label}
-                  </span>
-                  <h3>{accent(c.title)}</h3>
-                  <p>{c.text}</p>
-                  {c.confirm ? (
-                    <p className="mut">
-                      <ConfirmText text={c.confirm} />
-                    </p>
-                  ) : null}
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <DocStory story={story} />
 
-        <section className="sec tint" aria-labelledby="pr-h">
-          <div className="wrap">
-            <div className="sec-head">
-              <div>
-                <div className="kicker">
-                  <i /> How she works
-                </div>
-                <h2 className="h2" id="pr-h" style={{ marginTop: 16 }}>
-                  Three habits from <span className="serif">surgery</span>
-                </h2>
-              </div>
-              <p>
-                What a surgeon’s training changes when the treatment is not
-                surgery at all.
-              </p>
-            </div>
-            <div className="stack">
-              {d.habits.map((h, i) => (
-                <article className="scard" key={h.title}>
-                  <div>
-                    <span className="n">0{i + 1}</span>
-                    <h3>{accent(h.title)}</h3>
-                    <p>{h.text}</p>
-                  </div>
-                  {i === 0 && (
-                    <svg viewBox="0 0 200 220" aria-hidden="true">
-                      <path
-                        className="f"
-                        d="M100 14c52 0 78 42 76 92-2 58-36 96-76 104-40-8-74-46-76-104-2-50 24-92 76-92z"
-                      />
-                      <path d="M100 14c52 0 78 42 76 92-2 58-36 96-76 104-40-8-74-46-76-104-2-50 24-92 76-92z" />
-                      <path d="M52 92q24-12 44 0M108 92q22-12 44 0" />
-                      <path d="M100 98v42q-4 10 6 10" />
-                      <path d="M76 168q24 14 48 0" />
-                      <path
-                        d="M40 120q30 30 60 32 30-2 60-32"
-                        strokeDasharray="3 7"
-                      />
-                    </svg>
-                  )}
-                  {i === 1 && (
-                    <svg viewBox="0 0 200 220" aria-hidden="true">
-                      <circle className="f" cx="100" cy="110" r="80" />
-                      <circle cx="100" cy="110" r="80" />
-                      <circle cx="100" cy="110" r="52" />
-                      <circle cx="100" cy="110" r="24" />
-                      <path d="M100 20v30M100 170v30M10 110h30M160 110h30" />
-                      <circle cx="100" cy="110" r="4" />
-                    </svg>
-                  )}
-                  {i === 2 && (
-                    <svg viewBox="0 0 200 220" aria-hidden="true">
-                      <path
-                        className="f"
-                        d="M100 200c-44-26-72-60-72-100a72 72 0 0 1 144 0c0 40-28 74-72 100z"
-                      />
-                      <path d="M100 200c-44-26-72-60-72-100a72 72 0 0 1 144 0c0 40-28 74-72 100z" />
-                      <path d="M64 104l26 26 48-52" />
-                    </svg>
-                  )}
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <DocHabits habits={d.habits} />
 
         <section className="sec dark" aria-labelledby="cr-h">
           <div className="wrap">
@@ -403,8 +211,8 @@ export default function DoctorPage() {
                 </h2>
               </div>
               <p>
-                Every detail here will be checked against her certificates
-                before the site goes live.
+                Her degree, fellowship, registration and the hospitals she
+                trained in, as she gave them to us.
               </p>
             </div>
             <div className="tl">
@@ -419,33 +227,49 @@ export default function DoctorPage() {
                 </div>
               ))}
             </div>
-          </div>
-        </section>
 
-        <section className="dq" aria-label="Her approach">
-          <div className="wrap dq-g">
-            <figure className="dq-ph">
-              <img
-                src="/images/doctor/dr-divya-sahai-head-cutout.png"
-                alt="Dr. Divya Sahai smiling"
-                loading="lazy"
-              />
-            </figure>
-            <div>
-              <div className="kicker">
-                <i /> Her promise to patients
+            <div className="dcar" id="career">
+              <div className="dcar-head">
+                <h3 className="dcar-h">
+                  Her <span className="serif">career</span>
+                </h3>
+                <p>From teaching to surgery to her own clinic.</p>
               </div>
-              <ul className="dq-list">
-                {d.promises.map((p, i) => (
-                  <li key={p}>
-                    <b>{String(i + 1).padStart(2, "0")}</b>
-                    <span>{p}</span>
+              <ol className="dcar-list">
+                <span className="dcar-rail" aria-hidden="true">
+                  <i />
+                </span>
+                {d.career.map((c) => (
+                  <li className="dcar-it" key={c.years}>
+                    <span className="dcar-y">{c.years}</span>
+                    <div>
+                      <b>{c.role}</b>
+                      <span>{c.place}</span>
+                    </div>
                   </li>
                 ))}
-              </ul>
+              </ol>
+              <aside className="dcar-res" aria-labelledby="res-h">
+                <small id="res-h">Senior resident at</small>
+                <ul>
+                  {d.residencies.map((r) => (
+                    <li key={r.place}>
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6M12 8v4M10 10h4" />
+                      </svg>
+                      <div>
+                        <b>{r.place}</b>
+                        {r.focus ? <span>{r.focus}</span> : null}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
             </div>
           </div>
         </section>
+
+        <DocPromise promises={d.promises} />
 
         <section className="sec" style={{ paddingTop: 0 }} aria-labelledby="cl-h">
           <div className="wrap">
@@ -498,10 +322,11 @@ export default function DoctorPage() {
         </section>
 
         <CtaBlock
-          heading={ctaSplit[0] ?? "Meet her *in person.*"}
-          text={cta.slice((ctaSplit[0] ?? "").length).trim()}
+          heading={ctaHead}
+          text={cta.slice(ctaHead.length).trim()}
           waTitle="Dr. Divya Sahai"
         />
+        <DocV2Fx />
       </DoctorFx>
       <JsonLd graph={doctorGraph()} />
     </InnerFx>

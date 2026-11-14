@@ -4,13 +4,11 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { finePointer, loadGsap } from "@/components/motion/gsap-client";
 
 /**
- * Doctor page motion, ported from the reference about page: the waterfall
- * hero ticker that speeds up with scroll velocity, the word light-up intro,
- * bento counter and spotlight, the sticky story image wipe, the stacking
- * habit cards, the credential line, the promise list and the clinic mosaic.
- * The story image swap uses an IntersectionObserver so it also works when
- * GSAP fails to load; under reduced motion every animated element stays
- * still (CSS carries the fallbacks).
+ * Doctor page motion for the sections kept from v1: the word light-up
+ * intro, bento counter and spotlight, the credential line and the clinic
+ * mosaic. The hero, story, habits and promise are driven by DocV2Fx. Under
+ * reduced motion every animated element stays still (CSS carries the
+ * fallbacks).
  */
 export function DoctorFx({ children }: { children: ReactNode }) {
   const scope = useRef<HTMLDivElement>(null);
@@ -24,29 +22,6 @@ export function DoctorFx({ children }: { children: ReactNode }) {
     const cleanups: (() => void)[] = [];
     let alive = true;
     let ctx: { revert: () => void } | undefined;
-
-    /* ---- Story chapter swap (functional; no GSAP needed) --------------- */
-    const dsms = q<HTMLElement>(".dsm");
-    const chapters = q<HTMLElement>(".dch");
-    const counter = q<HTMLElement>("#dsN")[0];
-    if (dsms.length && chapters.length) {
-      const io = new IntersectionObserver(
-        (ents) => {
-          ents.forEach((e) => {
-            if (!e.isIntersecting) return;
-            const i = Number((e.target as HTMLElement).dataset.i ?? 0);
-            dsms.forEach((m, mi) => {
-              m.classList.toggle("on", mi === i);
-              m.classList.toggle("was", mi < i);
-            });
-            if (counter) counter.textContent = String(i + 1).padStart(2, "0");
-          });
-        },
-        { rootMargin: "-45% 0px -45% 0px" },
-      );
-      chapters.forEach((c) => io.observe(c));
-      cleanups.push(() => io.disconnect());
-    }
 
     /* ---- Bento spotlight (fine pointers only) -------------------------- */
     if (finePointer()) {
@@ -67,52 +42,6 @@ export function DoctorFx({ children }: { children: ReactNode }) {
       if (!alive || !loaded) return;
       const { gsap, ScrollTrigger } = loaded;
       ctx = gsap.context(() => {
-        // Waterfall: three tracks drift on their own, scroll velocity boosts.
-        const tracks = q<HTMLElement>(".wf-track");
-        if (tracks.length) {
-          const speeds = [26, -34, 22];
-          const ys = tracks.map((t, i) =>
-            speeds[i] < 0 ? -t.scrollHeight / 2 : 0,
-          );
-          let vel = 0;
-          ScrollTrigger.create({
-            onUpdate: (self) => {
-              vel = self.getVelocity();
-            },
-          });
-          gsap.ticker.add((_t: number, dt: number) => {
-            const dtS = dt / 1000;
-            vel *= Math.pow(0.05, dtS);
-            tracks.forEach((tr, i) => {
-              const h = tr.scrollHeight / 2;
-              if (!h) return;
-              const dir = speeds[i] < 0 ? -1 : 1;
-              ys[i] -= (speeds[i] + vel * 0.1 * dir) * dtS;
-              if (ys[i] <= -h) ys[i] += h;
-              if (ys[i] > 0) ys[i] -= h;
-              tr.style.transform = `translate3d(0, ${ys[i]}px, 0)`;
-            });
-          });
-        }
-
-        // Hero: masked lines rise, then text blocks stagger in.
-        gsap.from(".dh-h .ln > span", {
-          yPercent: 110,
-          rotate: 2,
-          duration: 1.2,
-          ease: "expo.out",
-          stagger: 0.09,
-          delay: 0.1,
-        });
-        // [data-hero] is animated by InnerFx, which wraps this page.
-        gsap.from(".wf-col", {
-          opacity: 0,
-          duration: 1.2,
-          ease: "expo.out",
-          stagger: 0.12,
-          delay: 0.2,
-        });
-
         // Intro: words light up one by one as the line scrolls through.
         const words = q<HTMLElement>(".dintro-t .w");
         const intro = q<HTMLElement>(".dintro-t")[0];
@@ -173,41 +102,6 @@ export function DoctorFx({ children }: { children: ReactNode }) {
           });
         }
 
-        // Stacking habit cards: earlier cards shrink under the next.
-        const scards = q<HTMLElement>(".scard");
-        scards.forEach((card, i) => {
-          if (i === scards.length - 1) return;
-          gsap.to(card, {
-            scale: 0.94,
-            opacity: 0.55,
-            ease: "none",
-            scrollTrigger: {
-              trigger: card,
-              start: "top 140px",
-              end: "bottom top",
-              scrub: true,
-            },
-          });
-        });
-        q<SVGSVGElement>(".scard svg").forEach((sv) => {
-          const ps = [
-            ...sv.querySelectorAll<SVGGeometryElement>("path,circle"),
-          ];
-          const lens = ps.map((p) => p.getTotalLength());
-          ps.forEach((p, i) => {
-            p.style.strokeDasharray = `${lens[i]}`;
-            p.style.strokeDashoffset = `${lens[i]}`;
-          });
-          ps.forEach((p) => {
-            gsap.to(p, {
-              strokeDashoffset: 0,
-              duration: 1.2,
-              ease: "power2.out",
-              scrollTrigger: { trigger: sv, start: "top 80%" },
-            });
-          });
-        });
-
         // Credential timeline: the line draws, items rise.
         const tl = q<HTMLElement>(".tl")[0];
         if (tl) {
@@ -232,36 +126,6 @@ export function DoctorFx({ children }: { children: ReactNode }) {
             stagger: 0.12,
             scrollTrigger: { trigger: tl, start: "top 82%" },
           });
-        }
-
-        // Promise list slides in; the cutout drifts with scroll.
-        const dqList = q<HTMLElement>(".dq-list")[0];
-        if (dqList) {
-          gsap.from(dqList.querySelectorAll("li"), {
-            x: 70,
-            opacity: 0,
-            duration: 0.9,
-            ease: "expo.out",
-            stagger: 0.09,
-            scrollTrigger: { trigger: dqList, start: "top 80%" },
-          });
-        }
-        const dqPh = q<HTMLElement>(".dq-ph img")[0];
-        if (dqPh) {
-          gsap.fromTo(
-            dqPh,
-            { yPercent: -7 },
-            {
-              yPercent: 7,
-              ease: "none",
-              scrollTrigger: {
-                trigger: ".dq-ph",
-                start: "top bottom",
-                end: "bottom top",
-                scrub: true,
-              },
-            },
-          );
         }
 
         // Clinic mosaic: figures wipe up, photos drift.

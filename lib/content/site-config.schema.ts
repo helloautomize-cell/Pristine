@@ -28,6 +28,7 @@ export const SiteConfig = z.object({
   }),
   foundingYear: z.string(),
   experienceYears: z.string(),
+  practisingSince: z.string(),
   social: z.object({
     instagram: z.string(),
     facebook: z.string(),
@@ -46,6 +47,8 @@ export const SiteConfig = z.object({
       z.object({ name: z.string(), institution: z.string(), year: z.string() }),
     ),
     registration: z.string(),
+    registrationCouncil: z.string(),
+    registrationNumber: z.string(),
     languages: z.array(z.string()),
     knowsAbout: z.array(z.string()),
   }),
