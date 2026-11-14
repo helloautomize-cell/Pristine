@@ -7,3 +7,12 @@ out/
 next-env.d.ts
 .confirm-report.json
 .DS_Store
+
+# Local server logs and generated QA artifacts.
+*.log
+/qa/screens/
+/qa/*.html
+/qa/*.json
+/qa/*.jsonld
+/qa/*.txt
+/qa/mirror-laser-hair-reduction.md

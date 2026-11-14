@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import Script from "next/script";
 import { useActionState, useEffect, useRef } from "react";
 import { bookAppointment } from "@/app/contact/actions";
@@ -374,7 +375,7 @@ export function BookingForm({
         />
         <span>
           {CONSENT_TEXT.replace("the Privacy Policy", "")}
-          <a href="/privacy-policy/">the Privacy Policy</a>.
+          <Link href="/privacy-policy/">the Privacy Policy</Link>.
         </span>
       </label>
       {errors.consent && <span className="f-err">{errors.consent}</span>}
