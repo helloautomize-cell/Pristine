@@ -1,0 +1,91 @@
+{
+  "name": "Pristine Poliklinic",
+  "legalName": "[CONFIRM legal entity name]",
+  "tagline": "Skin, hair and face, thoughtfully.",
+  "description": "Doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur, run by Dr. Divya Sahai, cosmetic and maxillofacial surgeon (MDS, FFAC).",
+  "url": "https://www.pristinepoliklinic.com",
+  "locale": "en-IN",
+  "address": {
+    "streetAddress": "Gate 2, C-22, Bhagat Singh Marg",
+    "addressLocality": "Tilak Nagar, Jaipur",
+    "addressRegion": "Rajasthan",
+    "postalCode": "302004",
+    "addressCountry": "IN",
+    "landmark": "[CONFIRM nearest landmark]"
+  },
+  "geo": {
+    "latitude": "[CONFIRM from Google Business Profile pin]",
+    "longitude": "[CONFIRM]"
+  },
+  "phone": {
+    "display": "91165 22203",
+    "e164": "+919116522203",
+    "whatsapp": "919116522203"
+  },
+  "email": "pristinepoliklinic@gmail.com",
+  "hours": {
+    "days": "Mo-Su",
+    "opens": "11:00",
+    "closes": "17:00",
+    "display": "Open all 7 days, 11 am to 5 pm",
+    "confirm": "[CONFIRM hours and holiday rule]"
+  },
+  "foundingYear": "[CONFIRM]",
+  "experienceYears": "[CONFIRM]",
+  "social": {
+    "instagram": "https://www.instagram.com/pristinepoliklinic",
+    "facebook": "https://www.facebook.com/profile.php?id=61552377607340",
+    "googleBusinessProfile": "[CONFIRM GBP / Maps share URL]"
+  },
+  "serviceArea": [
+    "Jaipur",
+    "Tilak Nagar",
+    "Raja Park",
+    "Jawahar Nagar",
+    "Malviya Nagar",
+    "C-Scheme",
+    "Bapu Nagar",
+    "[CONFIRM catchment towns]"
+  ],
+  "emergencyLine": "Medical emergency? Call 108 or 112.",
+  "doctor": {
+    "id": "dr-divya-sahai",
+    "name": "Dr. Divya Sahai",
+    "honorific": "Dr.",
+    "credentials": "MDS, FFAC",
+    "title": "Cosmetic and maxillofacial surgeon",
+    "role": "Founder and treating doctor",
+    "qualifications": [
+      {
+        "name": "MDS (Master of Dental Surgery), oral and maxillofacial surgery",
+        "institution": "[CONFIRM]",
+        "year": "[CONFIRM]"
+      },
+      {
+        "name": "FFAC (Fellowship in Facial Aesthetics and Cosmetology)",
+        "institution": "[CONFIRM]",
+        "year": "[CONFIRM]"
+      }
+    ],
+    "registration": "[CONFIRM council and number]",
+    "languages": [
+      "English",
+      "Hindi",
+      "[CONFIRM]"
+    ],
+    "knowsAbout": [
+      "Facial anatomy",
+      "Skin pigmentation",
+      "Acne scars",
+      "Hair fall",
+      "Laser hair reduction",
+      "Dermal fillers",
+      "Anti-wrinkle injections",
+      "Chemical peels",
+      "HIFU skin tightening",
+      "PRP and GFC therapy"
+    ]
+  },
+  "legalLastUpdated": "2026-11-12",
+  "indexable": false
+}

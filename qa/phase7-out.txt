@@ -1,0 +1,1004 @@
+PASS route /: 200
+PASS /: exactly 1 ld+json script — got 1
+PASS /: valid JSON
+PASS /: single @graph
+PASS /: global id #website
+PASS /: global id #clinic
+PASS /: global id #dr-divya-sahai
+PASS /: no [CONFIRM
+PASS /: no em/en dash
+PASS /: no AggregateRating/Review
+PASS /: no offers/price
+PASS /: canonical — https://www.pristinepoliklinic.com/
+PASS /: title = seo-meta.csv — got "Skin and Hair Clinic in Jaipur | Pristine Poliklinic"
+PASS /: title <= 60 — 52
+PASS /: description = seo-meta.csv
+PASS /: description <= 155
+PASS /: og:locale en_IN
+PASS /: og:site_name
+PASS /: twitter card
+PASS /: prelaunch noindex meta
+PASS route /dr-divya-sahai/: 200
+PASS /dr-divya-sahai/: exactly 1 ld+json script — got 1
+PASS /dr-divya-sahai/: valid JSON
+PASS /dr-divya-sahai/: single @graph
+PASS /dr-divya-sahai/: global id #website
+PASS /dr-divya-sahai/: global id #clinic
+PASS /dr-divya-sahai/: global id #dr-divya-sahai
+PASS /dr-divya-sahai/: no [CONFIRM
+PASS /dr-divya-sahai/: no em/en dash
+PASS /dr-divya-sahai/: no AggregateRating/Review
+PASS /dr-divya-sahai/: no offers/price
+PASS /dr-divya-sahai/: canonical — https://www.pristinepoliklinic.com/dr-divya-sahai/
+PASS /dr-divya-sahai/: title = seo-meta.csv — got "Dr. Divya Sahai, Cosmetic Surgeon in Jaipur"
+PASS /dr-divya-sahai/: title <= 60 — 43
+PASS /dr-divya-sahai/: description = seo-meta.csv
+PASS /dr-divya-sahai/: description <= 155
+PASS /dr-divya-sahai/: og:locale en_IN
+PASS /dr-divya-sahai/: og:site_name
+PASS /dr-divya-sahai/: twitter card
+PASS /dr-divya-sahai/: prelaunch noindex meta
+PASS route /treatments/: 200
+PASS /treatments/: exactly 1 ld+json script — got 1
+PASS /treatments/: valid JSON
+PASS /treatments/: single @graph
+PASS /treatments/: global id #website
+PASS /treatments/: global id #clinic
+PASS /treatments/: global id #dr-divya-sahai
+PASS /treatments/: no [CONFIRM
+PASS /treatments/: no em/en dash
+PASS /treatments/: no AggregateRating/Review
+PASS /treatments/: no offers/price
+PASS /treatments/: canonical — https://www.pristinepoliklinic.com/treatments/
+PASS /treatments/: title = seo-meta.csv — got "Skin, Hair and Aesthetic Treatments in Jaipur"
+PASS /treatments/: title <= 60 — 45
+PASS /treatments/: description = seo-meta.csv
+PASS /treatments/: description <= 155
+PASS /treatments/: og:locale en_IN
+PASS /treatments/: og:site_name
+PASS /treatments/: twitter card
+PASS /treatments/: prelaunch noindex meta
+PASS route /treatments/acne-scar-reduction/: 200
+PASS /treatments/acne-scar-reduction/: exactly 1 ld+json script — got 1
+PASS /treatments/acne-scar-reduction/: valid JSON
+PASS /treatments/acne-scar-reduction/: single @graph
+PASS /treatments/acne-scar-reduction/: global id #website
+PASS /treatments/acne-scar-reduction/: global id #clinic
+PASS /treatments/acne-scar-reduction/: global id #dr-divya-sahai
+PASS /treatments/acne-scar-reduction/: no [CONFIRM
+PASS /treatments/acne-scar-reduction/: no em/en dash
+PASS /treatments/acne-scar-reduction/: no AggregateRating/Review
+PASS /treatments/acne-scar-reduction/: no offers/price
+PASS /treatments/acne-scar-reduction/: canonical — https://www.pristinepoliklinic.com/treatments/acne-scar-reduction/
+PASS /treatments/acne-scar-reduction/: title = seo-meta.csv — got "Acne and Scar Treatment in Jaipur | Pristine Poliklinic"
+PASS /treatments/acne-scar-reduction/: title <= 60 — 55
+PASS /treatments/acne-scar-reduction/: description = seo-meta.csv
+PASS /treatments/acne-scar-reduction/: description <= 155
+PASS /treatments/acne-scar-reduction/: og:locale en_IN
+PASS /treatments/acne-scar-reduction/: og:site_name
+PASS /treatments/acne-scar-reduction/: twitter card
+PASS /treatments/acne-scar-reduction/: prelaunch noindex meta
+PASS route /treatments/advanced-hair-regrowth/: 200
+PASS /treatments/advanced-hair-regrowth/: exactly 1 ld+json script — got 1
+PASS /treatments/advanced-hair-regrowth/: valid JSON
+PASS /treatments/advanced-hair-regrowth/: single @graph
+PASS /treatments/advanced-hair-regrowth/: global id #website
+PASS /treatments/advanced-hair-regrowth/: global id #clinic
+PASS /treatments/advanced-hair-regrowth/: global id #dr-divya-sahai
+PASS /treatments/advanced-hair-regrowth/: no [CONFIRM
+PASS /treatments/advanced-hair-regrowth/: no em/en dash
+PASS /treatments/advanced-hair-regrowth/: no AggregateRating/Review
+PASS /treatments/advanced-hair-regrowth/: no offers/price
+PASS /treatments/advanced-hair-regrowth/: canonical — https://www.pristinepoliklinic.com/treatments/advanced-hair-regrowth/
+PASS /treatments/advanced-hair-regrowth/: title = seo-meta.csv — got "Hair Fall and Hair Regrowth Treatment in Jaipur"
+PASS /treatments/advanced-hair-regrowth/: title <= 60 — 47
+PASS /treatments/advanced-hair-regrowth/: description = seo-meta.csv
+PASS /treatments/advanced-hair-regrowth/: description <= 155
+PASS /treatments/advanced-hair-regrowth/: og:locale en_IN
+PASS /treatments/advanced-hair-regrowth/: og:site_name
+PASS /treatments/advanced-hair-regrowth/: twitter card
+PASS /treatments/advanced-hair-regrowth/: prelaunch noindex meta
+PASS route /treatments/anti-aging-facial/: 200
+PASS /treatments/anti-aging-facial/: exactly 1 ld+json script — got 1
+PASS /treatments/anti-aging-facial/: valid JSON
+PASS /treatments/anti-aging-facial/: single @graph
+PASS /treatments/anti-aging-facial/: global id #website
+PASS /treatments/anti-aging-facial/: global id #clinic
+PASS /treatments/anti-aging-facial/: global id #dr-divya-sahai
+PASS /treatments/anti-aging-facial/: no [CONFIRM
+PASS /treatments/anti-aging-facial/: no em/en dash
+PASS /treatments/anti-aging-facial/: no AggregateRating/Review
+PASS /treatments/anti-aging-facial/: no offers/price
+PASS /treatments/anti-aging-facial/: canonical — https://www.pristinepoliklinic.com/treatments/anti-aging-facial/
+PASS /treatments/anti-aging-facial/: title = seo-meta.csv — got "Anti-Aging Facial in Jaipur | Pristine Poliklinic"
+PASS /treatments/anti-aging-facial/: title <= 60 — 49
+PASS /treatments/anti-aging-facial/: description = seo-meta.csv
+PASS /treatments/anti-aging-facial/: description <= 155
+PASS /treatments/anti-aging-facial/: og:locale en_IN
+PASS /treatments/anti-aging-facial/: og:site_name
+PASS /treatments/anti-aging-facial/: twitter card
+PASS /treatments/anti-aging-facial/: prelaunch noindex meta
+PASS route /treatments/anti-wrinkle-injections/: 200
+PASS /treatments/anti-wrinkle-injections/: exactly 1 ld+json script — got 1
+PASS /treatments/anti-wrinkle-injections/: valid JSON
+PASS /treatments/anti-wrinkle-injections/: single @graph
+PASS /treatments/anti-wrinkle-injections/: global id #website
+PASS /treatments/anti-wrinkle-injections/: global id #clinic
+PASS /treatments/anti-wrinkle-injections/: global id #dr-divya-sahai
+PASS /treatments/anti-wrinkle-injections/: no [CONFIRM
+PASS /treatments/anti-wrinkle-injections/: no em/en dash
+PASS /treatments/anti-wrinkle-injections/: no AggregateRating/Review
+PASS /treatments/anti-wrinkle-injections/: no offers/price
+PASS /treatments/anti-wrinkle-injections/: canonical — https://www.pristinepoliklinic.com/treatments/anti-wrinkle-injections/
+PASS /treatments/anti-wrinkle-injections/: title = seo-meta.csv — got "Anti-Wrinkle Injections in Jaipur | Pristine Poliklinic"
+PASS /treatments/anti-wrinkle-injections/: title <= 60 — 55
+PASS /treatments/anti-wrinkle-injections/: description = seo-meta.csv
+PASS /treatments/anti-wrinkle-injections/: description <= 155
+PASS /treatments/anti-wrinkle-injections/: og:locale en_IN
+PASS /treatments/anti-wrinkle-injections/: og:site_name
+PASS /treatments/anti-wrinkle-injections/: twitter card
+PASS /treatments/anti-wrinkle-injections/: prelaunch noindex meta
+PASS route /treatments/chemical-peels/: 200
+PASS /treatments/chemical-peels/: exactly 1 ld+json script — got 1
+PASS /treatments/chemical-peels/: valid JSON
+PASS /treatments/chemical-peels/: single @graph
+PASS /treatments/chemical-peels/: global id #website
+PASS /treatments/chemical-peels/: global id #clinic
+PASS /treatments/chemical-peels/: global id #dr-divya-sahai
+PASS /treatments/chemical-peels/: no [CONFIRM
+PASS /treatments/chemical-peels/: no em/en dash
+PASS /treatments/chemical-peels/: no AggregateRating/Review
+PASS /treatments/chemical-peels/: no offers/price
+PASS /treatments/chemical-peels/: canonical — https://www.pristinepoliklinic.com/treatments/chemical-peels/
+PASS /treatments/chemical-peels/: title = seo-meta.csv — got "Chemical Peels in Jaipur | Pristine Poliklinic"
+PASS /treatments/chemical-peels/: title <= 60 — 46
+PASS /treatments/chemical-peels/: description = seo-meta.csv
+PASS /treatments/chemical-peels/: description <= 155
+PASS /treatments/chemical-peels/: og:locale en_IN
+PASS /treatments/chemical-peels/: og:site_name
+PASS /treatments/chemical-peels/: twitter card
+PASS /treatments/chemical-peels/: prelaunch noindex meta
+PASS route /treatments/dark-circles-reduction/: 200
+PASS /treatments/dark-circles-reduction/: exactly 1 ld+json script — got 1
+PASS /treatments/dark-circles-reduction/: valid JSON
+PASS /treatments/dark-circles-reduction/: single @graph
+PASS /treatments/dark-circles-reduction/: global id #website
+PASS /treatments/dark-circles-reduction/: global id #clinic
+PASS /treatments/dark-circles-reduction/: global id #dr-divya-sahai
+PASS /treatments/dark-circles-reduction/: no [CONFIRM
+PASS /treatments/dark-circles-reduction/: no em/en dash
+PASS /treatments/dark-circles-reduction/: no AggregateRating/Review
+PASS /treatments/dark-circles-reduction/: no offers/price
+PASS /treatments/dark-circles-reduction/: canonical — https://www.pristinepoliklinic.com/treatments/dark-circles-reduction/
+PASS /treatments/dark-circles-reduction/: title = seo-meta.csv — got "Dark Circles Treatment in Jaipur | Pristine Poliklinic"
+PASS /treatments/dark-circles-reduction/: title <= 60 — 54
+PASS /treatments/dark-circles-reduction/: description = seo-meta.csv
+PASS /treatments/dark-circles-reduction/: description <= 155
+PASS /treatments/dark-circles-reduction/: og:locale en_IN
+PASS /treatments/dark-circles-reduction/: og:site_name
+PASS /treatments/dark-circles-reduction/: twitter card
+PASS /treatments/dark-circles-reduction/: prelaunch noindex meta
+PASS route /treatments/dermal-fillers/: 200
+PASS /treatments/dermal-fillers/: exactly 1 ld+json script — got 1
+PASS /treatments/dermal-fillers/: valid JSON
+PASS /treatments/dermal-fillers/: single @graph
+PASS /treatments/dermal-fillers/: global id #website
+PASS /treatments/dermal-fillers/: global id #clinic
+PASS /treatments/dermal-fillers/: global id #dr-divya-sahai
+PASS /treatments/dermal-fillers/: no [CONFIRM
+PASS /treatments/dermal-fillers/: no em/en dash
+PASS /treatments/dermal-fillers/: no AggregateRating/Review
+PASS /treatments/dermal-fillers/: no offers/price
+PASS /treatments/dermal-fillers/: canonical — https://www.pristinepoliklinic.com/treatments/dermal-fillers/
+PASS /treatments/dermal-fillers/: title = seo-meta.csv — got "Dermal Fillers in Jaipur | Pristine Poliklinic"
+PASS /treatments/dermal-fillers/: title <= 60 — 46
+PASS /treatments/dermal-fillers/: description = seo-meta.csv
+PASS /treatments/dermal-fillers/: description <= 155
+PASS /treatments/dermal-fillers/: og:locale en_IN
+PASS /treatments/dermal-fillers/: og:site_name
+PASS /treatments/dermal-fillers/: twitter card
+PASS /treatments/dermal-fillers/: prelaunch noindex meta
+PASS route /treatments/hifu-skin-tightening/: 200
+PASS /treatments/hifu-skin-tightening/: exactly 1 ld+json script — got 1
+PASS /treatments/hifu-skin-tightening/: valid JSON
+PASS /treatments/hifu-skin-tightening/: single @graph
+PASS /treatments/hifu-skin-tightening/: global id #website
+PASS /treatments/hifu-skin-tightening/: global id #clinic
+PASS /treatments/hifu-skin-tightening/: global id #dr-divya-sahai
+PASS /treatments/hifu-skin-tightening/: no [CONFIRM
+PASS /treatments/hifu-skin-tightening/: no em/en dash
+PASS /treatments/hifu-skin-tightening/: no AggregateRating/Review
+PASS /treatments/hifu-skin-tightening/: no offers/price
+PASS /treatments/hifu-skin-tightening/: canonical — https://www.pristinepoliklinic.com/treatments/hifu-skin-tightening/
+PASS /treatments/hifu-skin-tightening/: title = seo-meta.csv — got "HIFU Skin Tightening in Jaipur | Pristine Poliklinic"
+PASS /treatments/hifu-skin-tightening/: title <= 60 — 52
+PASS /treatments/hifu-skin-tightening/: description = seo-meta.csv
+PASS /treatments/hifu-skin-tightening/: description <= 155
+PASS /treatments/hifu-skin-tightening/: og:locale en_IN
+PASS /treatments/hifu-skin-tightening/: og:site_name
+PASS /treatments/hifu-skin-tightening/: twitter card
+PASS /treatments/hifu-skin-tightening/: prelaunch noindex meta
+PASS route /treatments/hydrating-medical-facial/: 200
+PASS /treatments/hydrating-medical-facial/: exactly 1 ld+json script — got 1
+PASS /treatments/hydrating-medical-facial/: valid JSON
+PASS /treatments/hydrating-medical-facial/: single @graph
+PASS /treatments/hydrating-medical-facial/: global id #website
+PASS /treatments/hydrating-medical-facial/: global id #clinic
+PASS /treatments/hydrating-medical-facial/: global id #dr-divya-sahai
+PASS /treatments/hydrating-medical-facial/: no [CONFIRM
+PASS /treatments/hydrating-medical-facial/: no em/en dash
+PASS /treatments/hydrating-medical-facial/: no AggregateRating/Review
+PASS /treatments/hydrating-medical-facial/: no offers/price
+PASS /treatments/hydrating-medical-facial/: canonical — https://www.pristinepoliklinic.com/treatments/hydrating-medical-facial/
+PASS /treatments/hydrating-medical-facial/: title = seo-meta.csv — got "Hydrating Medical Facial in Jaipur | Pristine Poliklinic"
+PASS /treatments/hydrating-medical-facial/: title <= 60 — 56
+PASS /treatments/hydrating-medical-facial/: description = seo-meta.csv
+PASS /treatments/hydrating-medical-facial/: description <= 155
+PASS /treatments/hydrating-medical-facial/: og:locale en_IN
+PASS /treatments/hydrating-medical-facial/: og:site_name
+PASS /treatments/hydrating-medical-facial/: twitter card
+PASS /treatments/hydrating-medical-facial/: prelaunch noindex meta
+PASS route /treatments/large-pores-minimisation/: 200
+PASS /treatments/large-pores-minimisation/: exactly 1 ld+json script — got 1
+PASS /treatments/large-pores-minimisation/: valid JSON
+PASS /treatments/large-pores-minimisation/: single @graph
+PASS /treatments/large-pores-minimisation/: global id #website
+PASS /treatments/large-pores-minimisation/: global id #clinic
+PASS /treatments/large-pores-minimisation/: global id #dr-divya-sahai
+PASS /treatments/large-pores-minimisation/: no [CONFIRM
+PASS /treatments/large-pores-minimisation/: no em/en dash
+PASS /treatments/large-pores-minimisation/: no AggregateRating/Review
+PASS /treatments/large-pores-minimisation/: no offers/price
+PASS /treatments/large-pores-minimisation/: canonical — https://www.pristinepoliklinic.com/treatments/large-pores-minimisation/
+PASS /treatments/large-pores-minimisation/: title = seo-meta.csv — got "Large Pores Treatment in Jaipur | Pristine Poliklinic"
+PASS /treatments/large-pores-minimisation/: title <= 60 — 53
+PASS /treatments/large-pores-minimisation/: description = seo-meta.csv
+PASS /treatments/large-pores-minimisation/: description <= 155
+PASS /treatments/large-pores-minimisation/: og:locale en_IN
+PASS /treatments/large-pores-minimisation/: og:site_name
+PASS /treatments/large-pores-minimisation/: twitter card
+PASS /treatments/large-pores-minimisation/: prelaunch noindex meta
+PASS route /treatments/laser-hair-reduction/: 200
+PASS /treatments/laser-hair-reduction/: exactly 1 ld+json script — got 1
+PASS /treatments/laser-hair-reduction/: valid JSON
+PASS /treatments/laser-hair-reduction/: single @graph
+PASS /treatments/laser-hair-reduction/: global id #website
+PASS /treatments/laser-hair-reduction/: global id #clinic
+PASS /treatments/laser-hair-reduction/: global id #dr-divya-sahai
+PASS /treatments/laser-hair-reduction/: no [CONFIRM
+PASS /treatments/laser-hair-reduction/: no em/en dash
+PASS /treatments/laser-hair-reduction/: no AggregateRating/Review
+PASS /treatments/laser-hair-reduction/: no offers/price
+PASS /treatments/laser-hair-reduction/: canonical — https://www.pristinepoliklinic.com/treatments/laser-hair-reduction/
+PASS /treatments/laser-hair-reduction/: title = seo-meta.csv — got "Laser Hair Reduction in Jaipur | Pristine Poliklinic"
+PASS /treatments/laser-hair-reduction/: title <= 60 — 52
+PASS /treatments/laser-hair-reduction/: description = seo-meta.csv
+PASS /treatments/laser-hair-reduction/: description <= 155
+PASS /treatments/laser-hair-reduction/: og:locale en_IN
+PASS /treatments/laser-hair-reduction/: og:site_name
+PASS /treatments/laser-hair-reduction/: twitter card
+PASS /treatments/laser-hair-reduction/: prelaunch noindex meta
+PASS route /treatments/laser-pigmentation-reduction/: 200
+PASS /treatments/laser-pigmentation-reduction/: exactly 1 ld+json script — got 1
+PASS /treatments/laser-pigmentation-reduction/: valid JSON
+PASS /treatments/laser-pigmentation-reduction/: single @graph
+PASS /treatments/laser-pigmentation-reduction/: global id #website
+PASS /treatments/laser-pigmentation-reduction/: global id #clinic
+PASS /treatments/laser-pigmentation-reduction/: global id #dr-divya-sahai
+PASS /treatments/laser-pigmentation-reduction/: no [CONFIRM
+PASS /treatments/laser-pigmentation-reduction/: no em/en dash
+PASS /treatments/laser-pigmentation-reduction/: no AggregateRating/Review
+PASS /treatments/laser-pigmentation-reduction/: no offers/price
+PASS /treatments/laser-pigmentation-reduction/: canonical — https://www.pristinepoliklinic.com/treatments/laser-pigmentation-reduction/
+PASS /treatments/laser-pigmentation-reduction/: title = seo-meta.csv — got "Laser Pigmentation Treatment in Jaipur | Pristine Poliklinic"
+PASS /treatments/laser-pigmentation-reduction/: title <= 60 — 60
+PASS /treatments/laser-pigmentation-reduction/: description = seo-meta.csv
+PASS /treatments/laser-pigmentation-reduction/: description <= 155
+PASS /treatments/laser-pigmentation-reduction/: og:locale en_IN
+PASS /treatments/laser-pigmentation-reduction/: og:site_name
+PASS /treatments/laser-pigmentation-reduction/: twitter card
+PASS /treatments/laser-pigmentation-reduction/: prelaunch noindex meta
+PASS route /treatments/laser-tattoo-removal/: 200
+PASS /treatments/laser-tattoo-removal/: exactly 1 ld+json script — got 1
+PASS /treatments/laser-tattoo-removal/: valid JSON
+PASS /treatments/laser-tattoo-removal/: single @graph
+PASS /treatments/laser-tattoo-removal/: global id #website
+PASS /treatments/laser-tattoo-removal/: global id #clinic
+PASS /treatments/laser-tattoo-removal/: global id #dr-divya-sahai
+PASS /treatments/laser-tattoo-removal/: no [CONFIRM
+PASS /treatments/laser-tattoo-removal/: no em/en dash
+PASS /treatments/laser-tattoo-removal/: no AggregateRating/Review
+PASS /treatments/laser-tattoo-removal/: no offers/price
+PASS /treatments/laser-tattoo-removal/: canonical — https://www.pristinepoliklinic.com/treatments/laser-tattoo-removal/
+PASS /treatments/laser-tattoo-removal/: title = seo-meta.csv — got "Laser Tattoo Removal in Jaipur | Pristine Poliklinic"
+PASS /treatments/laser-tattoo-removal/: title <= 60 — 52
+PASS /treatments/laser-tattoo-removal/: description = seo-meta.csv
+PASS /treatments/laser-tattoo-removal/: description <= 155
+PASS /treatments/laser-tattoo-removal/: og:locale en_IN
+PASS /treatments/laser-tattoo-removal/: og:site_name
+PASS /treatments/laser-tattoo-removal/: twitter card
+PASS /treatments/laser-tattoo-removal/: prelaunch noindex meta
+PASS route /treatments/non-surgical-facelift/: 200
+PASS /treatments/non-surgical-facelift/: exactly 1 ld+json script — got 1
+PASS /treatments/non-surgical-facelift/: valid JSON
+PASS /treatments/non-surgical-facelift/: single @graph
+PASS /treatments/non-surgical-facelift/: global id #website
+PASS /treatments/non-surgical-facelift/: global id #clinic
+PASS /treatments/non-surgical-facelift/: global id #dr-divya-sahai
+PASS /treatments/non-surgical-facelift/: no [CONFIRM
+PASS /treatments/non-surgical-facelift/: no em/en dash
+PASS /treatments/non-surgical-facelift/: no AggregateRating/Review
+PASS /treatments/non-surgical-facelift/: no offers/price
+PASS /treatments/non-surgical-facelift/: canonical — https://www.pristinepoliklinic.com/treatments/non-surgical-facelift/
+PASS /treatments/non-surgical-facelift/: title = seo-meta.csv — got "Non-Surgical Facelift in Jaipur | Pristine Poliklinic"
+PASS /treatments/non-surgical-facelift/: title <= 60 — 53
+PASS /treatments/non-surgical-facelift/: description = seo-meta.csv
+PASS /treatments/non-surgical-facelift/: description <= 155
+PASS /treatments/non-surgical-facelift/: og:locale en_IN
+PASS /treatments/non-surgical-facelift/: og:site_name
+PASS /treatments/non-surgical-facelift/: twitter card
+PASS /treatments/non-surgical-facelift/: prelaunch noindex meta
+PASS route /treatments/pigmentation-melasma/: 200
+PASS /treatments/pigmentation-melasma/: exactly 1 ld+json script — got 1
+PASS /treatments/pigmentation-melasma/: valid JSON
+PASS /treatments/pigmentation-melasma/: single @graph
+PASS /treatments/pigmentation-melasma/: global id #website
+PASS /treatments/pigmentation-melasma/: global id #clinic
+PASS /treatments/pigmentation-melasma/: global id #dr-divya-sahai
+PASS /treatments/pigmentation-melasma/: no [CONFIRM
+PASS /treatments/pigmentation-melasma/: no em/en dash
+PASS /treatments/pigmentation-melasma/: no AggregateRating/Review
+PASS /treatments/pigmentation-melasma/: no offers/price
+PASS /treatments/pigmentation-melasma/: canonical — https://www.pristinepoliklinic.com/treatments/pigmentation-melasma/
+PASS /treatments/pigmentation-melasma/: title = seo-meta.csv — got "Pigmentation and Melasma Treatment in Jaipur"
+PASS /treatments/pigmentation-melasma/: title <= 60 — 44
+PASS /treatments/pigmentation-melasma/: description = seo-meta.csv
+PASS /treatments/pigmentation-melasma/: description <= 155
+PASS /treatments/pigmentation-melasma/: og:locale en_IN
+PASS /treatments/pigmentation-melasma/: og:site_name
+PASS /treatments/pigmentation-melasma/: twitter card
+PASS /treatments/pigmentation-melasma/: prelaunch noindex meta
+PASS route /treatments/prp-gfc-therapy/: 200
+PASS /treatments/prp-gfc-therapy/: exactly 1 ld+json script — got 1
+PASS /treatments/prp-gfc-therapy/: valid JSON
+PASS /treatments/prp-gfc-therapy/: single @graph
+PASS /treatments/prp-gfc-therapy/: global id #website
+PASS /treatments/prp-gfc-therapy/: global id #clinic
+PASS /treatments/prp-gfc-therapy/: global id #dr-divya-sahai
+PASS /treatments/prp-gfc-therapy/: no [CONFIRM
+PASS /treatments/prp-gfc-therapy/: no em/en dash
+PASS /treatments/prp-gfc-therapy/: no AggregateRating/Review
+PASS /treatments/prp-gfc-therapy/: no offers/price
+PASS /treatments/prp-gfc-therapy/: canonical — https://www.pristinepoliklinic.com/treatments/prp-gfc-therapy/
+PASS /treatments/prp-gfc-therapy/: title = seo-meta.csv — got "PRP and GFC Hair Treatment in Jaipur | Pristine Poliklinic"
+PASS /treatments/prp-gfc-therapy/: title <= 60 — 58
+PASS /treatments/prp-gfc-therapy/: description = seo-meta.csv
+PASS /treatments/prp-gfc-therapy/: description <= 155
+PASS /treatments/prp-gfc-therapy/: og:locale en_IN
+PASS /treatments/prp-gfc-therapy/: og:site_name
+PASS /treatments/prp-gfc-therapy/: twitter card
+PASS /treatments/prp-gfc-therapy/: prelaunch noindex meta
+PASS route /treatments/skin-rejuvenation/: 200
+PASS /treatments/skin-rejuvenation/: exactly 1 ld+json script — got 1
+PASS /treatments/skin-rejuvenation/: valid JSON
+PASS /treatments/skin-rejuvenation/: single @graph
+PASS /treatments/skin-rejuvenation/: global id #website
+PASS /treatments/skin-rejuvenation/: global id #clinic
+PASS /treatments/skin-rejuvenation/: global id #dr-divya-sahai
+PASS /treatments/skin-rejuvenation/: no [CONFIRM
+PASS /treatments/skin-rejuvenation/: no em/en dash
+PASS /treatments/skin-rejuvenation/: no AggregateRating/Review
+PASS /treatments/skin-rejuvenation/: no offers/price
+PASS /treatments/skin-rejuvenation/: canonical — https://www.pristinepoliklinic.com/treatments/skin-rejuvenation/
+PASS /treatments/skin-rejuvenation/: title = seo-meta.csv — got "Skin Rejuvenation in Jaipur | Pristine Poliklinic"
+PASS /treatments/skin-rejuvenation/: title <= 60 — 49
+PASS /treatments/skin-rejuvenation/: description = seo-meta.csv
+PASS /treatments/skin-rejuvenation/: description <= 155
+PASS /treatments/skin-rejuvenation/: og:locale en_IN
+PASS /treatments/skin-rejuvenation/: og:site_name
+PASS /treatments/skin-rejuvenation/: twitter card
+PASS /treatments/skin-rejuvenation/: prelaunch noindex meta
+PASS route /contact/: 200
+PASS /contact/: exactly 1 ld+json script — got 1
+PASS /contact/: valid JSON
+PASS /contact/: single @graph
+PASS /contact/: global id #website
+PASS /contact/: global id #clinic
+PASS /contact/: global id #dr-divya-sahai
+PASS /contact/: no [CONFIRM
+PASS /contact/: no em/en dash
+PASS /contact/: no AggregateRating/Review
+PASS /contact/: no offers/price
+PASS /contact/: canonical — https://www.pristinepoliklinic.com/contact/
+PASS /contact/: title = seo-meta.csv — got "Book a Consultation | Pristine Poliklinic Jaipur"
+PASS /contact/: title <= 60 — 48
+PASS /contact/: description = seo-meta.csv
+PASS /contact/: description <= 155
+PASS /contact/: og:locale en_IN
+PASS /contact/: og:site_name
+PASS /contact/: twitter card
+PASS /contact/: prelaunch noindex meta
+PASS route /faq/: 200
+PASS /faq/: exactly 1 ld+json script — got 1
+PASS /faq/: valid JSON
+PASS /faq/: single @graph
+PASS /faq/: global id #website
+PASS /faq/: global id #clinic
+PASS /faq/: global id #dr-divya-sahai
+PASS /faq/: no [CONFIRM
+PASS /faq/: no em/en dash
+PASS /faq/: no AggregateRating/Review
+PASS /faq/: no offers/price
+PASS /faq/: canonical — https://www.pristinepoliklinic.com/faq/
+PASS /faq/: title = seo-meta.csv — got "Questions About Visiting Pristine Poliklinic, Jaipur"
+PASS /faq/: title <= 60 — 52
+PASS /faq/: description = seo-meta.csv
+PASS /faq/: description <= 155
+PASS /faq/: og:locale en_IN
+PASS /faq/: og:site_name
+PASS /faq/: twitter card
+PASS /faq/: prelaunch noindex meta
+PASS route /journal/: 200
+PASS /journal/: exactly 1 ld+json script — got 1
+PASS /journal/: valid JSON
+PASS /journal/: single @graph
+PASS /journal/: global id #website
+PASS /journal/: global id #clinic
+PASS /journal/: global id #dr-divya-sahai
+PASS /journal/: no [CONFIRM
+PASS /journal/: no em/en dash
+PASS /journal/: no AggregateRating/Review
+PASS /journal/: no offers/price
+PASS /journal/: canonical — https://www.pristinepoliklinic.com/journal/
+PASS /journal/: title = seo-meta.csv — got "Skin and Hair Journal by Dr. Divya Sahai"
+PASS /journal/: title <= 60 — 40
+PASS /journal/: description = seo-meta.csv
+PASS /journal/: description <= 155
+PASS /journal/: og:locale en_IN
+PASS /journal/: og:site_name
+PASS /journal/: twitter card
+PASS /journal/: prelaunch noindex meta
+PASS route /journal/ageing-well-practical-advice/: 200
+PASS /journal/ageing-well-practical-advice/: exactly 1 ld+json script — got 1
+PASS /journal/ageing-well-practical-advice/: valid JSON
+PASS /journal/ageing-well-practical-advice/: single @graph
+PASS /journal/ageing-well-practical-advice/: global id #website
+PASS /journal/ageing-well-practical-advice/: global id #clinic
+PASS /journal/ageing-well-practical-advice/: global id #dr-divya-sahai
+PASS /journal/ageing-well-practical-advice/: no [CONFIRM
+PASS /journal/ageing-well-practical-advice/: no em/en dash
+PASS /journal/ageing-well-practical-advice/: no AggregateRating/Review
+PASS /journal/ageing-well-practical-advice/: no offers/price
+PASS /journal/ageing-well-practical-advice/: canonical — https://www.pristinepoliklinic.com/journal/ageing-well-practical-advice/
+PASS /journal/ageing-well-practical-advice/: title = seo-meta.csv — got "Ageing Well: Practical Skin Advice from a Cosmetic Surgeon"
+PASS /journal/ageing-well-practical-advice/: title <= 60 — 58
+PASS /journal/ageing-well-practical-advice/: description = seo-meta.csv
+PASS /journal/ageing-well-practical-advice/: description <= 155
+PASS /journal/ageing-well-practical-advice/: og:locale en_IN
+PASS /journal/ageing-well-practical-advice/: og:site_name
+PASS /journal/ageing-well-practical-advice/: twitter card
+PASS /journal/ageing-well-practical-advice/: prelaunch noindex meta
+PASS route /journal/anti-wrinkle-injections-before-your-first-session/: 200
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: exactly 1 ld+json script — got 1
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: valid JSON
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: single @graph
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: global id #website
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: global id #clinic
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: global id #dr-divya-sahai
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: no [CONFIRM
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: no em/en dash
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: no AggregateRating/Review
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: no offers/price
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: canonical — https://www.pristinepoliklinic.com/journal/anti-wrinkle-injections-before-your-first-session/
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: title = seo-meta.csv — got "Anti-Wrinkle Injections: Before Your First Session"
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: title <= 60 — 50
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: description = seo-meta.csv
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: description <= 155
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: og:locale en_IN
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: og:site_name
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: twitter card
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: prelaunch noindex meta
+PASS route /journal/how-to-choose-a-skin-clinic-in-jaipur/: 200
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: exactly 1 ld+json script — got 1
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: valid JSON
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: single @graph
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: global id #website
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: global id #clinic
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: global id #dr-divya-sahai
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: no [CONFIRM
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: no em/en dash
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: no AggregateRating/Review
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: no offers/price
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: canonical — https://www.pristinepoliklinic.com/journal/how-to-choose-a-skin-clinic-in-jaipur/
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: title = seo-meta.csv — got "How to Choose a Skin Clinic in Jaipur | Pristine Poliklinic"
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: title <= 60 — 59
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: description = seo-meta.csv
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: description <= 155
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: og:locale en_IN
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: og:site_name
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: twitter card
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: prelaunch noindex meta
+PASS route /journal/laser-hair-reduction-packages-explained/: 200
+PASS /journal/laser-hair-reduction-packages-explained/: exactly 1 ld+json script — got 1
+PASS /journal/laser-hair-reduction-packages-explained/: valid JSON
+PASS /journal/laser-hair-reduction-packages-explained/: single @graph
+PASS /journal/laser-hair-reduction-packages-explained/: global id #website
+PASS /journal/laser-hair-reduction-packages-explained/: global id #clinic
+PASS /journal/laser-hair-reduction-packages-explained/: global id #dr-divya-sahai
+PASS /journal/laser-hair-reduction-packages-explained/: no [CONFIRM
+PASS /journal/laser-hair-reduction-packages-explained/: no em/en dash
+PASS /journal/laser-hair-reduction-packages-explained/: no AggregateRating/Review
+PASS /journal/laser-hair-reduction-packages-explained/: no offers/price
+PASS /journal/laser-hair-reduction-packages-explained/: canonical — https://www.pristinepoliklinic.com/journal/laser-hair-reduction-packages-explained/
+PASS /journal/laser-hair-reduction-packages-explained/: title = seo-meta.csv — got "Laser Hair Reduction Packages: What to Check Before You Pay"
+PASS /journal/laser-hair-reduction-packages-explained/: title <= 60 — 59
+PASS /journal/laser-hair-reduction-packages-explained/: description = seo-meta.csv
+PASS /journal/laser-hair-reduction-packages-explained/: description <= 155
+PASS /journal/laser-hair-reduction-packages-explained/: og:locale en_IN
+PASS /journal/laser-hair-reduction-packages-explained/: og:site_name
+PASS /journal/laser-hair-reduction-packages-explained/: twitter card
+PASS /journal/laser-hair-reduction-packages-explained/: prelaunch noindex meta
+PASS route /journal/medical-facials-questions-answered/: 200
+PASS /journal/medical-facials-questions-answered/: exactly 1 ld+json script — got 1
+PASS /journal/medical-facials-questions-answered/: valid JSON
+PASS /journal/medical-facials-questions-answered/: single @graph
+PASS /journal/medical-facials-questions-answered/: global id #website
+PASS /journal/medical-facials-questions-answered/: global id #clinic
+PASS /journal/medical-facials-questions-answered/: global id #dr-divya-sahai
+PASS /journal/medical-facials-questions-answered/: no [CONFIRM
+PASS /journal/medical-facials-questions-answered/: no em/en dash
+PASS /journal/medical-facials-questions-answered/: no AggregateRating/Review
+PASS /journal/medical-facials-questions-answered/: no offers/price
+PASS /journal/medical-facials-questions-answered/: canonical — https://www.pristinepoliklinic.com/journal/medical-facials-questions-answered/
+PASS /journal/medical-facials-questions-answered/: title = seo-meta.csv — got "Medical Facials: Common Questions, Answered"
+PASS /journal/medical-facials-questions-answered/: title <= 60 — 43
+PASS /journal/medical-facials-questions-answered/: description = seo-meta.csv
+PASS /journal/medical-facials-questions-answered/: description <= 155
+PASS /journal/medical-facials-questions-answered/: og:locale en_IN
+PASS /journal/medical-facials-questions-answered/: og:site_name
+PASS /journal/medical-facials-questions-answered/: twitter card
+PASS /journal/medical-facials-questions-answered/: prelaunch noindex meta
+PASS route /journal/what-causes-pigmentation/: 200
+PASS /journal/what-causes-pigmentation/: exactly 1 ld+json script — got 1
+PASS /journal/what-causes-pigmentation/: valid JSON
+PASS /journal/what-causes-pigmentation/: single @graph
+PASS /journal/what-causes-pigmentation/: global id #website
+PASS /journal/what-causes-pigmentation/: global id #clinic
+PASS /journal/what-causes-pigmentation/: global id #dr-divya-sahai
+PASS /journal/what-causes-pigmentation/: no [CONFIRM
+PASS /journal/what-causes-pigmentation/: no em/en dash
+PASS /journal/what-causes-pigmentation/: no AggregateRating/Review
+PASS /journal/what-causes-pigmentation/: no offers/price
+PASS /journal/what-causes-pigmentation/: canonical — https://www.pristinepoliklinic.com/journal/what-causes-pigmentation/
+PASS /journal/what-causes-pigmentation/: title = seo-meta.csv — got "What Causes Pigmentation, and How It Is Treated"
+PASS /journal/what-causes-pigmentation/: title <= 60 — 47
+PASS /journal/what-causes-pigmentation/: description = seo-meta.csv
+PASS /journal/what-causes-pigmentation/: description <= 155
+PASS /journal/what-causes-pigmentation/: og:locale en_IN
+PASS /journal/what-causes-pigmentation/: og:site_name
+PASS /journal/what-causes-pigmentation/: twitter card
+PASS /journal/what-causes-pigmentation/: prelaunch noindex meta
+PASS route /journal/why-hair-falls-and-what-can-help/: 200
+PASS /journal/why-hair-falls-and-what-can-help/: exactly 1 ld+json script — got 1
+PASS /journal/why-hair-falls-and-what-can-help/: valid JSON
+PASS /journal/why-hair-falls-and-what-can-help/: single @graph
+PASS /journal/why-hair-falls-and-what-can-help/: global id #website
+PASS /journal/why-hair-falls-and-what-can-help/: global id #clinic
+PASS /journal/why-hair-falls-and-what-can-help/: global id #dr-divya-sahai
+PASS /journal/why-hair-falls-and-what-can-help/: no [CONFIRM
+PASS /journal/why-hair-falls-and-what-can-help/: no em/en dash
+PASS /journal/why-hair-falls-and-what-can-help/: no AggregateRating/Review
+PASS /journal/why-hair-falls-and-what-can-help/: no offers/price
+PASS /journal/why-hair-falls-and-what-can-help/: canonical — https://www.pristinepoliklinic.com/journal/why-hair-falls-and-what-can-help/
+PASS /journal/why-hair-falls-and-what-can-help/: title = seo-meta.csv — got "Why Hair Falls, and What Can Help | Pristine Poliklinic"
+PASS /journal/why-hair-falls-and-what-can-help/: title <= 60 — 55
+PASS /journal/why-hair-falls-and-what-can-help/: description = seo-meta.csv
+PASS /journal/why-hair-falls-and-what-can-help/: description <= 155
+PASS /journal/why-hair-falls-and-what-can-help/: og:locale en_IN
+PASS /journal/why-hair-falls-and-what-can-help/: og:site_name
+PASS /journal/why-hair-falls-and-what-can-help/: twitter card
+PASS /journal/why-hair-falls-and-what-can-help/: prelaunch noindex meta
+PASS route /accessibility/: 200
+PASS /accessibility/: exactly 1 ld+json script — got 1
+PASS /accessibility/: valid JSON
+PASS /accessibility/: single @graph
+PASS /accessibility/: global id #website
+PASS /accessibility/: global id #clinic
+PASS /accessibility/: global id #dr-divya-sahai
+PASS /accessibility/: no [CONFIRM
+PASS /accessibility/: no em/en dash
+PASS /accessibility/: no AggregateRating/Review
+PASS /accessibility/: no offers/price
+PASS /accessibility/: canonical — https://www.pristinepoliklinic.com/accessibility/
+PASS /accessibility/: title = seo-meta.csv — got "Accessibility Statement | Pristine Poliklinic"
+PASS /accessibility/: title <= 60 — 45
+PASS /accessibility/: description = seo-meta.csv
+PASS /accessibility/: description <= 155
+PASS /accessibility/: og:locale en_IN
+PASS /accessibility/: og:site_name
+PASS /accessibility/: twitter card
+PASS /accessibility/: prelaunch noindex meta
+PASS route /appointments-and-refunds/: 200
+PASS /appointments-and-refunds/: exactly 1 ld+json script — got 1
+PASS /appointments-and-refunds/: valid JSON
+PASS /appointments-and-refunds/: single @graph
+PASS /appointments-and-refunds/: global id #website
+PASS /appointments-and-refunds/: global id #clinic
+PASS /appointments-and-refunds/: global id #dr-divya-sahai
+PASS /appointments-and-refunds/: no [CONFIRM
+PASS /appointments-and-refunds/: no em/en dash
+PASS /appointments-and-refunds/: no AggregateRating/Review
+PASS /appointments-and-refunds/: no offers/price
+PASS /appointments-and-refunds/: canonical — https://www.pristinepoliklinic.com/appointments-and-refunds/
+PASS /appointments-and-refunds/: title = seo-meta.csv — got "Appointment, Cancellation and Refund Policy"
+PASS /appointments-and-refunds/: title <= 60 — 43
+PASS /appointments-and-refunds/: description = seo-meta.csv
+PASS /appointments-and-refunds/: description <= 155
+PASS /appointments-and-refunds/: og:locale en_IN
+PASS /appointments-and-refunds/: og:site_name
+PASS /appointments-and-refunds/: twitter card
+PASS /appointments-and-refunds/: prelaunch noindex meta
+PASS route /editorial-policy/: 200
+PASS /editorial-policy/: exactly 1 ld+json script — got 1
+PASS /editorial-policy/: valid JSON
+PASS /editorial-policy/: single @graph
+PASS /editorial-policy/: global id #website
+PASS /editorial-policy/: global id #clinic
+PASS /editorial-policy/: global id #dr-divya-sahai
+PASS /editorial-policy/: no [CONFIRM
+PASS /editorial-policy/: no em/en dash
+PASS /editorial-policy/: no AggregateRating/Review
+PASS /editorial-policy/: no offers/price
+PASS /editorial-policy/: canonical — https://www.pristinepoliklinic.com/editorial-policy/
+PASS /editorial-policy/: title = seo-meta.csv — got "Editorial and Medical Review Policy | Pristine Poliklinic"
+PASS /editorial-policy/: title <= 60 — 57
+PASS /editorial-policy/: description = seo-meta.csv
+PASS /editorial-policy/: description <= 155
+PASS /editorial-policy/: og:locale en_IN
+PASS /editorial-policy/: og:site_name
+PASS /editorial-policy/: twitter card
+PASS /editorial-policy/: prelaunch noindex meta
+PASS route /medical-disclaimer/: 200
+PASS /medical-disclaimer/: exactly 1 ld+json script — got 1
+PASS /medical-disclaimer/: valid JSON
+PASS /medical-disclaimer/: single @graph
+PASS /medical-disclaimer/: global id #website
+PASS /medical-disclaimer/: global id #clinic
+PASS /medical-disclaimer/: global id #dr-divya-sahai
+PASS /medical-disclaimer/: no [CONFIRM
+PASS /medical-disclaimer/: no em/en dash
+PASS /medical-disclaimer/: no AggregateRating/Review
+PASS /medical-disclaimer/: no offers/price
+PASS /medical-disclaimer/: canonical — https://www.pristinepoliklinic.com/medical-disclaimer/
+PASS /medical-disclaimer/: title = seo-meta.csv — got "Medical Disclaimer | Pristine Poliklinic"
+PASS /medical-disclaimer/: title <= 60 — 40
+PASS /medical-disclaimer/: description = seo-meta.csv
+PASS /medical-disclaimer/: description <= 155
+PASS /medical-disclaimer/: og:locale en_IN
+PASS /medical-disclaimer/: og:site_name
+PASS /medical-disclaimer/: twitter card
+PASS /medical-disclaimer/: prelaunch noindex meta
+PASS route /patient-rights/: 200
+PASS /patient-rights/: exactly 1 ld+json script — got 1
+PASS /patient-rights/: valid JSON
+PASS /patient-rights/: single @graph
+PASS /patient-rights/: global id #website
+PASS /patient-rights/: global id #clinic
+PASS /patient-rights/: global id #dr-divya-sahai
+PASS /patient-rights/: no [CONFIRM
+PASS /patient-rights/: no em/en dash
+PASS /patient-rights/: no AggregateRating/Review
+PASS /patient-rights/: no offers/price
+PASS /patient-rights/: canonical — https://www.pristinepoliklinic.com/patient-rights/
+PASS /patient-rights/: title = seo-meta.csv — got "Patient Rights and Responsibilities | Pristine Poliklinic"
+PASS /patient-rights/: title <= 60 — 57
+PASS /patient-rights/: description = seo-meta.csv
+PASS /patient-rights/: description <= 155
+PASS /patient-rights/: og:locale en_IN
+PASS /patient-rights/: og:site_name
+PASS /patient-rights/: twitter card
+PASS /patient-rights/: prelaunch noindex meta
+PASS route /privacy-policy/: 200
+PASS /privacy-policy/: exactly 1 ld+json script — got 1
+PASS /privacy-policy/: valid JSON
+PASS /privacy-policy/: single @graph
+PASS /privacy-policy/: global id #website
+PASS /privacy-policy/: global id #clinic
+PASS /privacy-policy/: global id #dr-divya-sahai
+PASS /privacy-policy/: no [CONFIRM
+PASS /privacy-policy/: no em/en dash
+PASS /privacy-policy/: no AggregateRating/Review
+PASS /privacy-policy/: no offers/price
+PASS /privacy-policy/: canonical — https://www.pristinepoliklinic.com/privacy-policy/
+PASS /privacy-policy/: title = seo-meta.csv — got "Privacy Policy | Pristine Poliklinic"
+PASS /privacy-policy/: title <= 60 — 36
+PASS /privacy-policy/: description = seo-meta.csv
+PASS /privacy-policy/: description <= 155
+PASS /privacy-policy/: og:locale en_IN
+PASS /privacy-policy/: og:site_name
+PASS /privacy-policy/: twitter card
+PASS /privacy-policy/: prelaunch noindex meta
+PASS route /terms-of-use/: 200
+PASS /terms-of-use/: exactly 1 ld+json script — got 1
+PASS /terms-of-use/: valid JSON
+PASS /terms-of-use/: single @graph
+PASS /terms-of-use/: global id #website
+PASS /terms-of-use/: global id #clinic
+PASS /terms-of-use/: global id #dr-divya-sahai
+PASS /terms-of-use/: no [CONFIRM
+PASS /terms-of-use/: no em/en dash
+PASS /terms-of-use/: no AggregateRating/Review
+PASS /terms-of-use/: no offers/price
+PASS /terms-of-use/: canonical — https://www.pristinepoliklinic.com/terms-of-use/
+PASS /terms-of-use/: title = seo-meta.csv — got "Terms of Use | Pristine Poliklinic"
+PASS /terms-of-use/: title <= 60 — 34
+PASS /terms-of-use/: description = seo-meta.csv
+PASS /terms-of-use/: description <= 155
+PASS /terms-of-use/: og:locale en_IN
+PASS /terms-of-use/: og:site_name
+PASS /terms-of-use/: twitter card
+PASS /terms-of-use/: prelaunch noindex meta
+PASS home: clinic full (address+hours)
+PASS home: clinic medicalSpecialty
+PASS home: physician full (jobTitle)
+PASS home: physician no Dermatology
+PASS home: physician credentials
+PASS home: clinic isAcceptingNewPatients
+PASS home: clinic no priceRange (CONFIRM dropped)
+PASS home: clinic no geo/hasMap (CONFIRM dropped)
+PASS home: WebPage about clinic
+PASS home: FAQPage 5 questions — 5
+PASS doctor: ProfilePage mainEntity
+PASS doctor: jobTitle exact
+PASS doctor: knowsAbout present
+PASS doctor: image
+PASS doctor: breadcrumb 2 items
+PASS doctor: no specialty claims
+PASS hub: CollectionPage
+PASS hub: ItemList with treatment refs
+PASS hub: hasPart treatment webpages
+PASS laser-hair-reduction: MedicalWebPage
+PASS laser-hair-reduction: MedicalProcedure
+PASS laser-hair-reduction: reviewedBy doctor
+PASS laser-hair-reduction: lastReviewed
+PASS laser-hair-reduction: medicalAudience Patient
+PASS laser-hair-reduction: speakable [data-answer]
+PASS laser-hair-reduction: primaryImageOfPage
+PASS laser-hair-reduction: procedure procedureType
+PASS laser-hair-reduction: procedure howPerformed
+PASS laser-hair-reduction: procedure provider clinic
+PASS laser-hair-reduction: FAQPage count == content
+PASS laser-hair-reduction: visible also-called
+PASS laser-hair-reduction: alternateName present — ["anchahe baal hatana अनचाहे बाल"]
+PASS laser-hair-reduction: crumbs match — ["Home","Treatments","Laser","Laser hair reduction"] vs ["Home","Treatments","Laser","Laser hair reduction"]
+PASS pigmentation-melasma: MedicalWebPage
+PASS pigmentation-melasma: MedicalProcedure
+PASS pigmentation-melasma: reviewedBy doctor
+PASS pigmentation-melasma: lastReviewed
+PASS pigmentation-melasma: medicalAudience Patient
+PASS pigmentation-melasma: speakable [data-answer]
+PASS pigmentation-melasma: primaryImageOfPage
+PASS pigmentation-melasma: procedure procedureType
+PASS pigmentation-melasma: procedure howPerformed
+PASS pigmentation-melasma: procedure provider clinic
+PASS pigmentation-melasma: FAQPage count == content
+PASS pigmentation-melasma: visible also-called
+PASS pigmentation-melasma: alternateName present — ["jhaiyan झाइयां","chehre par daag"]
+PASS pigmentation-melasma: crumbs match — ["Home","Treatments","Skin care","Pigmentation and melasma"] vs ["Home","Treatments","Skin care","Pigmentation and melasma"]
+PASS anti-wrinkle-injections: MedicalWebPage
+PASS anti-wrinkle-injections: MedicalProcedure
+PASS anti-wrinkle-injections: reviewedBy doctor
+PASS anti-wrinkle-injections: lastReviewed
+PASS anti-wrinkle-injections: medicalAudience Patient
+PASS anti-wrinkle-injections: speakable [data-answer]
+PASS anti-wrinkle-injections: primaryImageOfPage
+PASS anti-wrinkle-injections: procedure procedureType
+PASS anti-wrinkle-injections: procedure howPerformed
+PASS anti-wrinkle-injections: procedure provider clinic
+PASS anti-wrinkle-injections: FAQPage count == content
+PASS anti-wrinkle-injections: visible also-called
+PASS anti-wrinkle-injections: alternateName present — ["jhurriyan झुर्रियां"]
+PASS anti-wrinkle-injections: crumbs match — ["Home","Treatments","Injectables","Anti-wrinkle injections"] vs ["Home","Treatments","Injectables","Anti-wrinkle injections"]
+PASS contact: ContactPage
+PASS contact: full clinic
+PASS contact: contactPoint
+PASS faq: FAQPage covers confirmable questions — 16 vs 16 (1 all-CONFIRM answers dropped)
+PASS faq: every Question has Answer
+PASS journal: CollectionPage
+PASS journal: ItemList 7 posts
+PASS why-hair-falls-and-what-can-help: BlogPosting
+PASS why-hair-falls-and-what-can-help: headline
+PASS why-hair-falls-and-what-can-help: datePublished
+PASS why-hair-falls-and-what-can-help: dateModified
+PASS why-hair-falls-and-what-can-help: author+reviewer+publisher
+PASS why-hair-falls-and-what-can-help: wordCount > 0
+PASS why-hair-falls-and-what-can-help: articleSection
+PASS why-hair-falls-and-what-can-help: MedicalCondition about
+PASS what-causes-pigmentation: BlogPosting
+PASS what-causes-pigmentation: headline
+PASS what-causes-pigmentation: datePublished
+PASS what-causes-pigmentation: dateModified
+PASS what-causes-pigmentation: author+reviewer+publisher
+PASS what-causes-pigmentation: wordCount > 0
+PASS what-causes-pigmentation: articleSection
+PASS what-causes-pigmentation: MedicalCondition about
+PASS legal: WebPage
+PASS legal: breadcrumb
+PASS stable id webpage
+PASS stable id procedure
+PASS stable id breadcrumb
+PASS stable id faq
+PASS redirect /pristinepoliklinic: one 301 — 301 -> /
+PASS redirect /pristinepoliklinic: dest 200 — 200
+PASS redirect /pristinepoliklinic/: one 301 — 301 -> /
+PASS redirect /pristinepoliklinic/: dest 200 — 200
+PASS redirect /index: one 301 — 301 -> /
+PASS redirect /index: dest 200 — 200
+PASS redirect /index/: one 301 — 301 -> /
+PASS redirect /index/: dest 200 — 200
+PASS redirect /home: one 301 — 301 -> /
+PASS redirect /home: dest 200 — 200
+PASS redirect /home/: one 301 — 301 -> /
+PASS redirect /home/: dest 200 — 200
+PASS redirect /about-us: one 301 — 301 -> /dr-divya-sahai/
+PASS redirect /about-us: dest 200 — 200
+PASS redirect /about-us/: one 301 — 301 -> /dr-divya-sahai/
+PASS redirect /about-us/: dest 200 — 200
+PASS redirect /contact-us: one 301 — 301 -> /contact/
+PASS redirect /contact-us: dest 200 — 200
+PASS redirect /contact-us/: one 301 — 301 -> /contact/
+PASS redirect /contact-us/: dest 200 — 200
+PASS redirect /blog: one 301 — 301 -> /journal/
+PASS redirect /blog: dest 200 — 200
+PASS redirect /blog/: one 301 — 301 -> /journal/
+PASS redirect /blog/: dest 200 — 200
+PASS redirect /gallery2: one 301 — 301 -> /contact/
+PASS redirect /gallery2: dest 200 — 200
+PASS redirect /gallery2/: one 301 — 301 -> /contact/
+PASS redirect /gallery2/: dest 200 — 200
+PASS redirect /testimonials: one 301 — 301 -> /
+PASS redirect /testimonials: dest 200 — 200
+PASS redirect /testimonials/: one 301 — 301 -> /
+PASS redirect /testimonials/: dest 200 — 200
+PASS redirect /injectable-fillers: one 301 — 301 -> /treatments/injectables/
+PASS redirect /injectable-fillers: dest 200 — 200
+PASS redirect /injectable-fillers/: one 301 — 301 -> /treatments/injectables/
+PASS redirect /injectable-fillers/: dest 200 — 200
+PASS redirect /laser-treatments: one 301 — 301 -> /treatments/laser/
+PASS redirect /laser-treatments: dest 200 — 200
+PASS redirect /laser-treatments/: one 301 — 301 -> /treatments/laser/
+PASS redirect /laser-treatments/: dest 200 — 200
+PASS redirect /hair-restoration: one 301 — 301 -> /treatments/hair-restoration/
+PASS redirect /hair-restoration: dest 200 — 200
+PASS redirect /hair-restoration/: one 301 — 301 -> /treatments/hair-restoration/
+PASS redirect /hair-restoration/: dest 200 — 200
+PASS redirect /hydrafacial: one 301 — 301 -> /treatments/hydrating-medical-facial/
+PASS redirect /hydrafacial: dest 200 — 200
+PASS redirect /hydrafacial/: one 301 — 301 -> /treatments/hydrating-medical-facial/
+PASS redirect /hydrafacial/: dest 200 — 200
+PASS redirect /anti-aging-facial: one 301 — 301 -> /treatments/anti-aging-facial/
+PASS redirect /anti-aging-facial: dest 200 — 200
+PASS redirect /anti-aging-facial/: one 301 — 301 -> /treatments/anti-aging-facial/
+PASS redirect /anti-aging-facial/: dest 200 — 200
+PASS redirect /chemical-peels: one 301 — 301 -> /treatments/chemical-peels/
+PASS redirect /chemical-peels: dest 200 — 200
+PASS redirect /chemical-peels/: one 301 — 301 -> /treatments/chemical-peels/
+PASS redirect /chemical-peels/: dest 200 — 200
+PASS redirect /hifu: one 301 — 301 -> /treatments/hifu-skin-tightening/
+PASS redirect /hifu: dest 200 — 200
+PASS redirect /hifu/: one 301 — 301 -> /treatments/hifu-skin-tightening/
+PASS redirect /hifu/: dest 200 — 200
+PASS redirect /skin-rejuvenation: one 301 — 301 -> /treatments/skin-rejuvenation/
+PASS redirect /skin-rejuvenation: dest 200 — 200
+PASS redirect /skin-rejuvenation/: one 301 — 301 -> /treatments/skin-rejuvenation/
+PASS redirect /skin-rejuvenation/: dest 200 — 200
+PASS redirect /acne-scar-reduction: one 301 — 301 -> /treatments/acne-scar-reduction/
+PASS redirect /acne-scar-reduction: dest 200 — 200
+PASS redirect /acne-scar-reduction/: one 301 — 301 -> /treatments/acne-scar-reduction/
+PASS redirect /acne-scar-reduction/: dest 200 — 200
+PASS redirect /pigmentation-melasma-treatment: one 301 — 301 -> /treatments/pigmentation-melasma/
+PASS redirect /pigmentation-melasma-treatment: dest 200 — 200
+PASS redirect /pigmentation-melasma-treatment/: one 301 — 301 -> /treatments/pigmentation-melasma/
+PASS redirect /pigmentation-melasma-treatment/: dest 200 — 200
+PASS redirect /dark-circles-reduction: one 301 — 301 -> /treatments/dark-circles-reduction/
+PASS redirect /dark-circles-reduction: dest 200 — 200
+PASS redirect /dark-circles-reduction/: one 301 — 301 -> /treatments/dark-circles-reduction/
+PASS redirect /dark-circles-reduction/: dest 200 — 200
+PASS redirect /large-pores-minimization: one 301 — 301 -> /treatments/large-pores-minimisation/
+PASS redirect /large-pores-minimization: dest 200 — 200
+PASS redirect /large-pores-minimization/: one 301 — 301 -> /treatments/large-pores-minimisation/
+PASS redirect /large-pores-minimization/: dest 200 — 200
+PASS redirect /dermal-fillers-for-volume-restoration: one 301 — 301 -> /treatments/dermal-fillers/
+PASS redirect /dermal-fillers-for-volume-restoration: dest 200 — 200
+PASS redirect /dermal-fillers-for-volume-restoration/: one 301 — 301 -> /treatments/dermal-fillers/
+PASS redirect /dermal-fillers-for-volume-restoration/: dest 200 — 200
+PASS redirect /non-surgical-facelift: one 301 — 301 -> /treatments/non-surgical-facelift/
+PASS redirect /non-surgical-facelift: dest 200 — 200
+PASS redirect /non-surgical-facelift/: one 301 — 301 -> /treatments/non-surgical-facelift/
+PASS redirect /non-surgical-facelift/: dest 200 — 200
+PASS redirect /botox-for-wrinkle-reduction: one 301 — 301 -> /treatments/anti-wrinkle-injections/
+PASS redirect /botox-for-wrinkle-reduction: dest 200 — 200
+PASS redirect /botox-for-wrinkle-reduction/: one 301 — 301 -> /treatments/anti-wrinkle-injections/
+PASS redirect /botox-for-wrinkle-reduction/: dest 200 — 200
+PASS redirect /laser-hair-removal: one 301 — 301 -> /treatments/laser-hair-reduction/
+PASS redirect /laser-hair-removal: dest 200 — 200
+PASS redirect /laser-hair-removal/: one 301 — 301 -> /treatments/laser-hair-reduction/
+PASS redirect /laser-hair-removal/: dest 200 — 200
+PASS redirect /laser-pigmentation-reduction: one 301 — 301 -> /treatments/laser-pigmentation-reduction/
+PASS redirect /laser-pigmentation-reduction: dest 200 — 200
+PASS redirect /laser-pigmentation-reduction/: one 301 — 301 -> /treatments/laser-pigmentation-reduction/
+PASS redirect /laser-pigmentation-reduction/: dest 200 — 200
+PASS redirect /laser-tattoo-removal: one 301 — 301 -> /treatments/laser-tattoo-removal/
+PASS redirect /laser-tattoo-removal: dest 200 — 200
+PASS redirect /laser-tattoo-removal/: one 301 — 301 -> /treatments/laser-tattoo-removal/
+PASS redirect /laser-tattoo-removal/: dest 200 — 200
+PASS redirect /prp-gfc-therapy: one 301 — 301 -> /treatments/prp-gfc-therapy/
+PASS redirect /prp-gfc-therapy: dest 200 — 200
+PASS redirect /prp-gfc-therapy/: one 301 — 301 -> /treatments/prp-gfc-therapy/
+PASS redirect /prp-gfc-therapy/: dest 200 — 200
+PASS redirect /advanced-regrowth: one 301 — 301 -> /treatments/advanced-hair-regrowth/
+PASS redirect /advanced-regrowth: dest 200 — 200
+PASS redirect /advanced-regrowth/: one 301 — 301 -> /treatments/advanced-hair-regrowth/
+PASS redirect /advanced-regrowth/: dest 200 — 200
+PASS redirect /11-aug: one 301 — 301 -> /journal/why-hair-falls-and-what-can-help/
+PASS redirect /11-aug: dest 200 — 200
+PASS redirect /11-aug/: one 301 — 301 -> /journal/why-hair-falls-and-what-can-help/
+PASS redirect /11-aug/: dest 200 — 200
+PASS redirect /4-march: one 301 — 301 -> /journal/laser-hair-reduction-packages-explained/
+PASS redirect /4-march: dest 200 — 200
+PASS redirect /4-march/: one 301 — 301 -> /journal/laser-hair-reduction-packages-explained/
+PASS redirect /4-march/: dest 200 — 200
+PASS redirect /13-aug: one 301 — 301 -> /journal/what-causes-pigmentation/
+PASS redirect /13-aug: dest 200 — 200
+PASS redirect /13-aug/: one 301 — 301 -> /journal/what-causes-pigmentation/
+PASS redirect /13-aug/: dest 200 — 200
+PASS redirect /13-aug2: one 301 — 301 -> /journal/ageing-well-practical-advice/
+PASS redirect /13-aug2: dest 200 — 200
+PASS redirect /13-aug2/: one 301 — 301 -> /journal/ageing-well-practical-advice/
+PASS redirect /13-aug2/: dest 200 — 200
+PASS redirect /14-aug: one 301 — 301 -> /journal/medical-facials-questions-answered/
+PASS redirect /14-aug: dest 200 — 200
+PASS redirect /14-aug/: one 301 — 301 -> /journal/medical-facials-questions-answered/
+PASS redirect /14-aug/: dest 200 — 200
+PASS redirect /botox-treatment-jaipur: one 301 — 301 -> /journal/anti-wrinkle-injections-before-your-first-session/
+PASS redirect /botox-treatment-jaipur: dest 200 — 200
+PASS redirect /botox-treatment-jaipur/: one 301 — 301 -> /journal/anti-wrinkle-injections-before-your-first-session/
+PASS redirect /botox-treatment-jaipur/: dest 200 — 200
+PASS redirect /14-aug2: one 301 — 301 -> /journal/how-to-choose-a-skin-clinic-in-jaipur/
+PASS redirect /14-aug2: dest 200 — 200
+PASS redirect /14-aug2/: one 301 — 301 -> /journal/how-to-choose-a-skin-clinic-in-jaipur/
+PASS redirect /14-aug2/: dest 200 — 200
+PASS case redirect /About-Us: 301 — 301 -> /dr-divya-sahai/
+PASS case redirect /BLOG: 301 — 301 -> /journal/
+PASS case redirect /Laser-Hair-Removal: 301 — 301 -> /treatments/laser-hair-reduction/
+PASS robots.txt: prelaunch file
+PASS robots.txt: status 200
+PASS /: X-Robots-Tag noindex
+PASS /: HSTS
+PASS /: nosniff
+PASS /: referrer-policy
+PASS /: permissions-policy
+PASS /: x-frame
+PASS /: CSP
+PASS /faq/: X-Robots-Tag noindex
+PASS /faq/: HSTS
+PASS /faq/: nosniff
+PASS /faq/: referrer-policy
+PASS /faq/: permissions-policy
+PASS /faq/: x-frame
+PASS /faq/: CSP
+PASS /journal/what-causes-pigmentation/: X-Robots-Tag noindex
+PASS /journal/what-causes-pigmentation/: HSTS
+PASS /journal/what-causes-pigmentation/: nosniff
+PASS /journal/what-causes-pigmentation/: referrer-policy
+PASS /journal/what-causes-pigmentation/: permissions-policy
+PASS /journal/what-causes-pigmentation/: x-frame
+PASS /journal/what-causes-pigmentation/: CSP
+PASS sitemap: 200
+PASS sitemap: empty prelaunch
+PASS og /opengraph-image: 200 png 1200x630 — 200 1200x630
+PASS og /dr-divya-sahai/opengraph-image: 200 png 1200x630 — 200 1200x630
+PASS og /treatments/laser-hair-reduction/opengraph-image: 200 png 1200x630 — 200 1200x630
+PASS og /journal/what-causes-pigmentation/opengraph-image: 200 png 1200x630 — 200 1200x630
+
+1002/1002 passed

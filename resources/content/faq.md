@@ -1,0 +1,51 @@
+---
+type: "faq"
+slug: "faq"
+title: "Questions About Visiting Pristine Poliklinic, Jaipur"
+description: "Answers about booking, consultations, safety, costs and treatments at Pristine Poliklinic, Tilak Nagar, Jaipur."
+groups:
+  - group: "Booking and visits"
+    items:
+      - q: "Do I need an appointment?"
+        a: "Please book ahead, so Dr. Divya has time for you. Book by WhatsApp, a call or the form on the visit page. [CONFIRM: whether walk-ins are seen]"
+      - q: "How long is the first consultation?"
+        a: "Plan for about 20 to 30 minutes. Some treatments can start the same day if your skin is ready; others need a patch test or preparation first. [CONFIRM]"
+      - q: "Will I see Dr. Divya herself?"
+        a: "Yes. Dr. Divya examines every new patient and plans every treatment."
+      - q: "Do you see men too?"
+        a: "Yes. Men visit for hair thinning, acne and marks, pigmentation, laser hair reduction and skin tightening."
+      - q: "What should I bring?"
+        a: "The products and medicines you use, any previous prescriptions, and recent blood tests if your concern is hair fall."
+  - group: "Treatments"
+    items:
+      - q: "Why do I need a consultation before a treatment?"
+        a: "The same concern can have different causes. Pigmentation from hormones needs a different plan from sun damage, so the right treatment depends on what she finds."
+      - q: "How long do results last?"
+        a: "Very few aesthetic results last for good. Skin keeps ageing and hormones keep acting. You will be told how long results usually last and what maintenance, if any, makes sense."
+      - q: "Is laser hair reduction suitable for Indian skin?"
+        a: "Most Indian skin types can be treated when the settings suit the skin. It reduces growth over several sessions. A patch test comes first."
+      - q: "Can I combine treatments?"
+        a: "Often, yes, for example a peel with a medical facial, or PRP with medicines for hair fall. Dr. Divya will space them so your skin can recover."
+      - q: "Can I have treatments while pregnant or breastfeeding?"
+        a: "Most lasers, peels and injectables are postponed during pregnancy and breastfeeding. Gentle facials may be possible. Tell us at booking."
+  - group: "Safety"
+    items:
+      - q: "Who performs the treatments?"
+        a: "Treatments are planned by Dr. Divya and performed by her or under her direct supervision."
+      - q: "How are instruments kept clean?"
+        a: "Single-use needles and tips are used once and discarded, and reusable instruments are sterilised. [CONFIRM: sterilisation method]"
+      - q: "What side effects should I expect?"
+        a: "Most treatments cause only short-lived redness or sensitivity. Each treatment page lists its own side effects, and you will hear about them before you agree to anything."
+  - group: "Costs and payment"
+    items:
+      - q: "Why are prices not listed?"
+        a: "The cost depends on the area, the number of sessions and your skin. You get a clear written estimate after the consultation, before anything starts."
+      - q: "Is there a consultation fee?"
+        a: "[CONFIRM: consultation fee and whether it is adjusted against treatment]"
+      - q: "How can I pay?"
+        a: "Cash and UPI are accepted. [CONFIRM: cards]"
+      - q: "Do you offer packages?"
+        a: "For treatments that need several sessions, such as laser hair reduction, a package may cost less per session. You are never required to buy one."
+---
+
+Plain answers to the questions patients ask most before their first visit.

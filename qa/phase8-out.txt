@@ -1,0 +1,289 @@
+PASS /llms.txt: 200 no redirect
+PASS /llms.txt: text/plain
+PASS /llms.txt: no [CONFIRM
+PASS /llms.txt: no em/en dashes
+PASS /llms.txt: straight quotes only
+PASS /llms.txt: no banned words
+PASS /llms-full.txt: 200 no redirect
+PASS /llms-full.txt: text/plain
+PASS /llms-full.txt: no [CONFIRM
+PASS /llms-full.txt: no em/en dashes
+PASS /llms-full.txt: straight quotes only
+PASS /llms-full.txt: no banned words
+PASS llms.txt: 17 treatments
+PASS llms.txt: 4 hubs
+PASS llms.txt: 7 articles
+PASS llms.txt: 4 legal links
+PASS llms link -> 200 /
+PASS llms link -> 200 /dr-divya-sahai/
+PASS llms link -> 200 /contact/
+PASS llms link -> 200 /faq/
+PASS llms link -> 200 /treatments/skin-care/
+PASS llms link -> 200 /treatments/hydrating-medical-facial/
+PASS llms link -> 200 /treatments/anti-aging-facial/
+PASS llms link -> 200 /treatments/chemical-peels/
+PASS llms link -> 200 /treatments/hifu-skin-tightening/
+PASS llms link -> 200 /treatments/skin-rejuvenation/
+PASS llms link -> 200 /treatments/acne-scar-reduction/
+PASS llms link -> 200 /treatments/pigmentation-melasma/
+PASS llms link -> 200 /treatments/dark-circles-reduction/
+PASS llms link -> 200 /treatments/large-pores-minimisation/
+PASS llms link -> 200 /treatments/injectables/
+PASS llms link -> 200 /treatments/dermal-fillers/
+PASS llms link -> 200 /treatments/non-surgical-facelift/
+PASS llms link -> 200 /treatments/anti-wrinkle-injections/
+PASS llms link -> 200 /treatments/laser/
+PASS llms link -> 200 /treatments/laser-hair-reduction/
+PASS llms link -> 200 /treatments/laser-pigmentation-reduction/
+PASS llms link -> 200 /treatments/laser-tattoo-removal/
+PASS llms link -> 200 /treatments/hair-restoration/
+PASS llms link -> 200 /treatments/prp-gfc-therapy/
+PASS llms link -> 200 /treatments/advanced-hair-regrowth/
+PASS llms link -> 200 /journal/why-hair-falls-and-what-can-help/
+PASS llms link -> 200 /journal/laser-hair-reduction-packages-explained/
+PASS llms link -> 200 /journal/what-causes-pigmentation/
+PASS llms link -> 200 /journal/ageing-well-practical-advice/
+PASS llms link -> 200 /journal/medical-facials-questions-answered/
+PASS llms link -> 200 /journal/anti-wrinkle-injections-before-your-first-session/
+PASS llms link -> 200 /journal/how-to-choose-a-skin-clinic-in-jaipur/
+PASS llms link -> 200 /llms-full.txt
+PASS llms link -> 200 /privacy-policy/
+PASS llms link -> 200 /terms-of-use/
+PASS llms link -> 200 /medical-disclaimer/
+PASS llms link -> 200 /editorial-policy/
+PASS llms-full: clinic facts + FAQ sections
+PASS llms-full: 24 separators (17 treatments + 7 articles)
+PASS llms-full: all-CONFIRM FAQ item dropped
+PASS llms-full: CONFIRM-marked FAQ answers dropped
+PASS mirror /index.md: 200
+PASS mirror /index.md: text/markdown
+PASS mirror /index.md: noindex
+PASS mirror /dr-divya-sahai/index.md: 200
+PASS mirror /dr-divya-sahai/index.md: text/markdown
+PASS mirror /dr-divya-sahai/index.md: noindex
+PASS mirror /contact/index.md: 200
+PASS mirror /contact/index.md: text/markdown
+PASS mirror /contact/index.md: noindex
+PASS mirror /faq/index.md: 200
+PASS mirror /faq/index.md: text/markdown
+PASS mirror /faq/index.md: noindex
+PASS mirror /journal/index.md: 200
+PASS mirror /journal/index.md: text/markdown
+PASS mirror /journal/index.md: noindex
+PASS mirror /journal/why-hair-falls-and-what-can-help/index.md: 200
+PASS mirror /journal/why-hair-falls-and-what-can-help/index.md: text/markdown
+PASS mirror /journal/why-hair-falls-and-what-can-help/index.md: noindex
+PASS mirror /journal/laser-hair-reduction-packages-explained/index.md: 200
+PASS mirror /journal/laser-hair-reduction-packages-explained/index.md: text/markdown
+PASS mirror /journal/laser-hair-reduction-packages-explained/index.md: noindex
+PASS mirror /journal/what-causes-pigmentation/index.md: 200
+PASS mirror /journal/what-causes-pigmentation/index.md: text/markdown
+PASS mirror /journal/what-causes-pigmentation/index.md: noindex
+PASS mirror /journal/ageing-well-practical-advice/index.md: 200
+PASS mirror /journal/ageing-well-practical-advice/index.md: text/markdown
+PASS mirror /journal/ageing-well-practical-advice/index.md: noindex
+PASS mirror /journal/medical-facials-questions-answered/index.md: 200
+PASS mirror /journal/medical-facials-questions-answered/index.md: text/markdown
+PASS mirror /journal/medical-facials-questions-answered/index.md: noindex
+PASS mirror /journal/anti-wrinkle-injections-before-your-first-session/index.md: 200
+PASS mirror /journal/anti-wrinkle-injections-before-your-first-session/index.md: text/markdown
+PASS mirror /journal/anti-wrinkle-injections-before-your-first-session/index.md: noindex
+PASS mirror /journal/how-to-choose-a-skin-clinic-in-jaipur/index.md: 200
+PASS mirror /journal/how-to-choose-a-skin-clinic-in-jaipur/index.md: text/markdown
+PASS mirror /journal/how-to-choose-a-skin-clinic-in-jaipur/index.md: noindex
+PASS mirror /treatments/index.md: 200
+PASS mirror /treatments/index.md: text/markdown
+PASS mirror /treatments/index.md: noindex
+PASS mirror /treatments/skin-care/index.md: 200
+PASS mirror /treatments/skin-care/index.md: text/markdown
+PASS mirror /treatments/skin-care/index.md: noindex
+PASS mirror /treatments/injectables/index.md: 200
+PASS mirror /treatments/injectables/index.md: text/markdown
+PASS mirror /treatments/injectables/index.md: noindex
+PASS mirror /treatments/laser/index.md: 200
+PASS mirror /treatments/laser/index.md: text/markdown
+PASS mirror /treatments/laser/index.md: noindex
+PASS mirror /treatments/hair-restoration/index.md: 200
+PASS mirror /treatments/hair-restoration/index.md: text/markdown
+PASS mirror /treatments/hair-restoration/index.md: noindex
+PASS mirror /treatments/hydrating-medical-facial/index.md: 200
+PASS mirror /treatments/hydrating-medical-facial/index.md: text/markdown
+PASS mirror /treatments/hydrating-medical-facial/index.md: noindex
+PASS mirror /treatments/anti-aging-facial/index.md: 200
+PASS mirror /treatments/anti-aging-facial/index.md: text/markdown
+PASS mirror /treatments/anti-aging-facial/index.md: noindex
+PASS mirror /treatments/chemical-peels/index.md: 200
+PASS mirror /treatments/chemical-peels/index.md: text/markdown
+PASS mirror /treatments/chemical-peels/index.md: noindex
+PASS mirror /treatments/hifu-skin-tightening/index.md: 200
+PASS mirror /treatments/hifu-skin-tightening/index.md: text/markdown
+PASS mirror /treatments/hifu-skin-tightening/index.md: noindex
+PASS mirror /treatments/skin-rejuvenation/index.md: 200
+PASS mirror /treatments/skin-rejuvenation/index.md: text/markdown
+PASS mirror /treatments/skin-rejuvenation/index.md: noindex
+PASS mirror /treatments/acne-scar-reduction/index.md: 200
+PASS mirror /treatments/acne-scar-reduction/index.md: text/markdown
+PASS mirror /treatments/acne-scar-reduction/index.md: noindex
+PASS mirror /treatments/pigmentation-melasma/index.md: 200
+PASS mirror /treatments/pigmentation-melasma/index.md: text/markdown
+PASS mirror /treatments/pigmentation-melasma/index.md: noindex
+PASS mirror /treatments/dark-circles-reduction/index.md: 200
+PASS mirror /treatments/dark-circles-reduction/index.md: text/markdown
+PASS mirror /treatments/dark-circles-reduction/index.md: noindex
+PASS mirror /treatments/large-pores-minimisation/index.md: 200
+PASS mirror /treatments/large-pores-minimisation/index.md: text/markdown
+PASS mirror /treatments/large-pores-minimisation/index.md: noindex
+PASS mirror /treatments/dermal-fillers/index.md: 200
+PASS mirror /treatments/dermal-fillers/index.md: text/markdown
+PASS mirror /treatments/dermal-fillers/index.md: noindex
+PASS mirror /treatments/non-surgical-facelift/index.md: 200
+PASS mirror /treatments/non-surgical-facelift/index.md: text/markdown
+PASS mirror /treatments/non-surgical-facelift/index.md: noindex
+PASS mirror /treatments/anti-wrinkle-injections/index.md: 200
+PASS mirror /treatments/anti-wrinkle-injections/index.md: text/markdown
+PASS mirror /treatments/anti-wrinkle-injections/index.md: noindex
+PASS mirror /treatments/laser-hair-reduction/index.md: 200
+PASS mirror /treatments/laser-hair-reduction/index.md: text/markdown
+PASS mirror /treatments/laser-hair-reduction/index.md: noindex
+PASS mirror /treatments/laser-pigmentation-reduction/index.md: 200
+PASS mirror /treatments/laser-pigmentation-reduction/index.md: text/markdown
+PASS mirror /treatments/laser-pigmentation-reduction/index.md: noindex
+PASS mirror /treatments/laser-tattoo-removal/index.md: 200
+PASS mirror /treatments/laser-tattoo-removal/index.md: text/markdown
+PASS mirror /treatments/laser-tattoo-removal/index.md: noindex
+PASS mirror /treatments/prp-gfc-therapy/index.md: 200
+PASS mirror /treatments/prp-gfc-therapy/index.md: text/markdown
+PASS mirror /treatments/prp-gfc-therapy/index.md: noindex
+PASS mirror /treatments/advanced-hair-regrowth/index.md: 200
+PASS mirror /treatments/advanced-hair-regrowth/index.md: text/markdown
+PASS mirror /treatments/advanced-hair-regrowth/index.md: noindex
+PASS mirror /privacy-policy/index.md: 200
+PASS mirror /privacy-policy/index.md: text/markdown
+PASS mirror /privacy-policy/index.md: noindex
+PASS mirror /terms-of-use/index.md: 200
+PASS mirror /terms-of-use/index.md: text/markdown
+PASS mirror /terms-of-use/index.md: noindex
+PASS mirror /medical-disclaimer/index.md: 200
+PASS mirror /medical-disclaimer/index.md: text/markdown
+PASS mirror /medical-disclaimer/index.md: noindex
+PASS mirror /editorial-policy/index.md: 200
+PASS mirror /editorial-policy/index.md: text/markdown
+PASS mirror /editorial-policy/index.md: noindex
+PASS mirror /patient-rights/index.md: 200
+PASS mirror /patient-rights/index.md: text/markdown
+PASS mirror /patient-rights/index.md: noindex
+PASS mirror /appointments-and-refunds/index.md: 200
+PASS mirror /appointments-and-refunds/index.md: text/markdown
+PASS mirror /appointments-and-refunds/index.md: noindex
+PASS mirror /accessibility/index.md: 200
+PASS mirror /accessibility/index.md: text/markdown
+PASS mirror /accessibility/index.md: noindex
+PASS treatment mirror == llms-full block
+PASS article mirror == llms-full block
+PASS /: markdown alternate link
+PASS /dr-divya-sahai/: markdown alternate link
+PASS /contact/: markdown alternate link
+PASS /faq/: markdown alternate link
+PASS /journal/: markdown alternate link
+PASS /journal/why-hair-falls-and-what-can-help/: markdown alternate link
+PASS /journal/laser-hair-reduction-packages-explained/: markdown alternate link
+PASS /journal/what-causes-pigmentation/: markdown alternate link
+PASS /journal/ageing-well-practical-advice/: markdown alternate link
+PASS /journal/medical-facials-questions-answered/: markdown alternate link
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: markdown alternate link
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: markdown alternate link
+PASS /treatments/: markdown alternate link
+PASS /treatments/skin-care/: markdown alternate link
+PASS /treatments/injectables/: markdown alternate link
+PASS /treatments/laser/: markdown alternate link
+PASS /treatments/hair-restoration/: markdown alternate link
+PASS /treatments/hydrating-medical-facial/: markdown alternate link
+PASS /treatments/anti-aging-facial/: markdown alternate link
+PASS /treatments/chemical-peels/: markdown alternate link
+PASS /treatments/hifu-skin-tightening/: markdown alternate link
+PASS /treatments/skin-rejuvenation/: markdown alternate link
+PASS /treatments/acne-scar-reduction/: markdown alternate link
+PASS /treatments/pigmentation-melasma/: markdown alternate link
+PASS /treatments/dark-circles-reduction/: markdown alternate link
+PASS /treatments/large-pores-minimisation/: markdown alternate link
+PASS /treatments/dermal-fillers/: markdown alternate link
+PASS /treatments/non-surgical-facelift/: markdown alternate link
+PASS /treatments/anti-wrinkle-injections/: markdown alternate link
+PASS /treatments/laser-hair-reduction/: markdown alternate link
+PASS /treatments/laser-pigmentation-reduction/: markdown alternate link
+PASS /treatments/laser-tattoo-removal/: markdown alternate link
+PASS /treatments/prp-gfc-therapy/: markdown alternate link
+PASS /treatments/advanced-hair-regrowth/: markdown alternate link
+PASS /privacy-policy/: markdown alternate link
+PASS /terms-of-use/: markdown alternate link
+PASS /medical-disclaimer/: markdown alternate link
+PASS /editorial-policy/: markdown alternate link
+PASS /patient-rights/: markdown alternate link
+PASS /appointments-and-refunds/: markdown alternate link
+PASS /accessibility/: markdown alternate link
+PASS /: exactly one data-answer
+PASS /dr-divya-sahai/: exactly one data-answer
+PASS /contact/: exactly one data-answer
+PASS /faq/: exactly one data-answer
+PASS /journal/: exactly one data-answer
+PASS /journal/why-hair-falls-and-what-can-help/: exactly one data-answer
+PASS /journal/laser-hair-reduction-packages-explained/: exactly one data-answer
+PASS /journal/what-causes-pigmentation/: exactly one data-answer
+PASS /journal/ageing-well-practical-advice/: exactly one data-answer
+PASS /journal/medical-facials-questions-answered/: exactly one data-answer
+PASS /journal/anti-wrinkle-injections-before-your-first-session/: exactly one data-answer
+PASS /journal/how-to-choose-a-skin-clinic-in-jaipur/: exactly one data-answer
+PASS /treatments/: exactly one data-answer
+PASS /treatments/skin-care/: exactly one data-answer
+PASS /treatments/injectables/: exactly one data-answer
+PASS /treatments/laser/: exactly one data-answer
+PASS /treatments/hair-restoration/: exactly one data-answer
+PASS /treatments/hydrating-medical-facial/: exactly one data-answer
+PASS /treatments/anti-aging-facial/: exactly one data-answer
+PASS /treatments/chemical-peels/: exactly one data-answer
+PASS /treatments/hifu-skin-tightening/: exactly one data-answer
+PASS /treatments/skin-rejuvenation/: exactly one data-answer
+PASS /treatments/acne-scar-reduction/: exactly one data-answer
+PASS /treatments/pigmentation-melasma/: exactly one data-answer
+PASS /treatments/dark-circles-reduction/: exactly one data-answer
+PASS /treatments/large-pores-minimisation/: exactly one data-answer
+PASS /treatments/dermal-fillers/: exactly one data-answer
+PASS /treatments/non-surgical-facelift/: exactly one data-answer
+PASS /treatments/anti-wrinkle-injections/: exactly one data-answer
+PASS /treatments/laser-hair-reduction/: exactly one data-answer
+PASS /treatments/laser-pigmentation-reduction/: exactly one data-answer
+PASS /treatments/laser-tattoo-removal/: exactly one data-answer
+PASS /treatments/prp-gfc-therapy/: exactly one data-answer
+PASS /treatments/advanced-hair-regrowth/: exactly one data-answer
+PASS /privacy-policy/: exactly one data-answer
+PASS /terms-of-use/: exactly one data-answer
+PASS /medical-disclaimer/: exactly one data-answer
+PASS /editorial-policy/: exactly one data-answer
+PASS /patient-rights/: exactly one data-answer
+PASS /appointments-and-refunds/: exactly one data-answer
+PASS /accessibility/: exactly one data-answer
+FLAG data-answer out of 40-110 range: /contact/: 17 words
+FLAG data-answer out of 40-110 range: /faq/: 27 words
+FLAG data-answer out of 40-110 range: /journal/: 21 words
+FLAG data-answer out of 40-110 range: /treatments/: 28 words
+FLAG data-answer out of 40-110 range: /privacy-policy/: 12 words
+FLAG data-answer out of 40-110 range: /terms-of-use/: 11 words
+FLAG data-answer out of 40-110 range: /medical-disclaimer/: 12 words
+FLAG data-answer out of 40-110 range: /editorial-policy/: 12 words
+FLAG data-answer out of 40-110 range: /patient-rights/: 15 words
+FLAG data-answer out of 40-110 range: /appointments-and-refunds/: 14 words
+FLAG data-answer out of 40-110 range: /accessibility/: 15 words
+PASS /treatments/laser-hair-reduction/: MedicalWebPage speakable cssSelector
+PASS /dr-divya-sahai/: ProfilePage speakable cssSelector
+PASS /journal/what-causes-pigmentation/: BlogPosting speakable cssSelector
+PASS faq page: 17 Q&A in raw HTML
+PASS faq answers server-rendered
+PASS treatment faqs: 5 in raw HTML
+PASS treatment accordion content in raw HTML
+PASS prelaunch robots disallows all
+PASS indexnow dry-run: 41 urls
+PASS entity-check: all canonical strings, no variants
+PASS llms headings test passes
+
+275 passed, 0 failed, 11 flagged
+flags: /contact/: 17 words | /faq/: 27 words | /journal/: 21 words | /treatments/: 28 words | /privacy-policy/: 12 words | /terms-of-use/: 11 words | /medical-disclaimer/: 12 words | /editorial-policy/: 12 words | /patient-rights/: 15 words | /appointments-and-refunds/: 14 words | /accessibility/: 15 words
