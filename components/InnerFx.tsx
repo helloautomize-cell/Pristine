@@ -58,41 +58,47 @@ export function InnerFx({ children }: { children: ReactNode }) {
     loadGsap().then((loaded) => {
       if (!alive || !loaded) return;
       const { gsap } = loaded;
+      const has = (s: string) => q(s).length > 0;
       ctx = gsap.context(() => {
         // Hero: masked lines rise, then crumbs/lede/actions stagger in.
-        gsap.from(".ih1 .ln > span", {
-          yPercent: 110,
-          rotate: 3,
-          duration: 1.2,
-          ease: "expo.out",
-          stagger: 0.1,
-          delay: 0.1,
-        });
-        gsap.from("[data-hero]", {
-          y: 28,
-          opacity: 0,
-          duration: 1,
-          ease: "expo.out",
-          stagger: 0.08,
-          delay: 0.35,
-        });
+        if (has(".ih1 .ln > span"))
+          gsap.from(".ih1 .ln > span", {
+            yPercent: 110,
+            rotate: 3,
+            duration: 1.2,
+            ease: "expo.out",
+            stagger: 0.1,
+            delay: 0.1,
+          });
+        if (has("[data-hero]"))
+          gsap.from("[data-hero]", {
+            y: 28,
+            opacity: 0,
+            duration: 1,
+            ease: "expo.out",
+            stagger: 0.08,
+            delay: 0.35,
+          });
 
         // Hero photo: wipe up, image settles from a slight zoom.
-        gsap.from(".sfig", {
-          clipPath: "inset(100% 0 0 0 round 28px)",
-          duration: 1.4,
-          ease: "expo.inOut",
-          delay: 0.2,
-        });
-        gsap.from(".sfig img, .sfig svg", {
-          scale: 1.25,
-          duration: 1.8,
-          ease: "expo.out",
-          delay: 0.2,
-        });
+        if (has(".sfig"))
+          gsap.from(".sfig", {
+            clipPath: "inset(100% 0 0 0 round 28px)",
+            duration: 1.4,
+            ease: "expo.inOut",
+            delay: 0.2,
+          });
+        if (has(".sfig img, .sfig svg"))
+          gsap.from(".sfig img, .sfig svg", {
+            scale: 1.25,
+            duration: 1.8,
+            ease: "expo.out",
+            delay: 0.2,
+          });
 
         // Generic reveals.
-        q<HTMLElement>("[data-stagger]").forEach((g) =>
+        q<HTMLElement>("[data-stagger]").forEach((g) => {
+          if (!g.children.length) return;
           gsap.from(g.children, {
             y: 70,
             opacity: 0,
@@ -100,8 +106,8 @@ export function InnerFx({ children }: { children: ReactNode }) {
             ease: "expo.out",
             stagger: 0.07,
             scrollTrigger: { trigger: g, start: "top 88%" },
-          }),
-        );
+          });
+        });
         q<HTMLElement>("[data-rv]").forEach((el) =>
           gsap.from(el, {
             y: 60,
@@ -185,7 +191,9 @@ export function InnerFx({ children }: { children: ReactNode }) {
 
         // Course track: items stagger, the rail draws with scroll.
         q<HTMLElement>(".ctrack").forEach((track) => {
-          gsap.from(track.querySelectorAll("li"), {
+          const items = track.querySelectorAll("li");
+          if (!items.length) return;
+          gsap.from(items, {
             y: 40,
             opacity: 0,
             duration: 0.9,
@@ -214,17 +222,20 @@ export function InnerFx({ children }: { children: ReactNode }) {
         });
 
         // Session steps slide in from the right; fit/aftercare cards rise.
-        q<HTMLElement>(".steps").forEach((ol) =>
-          gsap.from(ol.querySelectorAll("li"), {
+        q<HTMLElement>(".steps").forEach((ol) => {
+          const items = ol.querySelectorAll("li");
+          if (!items.length) return;
+          gsap.from(items, {
             x: 60,
             opacity: 0,
             duration: 0.9,
             ease: "expo.out",
             stagger: 0.08,
             scrollTrigger: { trigger: ol, start: "top 85%" },
-          }),
-        );
-        q<HTMLElement>(".split2").forEach((s) =>
+          });
+        });
+        q<HTMLElement>(".split2").forEach((s) => {
+          if (!s.children.length) return;
           gsap.from(s.children, {
             y: 50,
             opacity: 0,
@@ -232,11 +243,12 @@ export function InnerFx({ children }: { children: ReactNode }) {
             ease: "expo.out",
             stagger: 0.1,
             scrollTrigger: { trigger: s, start: "top 85%" },
-          }),
-        );
+          });
+        });
 
         // Closing CTA.
-        gsap.from(".vp-main > *, .vp-stub", {
+        if (has(".vpass"))
+          gsap.from(".vp-main > *, .vp-stub", {
           y: 40,
           opacity: 0,
           duration: 1,

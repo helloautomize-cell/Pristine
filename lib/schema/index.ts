@@ -254,7 +254,7 @@ export function physicianNode(full = false): WithContext<Physician> | { "@id": s
     worksFor: { "@id": ID_CLINIC },
     affiliation: { "@id": ID_CLINIC },
     knowsAbout: d.knowsAbout,
-    knowsLanguage: ["en", "hi"],
+    knowsLanguage: ["en", "hi", "raj"],
     hasCredential: d.qualifications.map((q) => ({
       "@type": "EducationalOccupationalCredential",
       credentialCategory: q.name.startsWith("MDS") ? "degree" : "certificate",
@@ -265,10 +265,13 @@ export function physicianNode(full = false): WithContext<Physician> | { "@id": s
     })),
     identifier: {
       "@type": "PropertyValue",
-      propertyID: "[CONFIRM council name]",
-      value: "[CONFIRM registration number]",
+      propertyID: d.registrationCouncil,
+      value: d.registrationNumber,
     },
-    alumniOf: { "@type": "CollegeOrUniversity", name: "[CONFIRM]" },
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "GDC and Hospital, Jaipur" },
+      { "@type": "Hospital", name: "Apollo Hospital, Hyderabad" },
+    ],
     sameAs: ["[CONFIRM professional profiles, e.g. Practo]"],
   } as unknown as WithContext<Physician>;
 }

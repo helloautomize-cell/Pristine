@@ -27,9 +27,14 @@ Copy these strings exactly, everywhere: website, Google Business Profile, Practo
 | Doctor credentials | MDS, FFAC |
 | Doctor title | Cosmetic and maxillofacial surgeon |
 | Never call her | dermatologist, skin specialist, trichologist, plastic surgeon (she is not registered as these) |
-| Registration | [CONFIRM council and number] |
-| Founded | [CONFIRM year] |
-| Languages | English, Hindi [CONFIRM] |
+| Registration | Rajasthan State Dental Council (RSDC), A-5277 |
+| Education | MDS, Oral and Maxillofacial Surgery and Implantology, GDC and Hospital, Jaipur (2015 to 2018) |
+| Fellowship | FFAC, Fellowship in Facial Aesthetics and Cosmetology, Apollo Hospital, Hyderabad |
+| Senior residencies | Bhagwan Mahaveer Cancer Hospital (maxillofacial carcinomas and tumours); Abhishek Hospital and Cosmetic Surgery Centre (cleft lip and palate); SMS Hospital and Trauma Centre |
+| Career | 2008 to 2009 Senior Lecturer, Modi Dental College, Kota; 2011 to 2015 Abhishek Hospital and Cosmetic Surgery Centre, Jaipur; 2015 to 2018 MDS, GDC Jaipur; 2018 to today consultant maxillofacial surgeon |
+| Experience | In practice since 2008 (more than 15 years) |
+| Founded | 2018 |
+| Languages | English, Hindi, Rajasthani |
 | Payment | Cash, UPI [CONFIRM cards] |
 | Instagram | https://www.instagram.com/pristinepoliklinic |
 | Facebook | https://www.facebook.com/profile.php?id=61552377607340 |

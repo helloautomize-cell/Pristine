@@ -155,7 +155,8 @@
       ],
       "knowsLanguage": [
         "en",
-        "hi"
+        "hi",
+        "raj"
       ],
       "hasCredential": [
         {
@@ -179,13 +180,13 @@
       ],
       "identifier": {
         "@type": "PropertyValue",
-        "propertyID": "[CONFIRM council name]",
-        "value": "[CONFIRM registration number]"
+        "propertyID": "Rajasthan State Dental Council",
+        "value": "A-5277"
       },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "[CONFIRM]"
-      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "GDC and Hospital, Jaipur" },
+        { "@type": "Hospital", "name": "Apollo Hospital, Hyderabad" }
+      ],
       "sameAs": [
         "[CONFIRM professional profiles, e.g. Practo]"
       ]

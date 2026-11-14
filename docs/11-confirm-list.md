@@ -42,6 +42,15 @@ Generated from every `[CONFIRM ...]` marker in `resources/content/`. Answer each
 | 36 | ★ hours | resources/content/pages/home.md |
 | 37 | ★ landmark | resources/content/pages/home.md |
 
+Answered by Dr. Divya on 2026-11-14 (rows 2, 3, 15, 17, 19 are done; 14 and 16 are partly done):
+- Registration: A-5277, Rajasthan State Dental Council (RSDC).
+- MDS: Oral and Maxillofacial Surgery and Implantology, GDC and Hospital, Jaipur, 2015 to 2018.
+- Fellowship: Apollo Hospital, Hyderabad. FFAC stands for Fellowship in Facial Aesthetics and Cosmetology.
+- Senior resident: Bhagwan Mahaveer Cancer Hospital (all maxillofacial carcinomas and tumours), Abhishek Hospital and Cosmetic Surgery Centre (cleft lip and palate surgeries), SMS Hospital and Trauma Centre.
+- Career: 2008 to 2009 Senior Lecturer, Modi Dental College, Kota; 2011 to 2015 Abhishek Hospital and Cosmetic Surgery Centre, Jaipur; 2015 to 2018 post graduation at GDC; 2018 to 2026 consultant maxillofacial surgeon.
+- Pristine opened in 2018 (founded by Dr. Divya). Languages: English, Hindi, Rajasthani (rows 18 and 20 are done).
+- Still open for her: only the year of the fellowship (optional; the site does not show a year for it).
+
 Also confirm (not marked in content):
 
 - The 7 article answer summaries (`inBrief`) and the "also called" Hindi terms in docs/06 section 3, approved by Dr. Divya.

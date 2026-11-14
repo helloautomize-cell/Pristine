@@ -30,8 +30,9 @@
     "display": "Open all 7 days, 11 am to 5 pm",
     "confirm": "[CONFIRM hours and holiday rule]"
   },
-  "foundingYear": "[CONFIRM]",
-  "experienceYears": "[CONFIRM]",
+  "foundingYear": "2018",
+  "experienceYears": "15",
+  "practisingSince": "2008",
   "social": {
     "instagram": "https://www.instagram.com/pristinepoliklinic",
     "facebook": "https://www.facebook.com/profile.php?id=61552377607340",
@@ -57,21 +58,23 @@
     "role": "Founder and treating doctor",
     "qualifications": [
       {
-        "name": "MDS (Master of Dental Surgery), oral and maxillofacial surgery",
-        "institution": "[CONFIRM]",
-        "year": "[CONFIRM]"
+        "name": "MDS (Master of Dental Surgery), oral and maxillofacial surgery and implantology",
+        "institution": "GDC and Hospital, Jaipur",
+        "year": "2018"
       },
       {
         "name": "FFAC (Fellowship in Facial Aesthetics and Cosmetology)",
-        "institution": "[CONFIRM]",
+        "institution": "Apollo Hospital, Hyderabad",
         "year": "[CONFIRM]"
       }
     ],
-    "registration": "[CONFIRM council and number]",
+    "registration": "Rajasthan State Dental Council (RSDC), A-5277",
+    "registrationCouncil": "Rajasthan State Dental Council",
+    "registrationNumber": "A-5277",
     "languages": [
       "English",
       "Hindi",
-      "[CONFIRM]"
+      "Rajasthani"
     ],
     "knowsAbout": [
       "Facial anatomy",

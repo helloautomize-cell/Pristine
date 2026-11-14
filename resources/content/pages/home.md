@@ -61,7 +61,7 @@ Pills linking to treatments: Acne and marks, Pigmentation, Hair fall, Unwanted h
 ## 6. Meet your doctor (sticky three-chapter story)
 
 Heading: A surgeon's eye for *the face.*
-1. Her training. Trained in surgery of the face and jaw. Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin. That is the lens Dr. Divya brings to skin, hair and aesthetic care. Facts: Degrees MDS, FFAC. Registration [CONFIRM council and number]. Experience [CONFIRM years]. Languages Hindi, English [CONFIRM].
+1. Her training. Trained in surgery of the face and jaw. Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin. That is the lens Dr. Divya brings to skin, hair and aesthetic care. Facts: Degrees MDS, FFAC. Registration RSDC, A-5277. Experience Since 2008. Languages English, Hindi, Rajasthani.
 2. How she works. Examination first, every time. She looks closely at your skin or scalp, asks what changed and what you have tried, and explains what she sees in plain words before suggesting anything.
 3. In the treatment room. She treats you herself. From peels and lasers to injectables and scalp treatments, Dr. Divya performs your treatment or supervises it directly.
 

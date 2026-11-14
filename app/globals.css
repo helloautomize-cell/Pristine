@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./home-v2.css";
+@import "./doctor-v2.css";
 
 @theme {
   --color-plum: #5b2c83;
@@ -59,6 +60,10 @@
   --confirm-fg: #6b5300;
   --grad: var(--plum);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Aliases: older sections (doctor, contact, FAQ, thank-you) use these
+     short names; without them their font shorthands were invalid. */
+  --sans: var(--font-sans);
+  --serif: var(--font-serif);
   --gl: max(20px, env(safe-area-inset-left, 0px));
   --gr: max(20px, env(safe-area-inset-right, 0px));
   color-scheme: light;
@@ -3396,7 +3401,8 @@ figure {
   color: var(--ink-2);
   margin-bottom: 10px;
 }
-.toc a {
+/* Section links must not override the booking button's shared styles. */
+.toc a[href^="#"] {
   font-size: 15px;
   color: var(--ink-2);
   padding: 6px 0;
@@ -3404,7 +3410,7 @@ figure {
     color 0.3s,
     transform 0.4s var(--ease);
 }
-.toc a.on {
+.toc a[href^="#"].on {
   color: var(--plum);
   font-weight: 600;
   transform: translateX(6px);
@@ -3905,7 +3911,7 @@ figure {
   .toc .btn {
     display: none;
   }
-  .toc a {
+  .toc a[href^="#"] {
     flex: none;
     border: 1.5px solid var(--line);
     border-radius: 999px;
@@ -3915,7 +3921,7 @@ figure {
     display: inline-flex;
     align-items: center;
   }
-  .toc a.on {
+  .toc a[href^="#"].on {
     transform: none;
     border-color: var(--plum);
     color: var(--plum);
