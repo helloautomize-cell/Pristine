@@ -1,9 +1,9 @@
 /**
  * Approved per-page copy that lives in the design reference but not in the
  * content frontmatter: hero figure captions, the serif accent inside each
- * howHeading, the "also called" Hindi/Hinglish line (docs/06 section 3),
+ * howHeading, the "also called" Hindi/Hinglish line,
  * the treatment-to-journal map, and copy for /treatments/.
- * Sources: resources/design-reference/*.html, docs/06-geo-aeo-ai-search.md,
+ * Sources: the approved page designs,
  * resources/content/pages/home.md section 8.
  */
 
@@ -50,7 +50,7 @@ export const HOW_ACCENT: Record<string, string> = {
 };
 
 /**
- * "Also called" terms (docs/06 section 3). `d` is Devanagari, rendered in
+ * "Also called" terms. `d` is Devanagari, rendered in
  * Noto Sans Devanagari via .hi; `t` is the romanised/English form.
  */
 export const ALSO_CALLED: Record<string, { t: string; d?: string }[]> = {

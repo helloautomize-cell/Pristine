@@ -55,7 +55,7 @@ areas:
   - "Sunscreen"
 steps:
   - title: "Skin check"
-    text: "Dr. Divya looks at your skin and asks what you use at home."
+    text: "I look at your skin and ask what you use at home."
   - title: "Cleanse"
     text: "Make-up and oil are removed and the skin is prepared."
   - title: "Exfoliate and extract"

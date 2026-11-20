@@ -54,7 +54,7 @@ areas:
   - "Your health"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya checks the tattoo and gives a realistic estimate."
+    text: "I check the tattoo and give a realistic estimate."
   - title: "Test"
     text: "A small area is tested."
   - title: "Numbing"

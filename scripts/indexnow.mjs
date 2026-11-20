@@ -1,5 +1,5 @@
 /**
- * IndexNow submission (docs/06 section 6). Posts URLs whose sitemap
+ * IndexNow submission. Posts URLs whose sitemap
  * lastModified is newer than the last successful run to
  * api.indexnow.org. State lives in .indexnow-state.json (committed).
  *

@@ -54,7 +54,7 @@ areas:
   - "Shoulders"
 steps:
   - title: "Diagnosis"
-    text: "Dr. Divya checks the type and depth of pigment."
+    text: "I check the type and depth of pigment."
   - title: "Preparation"
     text: "Two to four weeks of sunscreen and creams if needed."
   - title: "Test"

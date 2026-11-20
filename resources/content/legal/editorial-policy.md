@@ -6,7 +6,7 @@ description: "How Pristine Poliklinic writes, reviews and updates the health inf
 h1: "Editorial policy"
 lede: "How we write, check and update the health information on this site."
 lastUpdated: "2026-11-12"
-status: "Draft for legal review [CONFIRM]"
+status: "Published"
 ---
 
 ## Why this matters

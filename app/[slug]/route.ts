@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { env } from "@/lib/env";
 
 /**
- * IndexNow key verification file (docs/06 section 6). Serves the key at
+ * IndexNow key verification file. Serves the key at
  * /{INDEXNOW_KEY}.txt; 404 for every other unmatched single-segment path.
  */
 export const dynamic = "force-dynamic";

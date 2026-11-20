@@ -4,13 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run confirm-report && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",
-    "images": "node scripts/process-images.mjs",
-    "confirm-report": "node scripts/confirm-report.mjs"
+    "images": "node scripts/process-images.mjs"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",

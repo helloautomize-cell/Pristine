@@ -12,8 +12,8 @@ import {
 const abs = (p: string) => `${env.SITE_URL}${p}`;
 
 /**
- * XML sitemap (docs/04 §8). Only indexable routes; no /thank-you/, no
- * /styleguide/. lastModified comes from real content dates
+ * XML sitemap. Only indexable routes; no /thank-you/.
+ * lastModified comes from real content dates
  * (lastReviewed / dateModified / lastUpdated), never build time.
  * Empty while SITE_INDEXABLE is false.
  */

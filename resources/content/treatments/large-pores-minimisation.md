@@ -53,7 +53,7 @@ areas:
   - "Oil-control routine"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya checks oil, texture and any acne."
+    text: "I check oil, texture and any acne."
   - title: "Plan"
     text: "The methods and number of sessions are agreed."
   - title: "Preparation"

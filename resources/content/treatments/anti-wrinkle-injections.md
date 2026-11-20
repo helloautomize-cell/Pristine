@@ -54,7 +54,7 @@ areas:
   - "Excess sweating"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya watches your face move and agrees which lines to soften."
+    text: "I watch your face move and agree which lines to soften."
   - title: "Cleaning"
     text: "The skin is cleaned; numbing is rarely needed."
   - title: "Injections"

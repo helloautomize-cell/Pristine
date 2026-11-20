@@ -56,7 +56,7 @@ areas:
   - "Temples"
 steps:
   - title: "Consultation"
-    text: "Dr. Divya looks at your face at rest and moving, and agrees a plan."
+    text: "I look at your face at rest and moving, and agree a plan."
   - title: "Photos and marking"
     text: "Photos are taken and the areas are marked."
   - title: "Numbing"
@@ -98,7 +98,7 @@ risks:
     text: "which is rare."
 faqs:
   - q: "Will I look overdone?"
-    a: "Not if the amounts are small and placed well. Dr. Divya would rather add a little at review than too much at once."
+    a: "Not if the amounts are small and placed well. I would rather add a little at review than too much at once."
   - q: "How long does filler last?"
     a: "Usually 6 to 18 months, depending on the product and the area. Lips break it down faster."
   - q: "Can filler be reversed?"
@@ -123,4 +123,4 @@ Dermal fillers at Pristine Poliklinic, Tilak Nagar, Jaipur. Small amounts of fil
 
 With age, the face loses fat and bone volume. Cheeks flatten, lines deepen and the area under the eyes hollows. Fillers are gels, most often hyaluronic acid, a substance already found in skin, placed to restore support.
 
-Knowing the anatomy of the face matters more than the product. As a maxillofacial surgeon, Dr. Divya plans where filler goes based on bone, fat and blood vessels. Hyaluronic acid fillers can be dissolved if needed.
+Knowing the anatomy of the face matters more than the product. As a maxillofacial surgeon, I plan where filler goes based on bone, fat and blood vessels. Hyaluronic acid fillers can be dissolved if needed.

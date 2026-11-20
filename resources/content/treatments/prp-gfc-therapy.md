@@ -54,7 +54,7 @@ areas:
   - "After a hair transplant"
 steps:
   - title: "Hair fall assessment"
-    text: "Dr. Divya finds the cause, often with blood tests."
+    text: "I find the cause, often with blood tests."
   - title: "Blood draw"
     text: "A small sample is taken, like a routine blood test."
   - title: "Preparation"
@@ -96,7 +96,7 @@ risks:
     text: "which is rare with sterile technique."
 faqs:
   - q: "What is the difference between PRP and GFC?"
-    a: "PRP is concentrated plasma with platelets. GFC is a further concentrate of the growth factors themselves. Dr. Divya will suggest which suits you."
+    a: "PRP is concentrated plasma with platelets. GFC is a further concentrate of the growth factors themselves. I will suggest which suits you."
   - q: "Does it work for everyone?"
     a: "It is most useful for early thinning with living follicles. It cannot regrow hair where follicles are gone."
   - q: "When will I see a difference?"

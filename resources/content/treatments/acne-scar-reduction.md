@@ -57,7 +57,7 @@ areas:
   - "Back and chest acne"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya grades your acne and scars and asks about triggers."
+    text: "I grade your acne and scars and ask about triggers."
   - title: "Acne control"
     text: "Medicines and skincare are started."
   - title: "Review"
@@ -99,7 +99,7 @@ risks:
     text: "in the first weeks of some treatments."
 faqs:
   - q: "Can scars be removed completely?"
-    a: "Most scars can be improved, often noticeably, but rarely erased. Dr. Divya will tell you what is realistic for your scar type."
+    a: "Most scars can be improved, often noticeably, but rarely erased. I will tell you what is realistic for your scar type."
   - q: "Why do I need to treat acne first?"
     a: "New spots create new marks. Controlling acne first protects the work done on scars."
   - q: "Is it suitable for teenagers?"

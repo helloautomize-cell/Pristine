@@ -1,5 +1,5 @@
 /**
- * Entity consistency check (docs/08). Fetches rendered pages and the
+ * Entity consistency check. Fetches rendered pages and the
  * machine-readable files from a running build and asserts the canonical
  * strings appear wherever the entity is named, and that no variant
  * spelling or phone format leaks in. Usage:
@@ -19,7 +19,7 @@ const PAGES = [
   "/llms-full.txt",
 ];
 
-// Canonical values (docs/08-entity-facts.md).
+// Canonical values.
 const CANON = {
   name: "Pristine Poliklinic",
   street: "Gate 2, C-22, Bhagat Singh Marg",

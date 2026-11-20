@@ -342,7 +342,7 @@ export function ConcernCards({ wa }: { wa: string }) {
           </h2>
           <p className="co-lede">
             Most people do not arrive asking for a treatment. They arrive with a
-            concern. Find yours, see what usually helps, and Dr. Divya will
+            concern. Find yours, see what usually helps, and I will
             confirm the right plan when she examines you.
           </p>
           <nav className="co-jump" aria-label="Concerns">

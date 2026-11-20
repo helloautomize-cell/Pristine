@@ -55,7 +55,7 @@ areas:
   - "Dark neck"
 steps:
   - title: "Diagnosis"
-    text: "Dr. Divya examines the patches, often with magnification, to judge type and depth."
+    text: "I examine the patches, often with magnification, to judge type and depth."
   - title: "Routine"
     text: "Sunscreen and creams are started."
   - title: "In-clinic sessions"

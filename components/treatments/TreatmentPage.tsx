@@ -295,7 +295,7 @@ export function TreatmentPage({ entry }: { entry: Entry<TreatmentData> }) {
                 ))}
               </ol>
               <p className="note-s">
-                A typical plan. Dr. Divya will confirm yours after the
+                A typical plan. I will confirm yours after the
                 consultation.
               </p>
             </section>

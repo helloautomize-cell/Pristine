@@ -8,7 +8,6 @@ reviewer: "dr-divya-sahai"
 lastReviewed: "2026-11-12"
 ---
 
-<!-- Section order and copy for the home page. Exact layout, spacing and motion: resources/design-reference/index.html and docs/01-design-system.md. Copy below is final unless marked [CONFIRM]. -->
 
 ## 1. Hero (Option A, "Skyline")
 
@@ -37,8 +36,8 @@ Intro: Pristine is built around one idea: you should understand your skin before
 
 Tiles:
 1. Doctor-led. Every plan is made by a doctor, after she has examined you.
-2. Checking below the surface. Acne, pigmentation and hair fall often begin below the surface. Dr. Divya looks there first.
-3. 11 am to 5 pm. Every day, Sunday included. [CONFIRM hours]
+2. Checking below the surface. Acne, pigmentation and hair fall often begin below the surface. I look there first.
+3. 11 am to 5 pm. Every day, Sunday included.
 4. 17 treatments across skin, injectables, laser and hair.
 5. Quote: "When you look good, you feel even better, and that feeling should come from trust, not trends." Dr. Divya Sahai
 6. Natural. A fresher you, not a different face. If a change would look unnatural on you, we will say so.
@@ -61,9 +60,9 @@ Pills linking to treatments: Acne and marks, Pigmentation, Hair fall, Unwanted h
 ## 6. Meet your doctor (sticky three-chapter story)
 
 Heading: A surgeon's eye for *the face.*
-1. Her training. Trained in surgery of the face and jaw. Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin. That is the lens Dr. Divya brings to skin, hair and aesthetic care. Facts: Degrees MDS, FFAC. Registration RSDC, A-5277. Experience Since 2008. Languages English, Hindi, Rajasthani.
+1. My training. I trained in surgery of the face and jaw. Maxillofacial surgery is the study of the face from the inside: bone, muscle, nerves and skin. That is the lens I bring to skin, hair and aesthetic care. Facts: Degrees MDS, FFAC. Registration RSDC, A-5277. Experience Since 2008. Languages English, Hindi, Rajasthani.
 2. How she works. Examination first, every time. She looks closely at your skin or scalp, asks what changed and what you have tried, and explains what she sees in plain words before suggesting anything.
-3. In the treatment room. She treats you herself. From peels and lasers to injectables and scalp treatments, Dr. Divya performs your treatment or supervises it directly.
+3. In the treatment room. I treat you myself. From peels and lasers to injectables and scalp treatments, I perform your treatment or supervise it directly.
 
 ## 7. Inside Pristine (real clinic photos)
 
@@ -89,7 +88,7 @@ Use the first 5 questions of `resources/content/faq.md`, plus address, hours, ph
 
 ## 11. Map
 
-Static map image with a "Load Google Map" button (map iframe loads on click only). Text: Look for the wooden Pristine Poliklinic signboard above the grey gate. [CONFIRM landmark]
+Static map image with a "Load Google Map" button (map iframe loads on click only). Text: Look for the wooden Pristine Poliklinic signboard above the grey gate.
 
 ## 12. Closing CTA
 

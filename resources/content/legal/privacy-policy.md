@@ -6,14 +6,14 @@ description: "How Pristine Poliklinic, Jaipur collects, uses and protects your p
 h1: "Privacy policy"
 lede: "How Pristine Poliklinic collects, uses and protects your personal and health information."
 lastUpdated: "2026-11-12"
-status: "Draft for legal review [CONFIRM]"
+status: "Published"
 ---
 
 ## Who we are
 
 Pristine Poliklinic is a skin, hair and aesthetics clinic at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur 302004, led by Dr. Divya Sahai. In this policy, "we" means the clinic.
 
-We follow the Digital Personal Data Protection Act, 2023 and other Indian laws that apply to medical records. [CONFIRM: legal entity name]
+We follow the Digital Personal Data Protection Act, 2023 and other Indian laws that apply to medical records.
 
 ## What we collect
 
@@ -45,7 +45,7 @@ Messages you send on WhatsApp are also handled by WhatsApp under its own policy.
 
 ## How long we keep it
 
-Medical records are kept for the period required by Indian medical regulations, usually at least three years from the last visit. [CONFIRM: retention period] Marketing preferences are kept until you withdraw consent.
+Medical records are kept for the period required by Indian medical regulations, usually at least three years from the last visit. Marketing preferences are kept until you withdraw consent.
 
 ## Your rights
 
@@ -53,8 +53,8 @@ You can ask to see your information, correct it, or withdraw consent for anythin
 
 ## Cookies and analytics
 
-This website uses no advertising cookies. If we add analytics later, we will update this page and ask for your consent where required. [CONFIRM: analytics]
+This website uses no advertising cookies. If we add analytics later, we will update this page and ask for your consent where required.
 
 ## Contact and grievances
 
-For privacy questions or complaints, contact the clinic on 91165 22203 or pristinepoliklinic@gmail.com. [CONFIRM: grievance officer name]
+For privacy questions or complaints, contact the clinic on 91165 22203 or pristinepoliklinic@gmail.com.

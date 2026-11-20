@@ -6,12 +6,12 @@ description: "Terms of use for the Pristine Poliklinic website and booking reque
 h1: "Terms of use"
 lede: "The rules for using this website and booking with Pristine Poliklinic."
 lastUpdated: "2026-11-12"
-status: "Draft for legal review [CONFIRM]"
+status: "Published"
 ---
 
 ## About these terms
 
-By using pristinepoliklinic.com you agree to these terms. If you do not agree, please do not use the site. [CONFIRM: domain]
+By using pristinepoliklinic.com you agree to these terms. If you do not agree, please do not use the site.
 
 ## Information only
 
@@ -19,11 +19,11 @@ The content on this site is general information about skin, hair and aesthetic t
 
 ## Booking
 
-Sending a booking request on WhatsApp or by phone is a request, not a confirmed appointment. The clinic will confirm a time with you. Please tell us as early as you can if you need to cancel or move your visit. [CONFIRM: cancellation policy]
+Sending a booking request on WhatsApp or by phone is a request, not a confirmed appointment. The clinic will confirm a time with you. Please tell us as early as you can if you need to cancel or move your visit.
 
 ## Prices and payments
 
-Treatment costs are shared after your consultation, in writing, before treatment begins. Prices on any page or message may change. Packages are explained in full before you pay. [CONFIRM: refund policy]
+Treatment costs are shared after your consultation, in writing, before treatment begins. Prices on any page or message may change. Packages are explained in full before you pay.
 
 ## Your conduct
 

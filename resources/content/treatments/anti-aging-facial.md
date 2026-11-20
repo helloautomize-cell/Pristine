@@ -54,7 +54,7 @@ areas:
   - "Back of hands"
 steps:
   - title: "Skin check"
-    text: "Dr. Divya looks at your skin and your current routine."
+    text: "I look at your skin and your current routine."
   - title: "Cleanse and prepare"
     text: "The skin is cleaned and prepared."
   - title: "Gentle renewal"
@@ -96,7 +96,7 @@ faqs:
   - q: "At what age should I start?"
     a: "There is no fixed age. Many people start in their thirties when fine lines and dryness appear. Sunscreen matters at every age."
   - q: "Will it remove wrinkles?"
-    a: "It can soften fine lines and improve texture. Deeper lines usually need other treatments, which Dr. Divya can explain."
+    a: "It can soften fine lines and improve texture. Deeper lines usually need other treatments, which I can explain."
   - q: "How often should I come?"
     a: "A course of three to six sittings, then every one to two months if you like the result."
   - q: "Can I combine it with other treatments?"

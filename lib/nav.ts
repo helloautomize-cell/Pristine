@@ -27,7 +27,7 @@ export interface NavData {
 
 const HUB_ORDER = ["skin-care", "injectables", "laser", "hair-restoration"];
 
-/** Navigation model for header, mega menu, mobile sheet and footer (docs/02). */
+/** Navigation model for header, mega menu, mobile sheet and footer. */
 export function getNavData(): NavData {
   const treatments = getTreatments().map((t) => ({
     slug: t.data.slug,

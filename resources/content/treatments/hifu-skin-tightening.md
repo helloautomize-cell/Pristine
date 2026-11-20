@@ -56,7 +56,7 @@ areas:
   - "Décolleté"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya checks how loose the skin is and whether HIFU will help."
+    text: "I check how loose the skin is and whether HIFU will help."
   - title: "Marking"
     text: "The areas are cleaned and mapped."
   - title: "Gel and device"
@@ -104,7 +104,7 @@ faqs:
   - q: "How long do results last?"
     a: "Usually around a year or more, as the skin keeps ageing naturally. Some people repeat yearly."
   - q: "Can I combine it with fillers?"
-    a: "Yes, but they are usually spaced apart. Dr. Divya will plan the order."
+    a: "Yes, but they are usually spaced apart. I will plan the order."
 related:
   - "non-surgical-facelift"
   - "dermal-fillers"
