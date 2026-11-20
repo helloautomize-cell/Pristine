@@ -3,7 +3,7 @@ import { isIndexableRequest } from "@/lib/env";
 import redirects from "@/config/redirects.json";
 
 /**
- * Path normalisation in a single hop (docs/03). With
+ * Path normalisation in a single hop. With
  * skipTrailingSlashRedirect set in next.config, the proxy owns both
  * rules: an old-site source (matched case-insensitively, ignoring
  * trailing slashes) 301s straight to its destination, and any other

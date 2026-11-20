@@ -1,6 +1,6 @@
 /**
  * One-line card descriptions. These lines exist in the approved design
- * (resources/design-reference/treatments.html) but not in the content
+ * (treatments page) but not in the content
  * frontmatter; kept here so cards match the approved copy exactly.
  */
 export const CARD_LINES: Record<string, string> = {

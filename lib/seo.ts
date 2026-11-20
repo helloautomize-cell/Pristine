@@ -10,8 +10,8 @@ export function absUrl(path: string): string {
 }
 
 /**
- * Page metadata for every route (docs/04 §2, §3, §5):
- * title + description from content (equal to docs/seo-meta.csv), absolute
+ * Page metadata for every route:
+ * title + description from content, absolute
  * self canonical, openGraph (locale en_IN, site name) and twitter
  * summary_large_image. og:image/twitter:image come from each route's
  * opengraph-image.tsx convention. The brand suffix is appended only when

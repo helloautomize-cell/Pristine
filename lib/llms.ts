@@ -37,7 +37,7 @@ function stripConfirmSentences(text: string): string {
     .trim();
 }
 
-/** Plain ASCII punctuation and no accent asterisks (docs/07 rule 4). */
+/** Plain ASCII punctuation and no accent asterisks. */
 function ascii(text: string): string {
   return text
     .replace(/[“”]/g, '"')
@@ -134,6 +134,17 @@ export function llmsTxt(): string {
     const l = getLegal(slug).data;
     out.push(`- [${l.title}](${SITE}/${slug}/): ${clean(l.description)}`);
   }
+  out.push("", "## Words patients use (English, Hindi)", "");
+  out.push("- Pigmentation or melasma: jhaiyan, chehre par daag");
+  out.push("- Acne: muhase, pimples");
+  out.push("- Wrinkles: jhurriyan");
+  out.push("- Hair fall: baal jhadna");
+  out.push("- Dark circles: aankhon ke neeche kale ghere");
+  out.push("- Patients come from: Tilak Nagar, Raja Park, Jawahar Nagar, Malviya Nagar, C-Scheme, Bapu Nagar and the rest of Jaipur");
+  out.push("", "## Profiles", "");
+  out.push(`- Instagram: ${siteConfig.social.instagram}`);
+  out.push(`- Facebook: ${siteConfig.social.facebook}`);
+  out.push("", "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
   return out.join("\n") + "\n";
 }
 

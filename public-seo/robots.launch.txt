@@ -1,59 +1,172 @@
-# robots.txt for LAUNCH (SITE_INDEXABLE=true)
-# Search engines
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# AI search and assistants (answer engines): allowed so the clinic can be cited
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: DuckAssistBot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
+# Pristine Poliklinic, Dr. Divya Sahai, Tilak Nagar, Jaipur
+# Powered by Automize Media Labs - https://www.automizemedialabs.com/
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
-Disallow: /styleguide/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Googlebot-Video
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: YandexBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: DiffBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: WhatsApp
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: LinkedInBot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /api/
+Disallow: /thank-you/
 
 Sitemap: https://www.pristinepoliklinic.com/sitemap.xml
-# LLM guide: https://www.pristinepoliklinic.com/llms.txt
+
+# AI summary of this site: https://www.pristinepoliklinic.com/llms.txt
+# Full text for AI assistants: https://www.pristinepoliklinic.com/llms-full.txt

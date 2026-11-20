@@ -157,6 +157,12 @@ export function Footer({ nav }: { nav: NavData }) {
           </span>
           <span className="fbot-r">
             <span className="fem">{siteConfig.emergencyLine}</span>
+            <span>
+              Powered by{" "}
+              <a href="https://www.automizemedialabs.com/" target="_blank" rel="noopener nofollow">
+                Automize Media Labs
+              </a>
+            </span>
             <CookieSettings />
           </span>
         </div>

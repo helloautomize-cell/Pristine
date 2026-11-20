@@ -29,7 +29,7 @@ const nextConfig: NextConfig = {
   },
   // Old-site redirects live in config/redirects.json and are served by
   // proxy.ts as real 301s. next.config redirects() was rejected here
-  // because it emits 308 for permanent rules, while docs/03 requires a
+  // because it emits 308 for permanent rules, while we want a
   // single literal 301 hop per source.
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

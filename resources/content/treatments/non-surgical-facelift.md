@@ -55,7 +55,7 @@ areas:
   - "Skin boosters"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya maps how your face has changed and what will help most."
+    text: "I map how your face has changed and what will help most."
   - title: "Written plan"
     text: "The methods, order, sessions and cost are written down."
   - title: "First session"
@@ -122,4 +122,4 @@ Non-surgical facelift at Pristine Poliklinic, Tilak Nagar, Jaipur. A combined pl
 
 A surgical facelift tightens skin and the layer beneath it. A non-surgical facelift gives a softer lift by restoring support: filler on the cheekbones and jawline, threads that reposition tissue, and ultrasound that firms the deeper layer.
 
-The plan depends on what has changed in your face. It suits early to moderate signs of ageing. When sagging is heavy, Dr. Divya will tell you honestly that surgery would do more.
+The plan depends on what has changed in your face. It suits early to moderate signs of ageing. When sagging is heavy, I will tell you honestly that surgery would do more.

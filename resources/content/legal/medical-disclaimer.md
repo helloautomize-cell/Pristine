@@ -6,7 +6,7 @@ description: "Medical disclaimer for the Pristine Poliklinic website: general in
 h1: "Medical disclaimer"
 lede: "What the information on this website can and cannot do for you."
 lastUpdated: "2026-11-12"
-status: "Draft for legal review [CONFIRM]"
+status: "Published"
 ---
 
 ## General information only

@@ -16,3 +16,4 @@ next-env.d.ts
 /qa/*.jsonld
 /qa/*.txt
 /qa/mirror-laser-hair-reduction.md
+AGENTS.md

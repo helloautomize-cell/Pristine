@@ -55,7 +55,7 @@ areas:
   - "Home routine"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya looks at your skin and agrees the main goal with you."
+    text: "I look at your skin and agree the main goal with you."
   - title: "Plan"
     text: "The methods, number of sessions and cost are written down."
   - title: "Preparation"

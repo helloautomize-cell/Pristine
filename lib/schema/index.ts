@@ -41,7 +41,7 @@ export const ID_DOCTOR = `${SITE}/#dr-divya-sahai`;
 
 const url = (path: string) => `${SITE}${path}`;
 
-/* ---------- [CONFIRM] stripping (docs/05 rule 5) ------------------------- */
+/* ---------- [CONFIRM] stripping ------------------------- */
 
 type Dropped = { page: string; path: string; value: string };
 
@@ -59,7 +59,7 @@ export function confirmDropped(): Dropped[] {
 const CONFIRM_MARK = /\[CONFIRM[^\]]*\]?/g;
 
 /**
- * docs/05 rule 5. A value that is entirely a [CONFIRM marker is dropped.
+ * A value that is entirely a [CONFIRM marker is dropped.
  * A marker embedded in an otherwise confirmed sentence (e.g. a FAQ
  * answer, "Cash, UPI [CONFIRM cards]") has only the marker text removed,
  * matching what ConfirmText renders. Objects left holding nothing but
@@ -706,11 +706,3 @@ export function thankYouGraph(): Graph {
   ]);
 }
 
-export function styleguideGraph(): Graph {
-  return buildGraph("/styleguide/", [
-    websiteNode(),
-    physicianNode(),
-    webpageNode("/styleguide/", "WebPage", "Styleguide", "Design system reference."),
-    breadcrumbNode("/styleguide/", [{ label: "Styleguide" }]),
-  ]);
-}

@@ -6,7 +6,7 @@ description: "How the Pristine Poliklinic website and clinic support visitors wi
 h1: "Accessibility statement"
 lede: "We want everyone to be able to use this website and visit the clinic comfortably."
 lastUpdated: "2026-11-12"
-status: "Draft [CONFIRM physical access details]"
+status: "Published"
 ---
 
 ## This website
@@ -27,8 +27,8 @@ We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. 
 
 ## At the clinic
 
-The clinic is on the ground floor at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur. [CONFIRM step-free entry, ramp, parking and accessible washroom] If you need help getting in, or would like someone to meet you at the gate, call 91165 22203 before your visit.
+The clinic is on the ground floor at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur. If you need help getting in, or would like someone to meet you at the gate, call 91165 22203 before your visit.
 
 ## Report a barrier
 
-If something on this website is hard to use, tell us by phone or WhatsApp on 91165 22203, or by email at pristinepoliklinic@gmail.com. Please mention the page and what went wrong. We aim to reply within 5 working days. [CONFIRM]
+If something on this website is hard to use, tell us by phone or WhatsApp on 91165 22203, or by email at pristinepoliklinic@gmail.com. Please mention the page and what went wrong. We aim to reply within 5 working days.

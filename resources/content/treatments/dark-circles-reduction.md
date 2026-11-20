@@ -55,7 +55,7 @@ areas:
   - "Allergy and sleep advice"
 steps:
   - title: "Assessment"
-    text: "Dr. Divya checks the colour, skin thickness and hollowness in different light."
+    text: "I check the colour, skin thickness and hollowness in different light."
   - title: "Plan"
     text: "The cause and the methods are explained."
   - title: "Treatment"
@@ -99,7 +99,7 @@ faqs:
   - q: "Will eye creams alone work?"
     a: "They can help with pigment and dryness. They cannot fill a hollow or thicken thin skin."
   - q: "Is under-eye filler safe?"
-    a: "In trained hands and in suitable people, yes. It needs careful technique. Dr. Divya will tell you if you are not a good candidate."
+    a: "In trained hands and in suitable people, yes. It needs careful technique. I will tell you if you are not a good candidate."
   - q: "Are dark circles genetic?"
     a: "Often, yes. Genetic dark circles can be improved but tend to need ongoing care."
   - q: "Does lack of sleep cause them?"

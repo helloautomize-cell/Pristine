@@ -1,6 +1,6 @@
 import type { Graph } from "schema-dts";
 
-/** One ld+json script per page holding a single @graph (docs/05). */
+/** One ld+json script per page holding a single @graph. */
 export function JsonLd({ graph }: { graph: Graph }) {
   return (
     <script

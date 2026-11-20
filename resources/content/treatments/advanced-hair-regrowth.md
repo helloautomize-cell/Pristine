@@ -57,7 +57,7 @@ steps:
   - title: "Assessment"
     text: "History, scalp examination and blood tests."
   - title: "Diagnosis"
-    text: "Dr. Divya explains the causes she finds."
+    text: "I explain the causes I find."
   - title: "Plan"
     text: "Medicines, procedures and visits are written down with costs."
   - title: "Treatment"
@@ -103,7 +103,7 @@ faqs:
   - q: "Do I need blood tests?"
     a: "Usually yes. They often find a cause that changes the plan."
   - q: "When should I consider a transplant?"
-    a: "When loss is advanced and stable. Dr. Divya can refer you if so."
+    a: "When loss is advanced and stable. I can refer you if so."
 related:
   - "prp-gfc-therapy"
   - "skin-rejuvenation"

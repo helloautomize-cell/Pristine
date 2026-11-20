@@ -1,5 +1,5 @@
 /**
- * Internal link graph audit (docs/04 §4). Crawls the built site on
+ * Internal link graph audit. Crawls the built site on
  * BASE_URL and prints, per treatment page, inbound and outbound
  * internal links. Fails when any rule breaks:
  *  - every treatment: >= 4 distinct inbound internal pages,

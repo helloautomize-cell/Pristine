@@ -46,7 +46,7 @@ function loadDir<T>(dir: string, schema: z.ZodType<T>): Entry<T>[] {
     .map((f) => load(path.join(dir, f), schema));
 }
 
-/** Treatment order from docs/02, grouped skin to hair. */
+/** Treatment order, grouped skin to hair. */
 const TREATMENT_ORDER = [
   "hydrating-medical-facial",
   "anti-aging-facial",
