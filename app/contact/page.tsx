@@ -14,7 +14,6 @@ import { ConfirmText } from "@/components/ConfirmChip";
 import { BookingForm } from "@/components/contact/BookingForm";
 import { ContactFx } from "@/components/contact/ContactFx";
 import { concernGroups } from "@/lib/booking-server";
-import { env } from "@/lib/env";
 import { directionsUrl, siteConfig } from "@/lib/site-config";
 import { waLink } from "@/lib/whatsapp";
 
@@ -169,10 +168,7 @@ export default function ContactPage() {
               </p>
               <EmergencyNote className="em" />
             </div>
-            <BookingForm
-              concerns={concernGroups()}
-              turnstileSiteKey={env.TURNSTILE_SITE_KEY}
-            />
+            <BookingForm concerns={concernGroups()} />
           </div>
         </section>
 

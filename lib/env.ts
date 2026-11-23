@@ -6,11 +6,6 @@ const Env = z.object({
     .string()
     .default("false")
     .transform((v) => v === "true"),
-  RESEND_API_KEY: z.string().optional(),
-  BOOKING_TO_EMAIL: z.string().email().optional(),
-  BOOKING_FROM_EMAIL: z.string().optional(),
-  TURNSTILE_SITE_KEY: z.string().optional(),
-  TURNSTILE_SECRET_KEY: z.string().optional(),
   GA4_ID: z.string().optional(),
   INDEXNOW_KEY: z.string().optional(),
 });
