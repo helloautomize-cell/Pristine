@@ -34,6 +34,8 @@ export const analytics = {
   bookClick: () => send("book_click"),
   callClick: () => send("call_click"),
   whatsappClick: () => send("whatsapp_click"),
+  bookingWhatsappClick: () =>
+    send("whatsapp_click", { placement: "booking_form" }),
   directionsClick: () => send("directions_click"),
   mapLoad: () => send("map_load"),
   generateLead: (formType: string) => send("generate_lead", { form_type: formType }),

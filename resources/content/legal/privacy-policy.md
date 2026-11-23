@@ -25,7 +25,7 @@ We collect only what we need to book and treat you:
 - Photos taken before and after treatment, with your consent
 - Payment records
 
-This website does not ask for health details in forms. The booking form opens WhatsApp with a message you can edit before sending.
+This website does not ask for health details in forms. Appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the practice's WhatsApp number. The website itself does not store or email them.
 
 ## How we use it
 

@@ -1,22 +1,31 @@
 "use client";
 
 import Link from "next/link";
-import Script from "next/script";
-import { useActionState, useEffect, useRef } from "react";
+import {
+  useActionState,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type FormEvent,
+} from "react";
 import { bookAppointment } from "@/app/contact/actions";
 import {
   CONSENT_TEXT,
   GUARDIAN_CONSENT_TEXT,
   TIME_SLOTS,
   UNSURE,
-  type BookingValues,
+  openWeekdays,
+  readValues,
+  validateBooking,
+  type BookingErrors,
 } from "@/lib/booking";
 import { Icon } from "@/components/icons/Icon";
 import { analytics } from "@/lib/analytics";
 import { siteConfig } from "@/lib/site-config";
-import { waLink } from "@/lib/whatsapp";
+import { bookingWhatsappUrl, waLink } from "@/lib/whatsapp";
 
-const ORDER: [keyof BookingValues, string][] = [
+const ORDER: [string, string][] = [
   ["name", "bf-name"],
   ["phone", "bf-phone"],
   ["age", "bf-age"],
@@ -44,28 +53,46 @@ const LABELS: Record<string, string> = {
   consent: "Consent",
 };
 
+const OPEN_DAYS = openWeekdays(siteConfig.hours.days);
+
+type UiState =
+  | { status: "idle" }
+  | { status: "error"; errors: BookingErrors }
+  | { status: "sent"; url: string };
+
 /**
- * Booking form bound to a Server Action via useActionState, so it validates
- * and submits even with JavaScript disabled. The honeypot and the `ft`
- * timestamp (stamped on mount) protect against bots; Turnstile mounts only
- * when a site key is configured.
+ * Booking form. With JavaScript it validates in the browser and opens
+ * WhatsApp with the request written out, ready to send. Without JavaScript
+ * it posts to the Server Action, which applies the same validation and
+ * redirects to the same wa.me link. The honeypot and the `ft` timestamp
+ * (stamped on mount) protect against bots.
  */
 export function BookingForm({
   concerns,
-  turnstileSiteKey,
 }: {
   concerns: { group: string; items: string[] }[];
-  turnstileSiteKey?: string;
 }) {
   const [state, formAction, pending] = useActionState(bookAppointment, {
     status: "idle",
   });
+  const [ui, setUi] = useState<UiState>({ status: "idle" });
   const sumRef = useRef<HTMLDivElement>(null);
+  const sentRef = useRef<HTMLElement>(null);
   const ftRef = useRef<HTMLInputElement>(null);
   const dateRef = useRef<HTMLInputElement>(null);
 
+  const isConcernValid = useMemo(() => {
+    const names = new Set([UNSURE, ...concerns.flatMap((g) => g.items)]);
+    return (v: string) => names.has(v);
+  }, [concerns]);
+
   const values = state.status === "idle" ? null : state.values;
-  const errors = state.status === "error" ? state.errors : {};
+  const errors: BookingErrors =
+    ui.status === "error"
+      ? ui.errors
+      : state.status === "error"
+        ? state.errors
+        : {};
 
   useEffect(() => {
     if (ftRef.current && !ftRef.current.value) {
@@ -87,13 +114,52 @@ export function BookingForm({
   }, []);
 
   useEffect(() => {
-    if (state.status !== "idle") {
+    if (ui.status === "sent") {
+      sentRef.current?.focus();
+    } else if (ui.status === "error" || state.status !== "idle") {
       sumRef.current?.focus();
     }
-  }, [state]);
+  }, [ui, state]);
+
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+    const honeypot = fd.get("website");
+    if (typeof honeypot === "string" && honeypot.trim() !== "") return;
+    const v = readValues(fd);
+    const { errors: errs, valid } = validateBooking(v, {
+      isConcernValid,
+      openDays: OPEN_DAYS,
+      doctorName: siteConfig.doctor.name,
+    });
+    if (!valid) {
+      setUi({ status: "error", errors: errs });
+      return;
+    }
+    const url = bookingWhatsappUrl(v, valid);
+    setUi({ status: "sent", url });
+    analytics.bookingWhatsappClick();
+    analytics.generateLead("booking_whatsapp");
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+      return;
+    }
+    const w = window.open(url, "_blank");
+    if (w === null) {
+      window.location.href = url;
+    } else {
+      w.opener = null;
+    }
+  }
 
   return (
-    <form className="form" id="bookForm" action={formAction} noValidate>
+    <form
+      className="form"
+      id="bookForm"
+      action={formAction}
+      onSubmit={handleSubmit}
+      noValidate
+    >
       <h2>
         Request a <span className="serif">consultation</span>
       </h2>
@@ -101,18 +167,18 @@ export function BookingForm({
         We will call or WhatsApp you during clinic hours to confirm a time.
       </p>
 
-      {state.status !== "idle" && (
+      {(ui.status === "error" || state.status !== "idle") && (
         <div
           className={`f-sum${state.status === "failed" ? " f-fail" : ""}`}
           role="alert"
           tabIndex={-1}
           ref={sumRef}
         >
-          {state.status === "error" ? (
+          {ui.status === "error" || state.status === "error" ? (
             <>
               <b>Please fix the following:</b>
               <ul>
-                {Object.entries(state.errors).map(([k, msg]) => (
+                {Object.entries(errors).map(([k, msg]) => (
                   <li key={k}>
                     <a href={`#${ORDER.find(([f]) => f === k)?.[1] ?? "bf-name"}`}>
                       {LABELS[k] ?? k}: {msg}
@@ -393,24 +459,57 @@ export function BookingForm({
       </div>
       <input type="hidden" name="ft" ref={ftRef} defaultValue="" />
 
-      {turnstileSiteKey ? (
-        <>
-          <Script
-            src="https://challenges.cloudflare.com/turnstile/v0/api.js"
-            strategy="afterInteractive"
-          />
-          <div className="tsl">
-            <div className="cf-turnstile" data-sitekey={turnstileSiteKey} />
-          </div>
-        </>
-      ) : null}
-
-      <button className="btn btn-lav" type="submit" disabled={pending}>
-        {pending ? "Sending" : "Request booking"}
-        <span className="ar">
-          <Icon name="ar" size={18} />
-        </span>
-      </button>
+      {ui.status === "sent" ? (
+        <div className="f-sent" role="status" aria-live="polite">
+          <b tabIndex={-1} ref={sentRef}>
+            Your message is ready in WhatsApp
+          </b>
+          <span>
+            Press Send in WhatsApp to request your appointment.{" "}
+            {siteConfig.doctor.name}&rsquo;s team will confirm your time by
+            WhatsApp or phone.
+          </span>
+          <span className="callrow">
+            <a
+              className="btn btn-lav"
+              href={ui.url}
+              target="_blank"
+              rel="noopener"
+              onClick={analytics.bookingWhatsappClick}
+            >
+              Open WhatsApp again
+              <span className="ar">
+                <Icon name="wa" size={18} />
+              </span>
+            </a>
+            <button
+              type="button"
+              className="btn btn-line"
+              onClick={() => setUi({ status: "idle" })}
+            >
+              Edit details
+            </button>
+          </span>
+          <a
+            className="telalt"
+            href={`tel:${siteConfig.phone.e164}`}
+            onClick={analytics.callClick}
+          >
+            No WhatsApp? Call {siteConfig.phone.display}
+          </a>
+        </div>
+      ) : (
+        <button className="btn btn-lav" type="submit" disabled={pending}>
+          Send on WhatsApp
+          <span className="ar">
+            <Icon name="wa" size={18} />
+          </span>
+        </button>
+      )}
+      <p className="small">
+        WhatsApp opens with your details written for you. Press Send in
+        WhatsApp to finish.
+      </p>
       <p className="small">
         Please do not include detailed medical information here. Dr. Divya
         will ask about your health at the consultation.
