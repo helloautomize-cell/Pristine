@@ -2,7 +2,7 @@
 type: "answer"
 slug: "what-is-pristine-poliklinic"
 title: "What Is Pristine Poliklinic, Jaipur?"
-description: "Pristine Poliklinic is a doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur, run by Dr. Divya Sahai, MDS, FFAC. What it treats and how."
+description: "Pristine Poliklinic is a doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur, led by Dr. Divya Sahai, MDS, FFAC."
 h1: "What is Pristine Poliklinic, and what does it treat?"
 h1Accent: "what does it treat?"
 category: "About the clinic"

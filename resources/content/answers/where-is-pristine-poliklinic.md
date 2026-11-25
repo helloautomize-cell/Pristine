@@ -2,7 +2,7 @@
 type: "answer"
 slug: "where-is-pristine-poliklinic"
 title: "Skin and Hair Clinic in Tilak Nagar, Jaipur: Location"
-description: "Where Pristine Poliklinic is in Tilak Nagar, Jaipur: address, hours, how to reach it from nearby areas, and how to book a consultation with Dr. Divya Sahai."
+description: "Where Pristine Poliklinic is in Tilak Nagar, Jaipur: address, hours, nearby areas and how to book a consultation with Dr. Divya Sahai."
 h1: "Where is Pristine Poliklinic in Tilak Nagar, and how do you get there?"
 h1Accent: "how do you get there?"
 category: "About the clinic"
