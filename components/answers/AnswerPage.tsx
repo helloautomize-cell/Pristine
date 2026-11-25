@@ -96,7 +96,7 @@ export function AnswerPage({ answer }: { answer: Entry<AnswerData> }) {
     `<div class="review" style="margin-top:20px">` +
     `<div><b>Medically reviewed by ${escHtml(d.name)}, MDS (Oral &amp; Maxillofacial Surgery), FFAC</b>` +
     `<span>${escHtml(d.registrationCouncil)} Reg. No. ${escHtml(d.registrationNumber)}. Reviewed on ${rev}. ` +
-    `This page was prepared with AI assistance and reviewed by the doctor. It is for information and is not a substitute for an in-person consultation.</span></div></div>`;
+    `This page is for information and is not a substitute for an in-person consultation.</span></div></div>`;
   const body =
     brief + decorateArticleHtml(a.slug, answer.html) + txHtml + faqHtml + nap + review;
 
