@@ -12,7 +12,7 @@ answer: "I am Dr. Divya Sahai, a cosmetic and maxillofacial surgeon (MDS, FFAC) 
 images:
   hero: "/images/doctor/dr-divya-sahai-standing-cutout.png"
   portrait: "/images/doctor/dr-divya-sahai-coat.jpg"
-  avatar: "/images/doctor/dr-divya-sahai-head.jpg"
+  avatar: "/images/doctor/dr-divya-sahai-avatar.webp"
   candid: "/images/doctor/dr-divya-sahai-consultation.jpg"
 facts:
   - label: "Degrees"

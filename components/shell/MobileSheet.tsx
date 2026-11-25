@@ -92,7 +92,7 @@ export function MobileSheet({
                 Call
               </a>
             </div>
-            <p>Open daily, 11 am to 5 pm</p>
+            <p>Open Mon–Sat, 11 am–2 pm &amp; 4–8 pm</p>
           </div>
         </Dialog.Content>
       </Dialog.Portal>

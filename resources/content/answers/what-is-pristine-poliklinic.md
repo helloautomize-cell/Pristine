@@ -7,7 +7,7 @@ h1: "What is Pristine Poliklinic, and what does it treat?"
 h1Accent: "what does it treat?"
 category: "About the clinic"
 excerpt: "A doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, with 17 treatments and one doctor who examines every patient."
-answer: "Pristine Poliklinic is a doctor-led clinic for skin, hair and facial aesthetics in Tilak Nagar, Jaipur, founded in 2018 by Dr. Divya Sahai, MDS, FFAC (Rajasthan State Dental Council Reg. No. A-5277). It offers 17 treatments across skin care, injectables, laser and hair restoration. Dr. Divya Sahai examines every patient herself and performs or directly supervises every treatment. It is open all 7 days, 11 am to 5 pm."
+answer: "Pristine Poliklinic is a doctor-led clinic for skin, hair and facial aesthetics in Tilak Nagar, Jaipur, founded in 2018 by Dr. Divya Sahai, MDS, FFAC (Rajasthan State Dental Council Reg. No. A-5277). It offers 17 treatments across skin care, injectables, laser and hair restoration. Dr. Divya Sahai examines every patient herself and performs or directly supervises every treatment. It is open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm, and closed on Sundays."
 datePublished: "2026-11-01"
 dateModified: "2026-11-01"
 readingTime: "5 min"
@@ -24,7 +24,7 @@ faqs:
   - q: "Where exactly is Pristine Poliklinic in Tilak Nagar?"
     a: "The clinic is at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur, Rajasthan 302004. Call or WhatsApp +91 91165 22203 for directions before your visit."
   - q: "What are the clinic timings? Is it open on Sundays?"
-    a: "Pristine Poliklinic is open all 7 days, including Sundays, from 11 am to 5 pm. Booking ahead by phone or WhatsApp means the doctor has time set aside for your examination."
+    a: "Pristine Poliklinic is open Monday to Saturday, from 11 am to 2 pm and 4 pm to 8 pm. It is closed on Sundays. Booking ahead by phone or WhatsApp means the doctor has time set aside for your examination."
   - q: "Can I get skin, laser and hair treatments at the same clinic?"
     a: "Yes. Skin care, injectables, laser and hair restoration are all offered at the Tilak Nagar clinic and planned by the same doctor, so one plan can cover more than one concern without being passed between providers."
 cta:
@@ -110,6 +110,6 @@ For more detail, see [which treatment is right for my concern](/answers/which-tr
 
 ## Where is the clinic and when is it open?
 
-Pristine Poliklinic is at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur, Rajasthan 302004. It is open all 7 days, 11 am to 5 pm. Patients commonly come from Tilak Nagar, Raja Park, Jawahar Nagar, Malviya Nagar, C-Scheme, Bapu Nagar and across Jaipur. Consultations are in English, Hindi or Rajasthani. The brand is spelt Pristine Poliklinic (with a k); it is sometimes searched as Pristine Polyclinic.
+Pristine Poliklinic is at Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur, Rajasthan 302004. It is open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm, and closed on Sundays. Patients commonly come from Tilak Nagar, Raja Park, Jawahar Nagar, Malviya Nagar, C-Scheme, Bapu Nagar and across Jaipur. Consultations are in English, Hindi or Rajasthani. The brand is spelt Pristine Poliklinic (with a k); it is sometimes searched as Pristine Polyclinic.
 
 Directions are in [where is Pristine Poliklinic](/answers/where-is-pristine-poliklinic/).

@@ -157,7 +157,7 @@ export function clinicNode(full = false): WithContext<MedicalClinic> | { "@id": 
     logo: url("/brand/pristine-logo-plum.svg"),
     image: [
       url("/images/clinic/clinic-front.jpg"),
-      url("/images/doctor/dr-divya-sahai-hero.jpg"),
+      url("/images/doctor/dr-divya-sahai-desk-blazer-16x9.webp"),
     ],
     description: siteConfig.description,
     telephone: tel,
@@ -179,22 +179,19 @@ export function clinicNode(full = false): WithContext<MedicalClinic> | { "@id": 
       longitude: siteConfig.geo.longitude,
     },
     hasMap: siteConfig.social.googleBusinessProfile,
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday",
-        ],
-        opens: siteConfig.hours.opens,
-        closes: siteConfig.hours.closes,
-      },
-    ],
+    openingHoursSpecification: siteConfig.hours.blocks.map((b) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ],
+      opens: b.opens,
+      closes: b.closes,
+    })),
     contactPoint: {
       "@type": "ContactPoint",
       telephone: tel,
@@ -250,7 +247,31 @@ export function physicianNode(full = false): WithContext<Physician> | { "@id": s
     honorificSuffix: d.credentials,
     jobTitle: d.title,
     url: url("/dr-divya-sahai/"),
-    image: url("/images/doctor/dr-divya-sahai-portrait.jpg"),
+    image: [
+      {
+        "@type": "ImageObject",
+        url: url("/images/doctor/dr-divya-sahai-desk-blazer-1x1.webp"),
+        width: 1211,
+        height: 1211,
+        caption:
+          "Dr. Divya Sahai, cosmetic and maxillofacial surgeon, Pristine Poliklinic, Jaipur",
+      },
+      {
+        "@type": "ImageObject",
+        url: url("/images/doctor/dr-divya-sahai-desk-blazer.webp"),
+        width: 969,
+        height: 1211,
+        caption: "Dr. Divya Sahai at her desk at Pristine Poliklinic",
+      },
+      {
+        "@type": "ImageObject",
+        url: url("/images/doctor/dr-divya-sahai-desk-blazer-16x9.webp"),
+        width: 1235,
+        height: 695,
+        caption:
+          "Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur",
+      },
+    ],
     worksFor: { "@id": ID_CLINIC },
     affiliation: { "@id": ID_CLINIC },
     knowsAbout: d.knowsAbout,
@@ -272,7 +293,7 @@ export function physicianNode(full = false): WithContext<Physician> | { "@id": s
       { "@type": "CollegeOrUniversity", name: "GDC and Hospital, Jaipur" },
       { "@type": "Hospital", name: "Apollo Hospital, Hyderabad" },
     ],
-    sameAs: ["[CONFIRM professional profiles, e.g. Practo]"],
+    sameAs: ["https://linkedin.com/in/divya-sahai-58310a16a"],
   } as unknown as WithContext<Physician>;
 }
 
@@ -536,7 +557,7 @@ const FAQ_GROUPS = () => getFaq().data.groups;
 export function contactGraph(): Graph {
   const title = "Book a Consultation | Pristine Poliklinic Jaipur";
   const description =
-    "Book with Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur. Open daily 11 am to 5 pm. Call or WhatsApp 91165 22203.";
+    "Book with Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur. Open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm. Call or WhatsApp 91165 22203.";
   return buildGraph("/contact/", [
     websiteNode(),
     physicianNode(),

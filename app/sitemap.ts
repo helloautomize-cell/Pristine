@@ -37,11 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const home = getHome().data;
   const doctor = getDoctor().data;
   add("/", home.lastReviewed, [
-    "/images/doctor/dr-divya-sahai-hero.jpg",
+    "/images/doctor/dr-divya-sahai-desk-blazer.webp",
     "/images/clinic/clinic-front.jpg",
   ]);
   add("/dr-divya-sahai/", doctor.lastReviewed, [
-    "/images/doctor/dr-divya-sahai-portrait.jpg",
+    "/images/doctor/dr-divya-sahai-desk-blazer.webp",
+    "/images/doctor/dr-divya-sahai-skin-analyser.webp",
   ]);
 
   add("/treatments/");

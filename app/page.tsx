@@ -56,7 +56,7 @@ const MQ = [
   "Examination before treatment",
   "A written plan and cost",
   "Treatments by the doctor",
-  "Open all 7 days",
+  "Open Monday to Saturday",
   "Tilak Nagar, Jaipur",
   "17 treatments, skin to hair",
 ];
@@ -159,10 +159,13 @@ const CLINIC: [string, string, string, boolean, string?][] = [
 ];
 
 const DR_MEDIA: [string, string][] = [
-  ["/images/doctor/dr-divya-sahai-desk.jpg", "Dr. Divya Sahai at her desk"],
   [
-    "/images/treatments/injectable-prep.jpg",
-    "Dr. Divya preparing an injectable treatment",
+    "/images/doctor/dr-divya-sahai-desk-blazer.webp",
+    "Dr. Divya Sahai, cosmetic and maxillofacial surgeon, at her desk at Pristine Poliklinic, Jaipur",
+  ],
+  [
+    "/images/doctor/dr-divya-sahai-skin-analyser.webp",
+    "Dr. Divya Sahai in Pristine Poliklinic scrubs beside the clinic's skin analyser",
   ],
   [
     "/images/treatments/carbon-peel-laser.jpg",
@@ -442,10 +445,10 @@ export default function Home() {
               <article className="bx b2">
                 <LiveStatus variant="bento" />
                 <IstClock />
-                <div className="big">11 am to 5 pm</div>
+                <div className="big">11–2 · 4–8</div>
                 <p>
-                  Every day, Sunday included.{" "}
-                  <ConfirmText text="[CONFIRM hours]" />
+                  Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm. Sundays
+                  closed. {siteConfig.hours.confirm}
                 </p>
               </article>
               <article className="bx b3">
@@ -839,8 +842,8 @@ export default function Home() {
                 <div className="row">
                   <Icon name="clock" size={20} />
                   <span>
-                    Every day, 11 am to 5 pm{" "}
-                    <ConfirmText text="[CONFIRM hours and holiday rule]" />
+                    Mon–Sat, 11 am–2 pm &amp; 4–8 pm. Sundays closed.{" "}
+                    {siteConfig.hours.confirm}
                   </span>
                 </div>
                 <div className="row">
@@ -922,9 +925,9 @@ export default function Home() {
                   Gate 2, C-22, <span className="serif">Bhagat Singh Marg</span>
                 </h2>
                 <p>
-                  Tilak Nagar, Jaipur 302004. Look for the wooden Pristine
-                  Poliklinic signboard above the grey gate.{" "}
-                  <ConfirmText text="[CONFIRM landmark]" />
+                  Tilak Nagar, Jaipur 302004, near {siteConfig.address.landmark}
+                  . Look for the wooden Pristine Poliklinic signboard above the
+                  grey gate.
                 </p>
                 <LiveStatus variant="map" />
                 <div className="ctas">

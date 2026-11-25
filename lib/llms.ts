@@ -81,7 +81,9 @@ const ampm = (hhmm: string) => {
   return h === 12 ? "12 pm" : h > 12 ? `${h - 12} pm` : `${h} am`;
 };
 const phoneIntl = `+91 ${siteConfig.phone.display}`;
-const hours = `${ampm(siteConfig.hours.opens)} to ${ampm(siteConfig.hours.closes)}`;
+const hours = siteConfig.hours.blocks
+  .map((b) => `${ampm(b.opens)} to ${ampm(b.closes)}`)
+  .join(" and ");
 
 /* ---------------- llms.txt ---------------- */
 
@@ -148,10 +150,13 @@ export function llmsTxt(): string {
   out.push("- Wrinkles: jhurriyan");
   out.push("- Hair fall: baal jhadna");
   out.push("- Dark circles: aankhon ke neeche kale ghere");
-  out.push("- Patients come from: Tilak Nagar, Raja Park, Jawahar Nagar, Malviya Nagar, C-Scheme, Bapu Nagar and the rest of Jaipur");
+  out.push(
+    `- Patients come from: ${siteConfig.serviceArea.filter((a) => a !== "Jaipur").join(", ")} and the rest of Jaipur`,
+  );
   out.push("", "## Profiles", "");
   out.push(`- Instagram: ${siteConfig.social.instagram}`);
   out.push(`- Facebook: ${siteConfig.social.facebook}`);
+  out.push(`- LinkedIn: ${siteConfig.social.linkedin}`);
   out.push("", "Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
   return out.join("\n") + "\n";
 }
@@ -335,10 +340,11 @@ export function llmsFullTxt(): string {
     `- Address: ${siteConfig.address.streetAddress}, ${siteConfig.address.addressLocality}, ${siteConfig.address.addressRegion} ${siteConfig.address.postalCode}, India`,
     `- Phone and WhatsApp: ${phoneIntl}`,
     `- Email: ${siteConfig.email}`,
-    `- Hours: Monday to Sunday, ${hours} (IST)`,
+    `- Hours: Monday to Saturday, ${hours}; Sunday closed (IST)`,
     `- Doctor: ${siteConfig.doctor.name}, ${siteConfig.doctor.credentials}, ${siteConfig.doctor.title.toLowerCase()}, founder. Registered with the ${siteConfig.doctor.registrationCouncil} (${siteConfig.doctor.registrationNumber}). In practice since ${siteConfig.practisingSince}`,
     `- Treatments: ${names}`,
     `- Instagram: ${siteConfig.social.instagram}`,
+    `- LinkedIn: ${siteConfig.social.linkedin}`,
     "",
     faqBlock(getFaq().data.groups),
   ];

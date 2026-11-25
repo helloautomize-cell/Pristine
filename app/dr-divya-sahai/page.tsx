@@ -21,14 +21,16 @@ export const metadata: Metadata = buildMetadata({
 });
 
 /** Pulls a `## head` block out of the doctor markdown body. */
-function sec(body: string, head: string): string {
-  const re = new RegExp(
-    `^## ${head.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*$`,
-    "m",
-  );
-  const parts = body.split(re);
-  if (parts.length < 2) return "";
-  return parts[1].split(/^## /m)[0].trim();
+function sec(body: string, heads: string | string[]): string {
+  for (const head of Array.isArray(heads) ? heads : [heads]) {
+    const re = new RegExp(
+      `^## ${head.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*$`,
+      "m",
+    );
+    const parts = body.split(re);
+    if (parts.length >= 2) return parts[1].split(/^## /m)[0].trim();
+  }
+  return "";
 }
 
 interface Chapter {
@@ -40,7 +42,7 @@ interface Chapter {
 }
 
 function chapters(body: string): Chapter[] {
-  return sec(body, "Her story")
+  return sec(body, ["My story", "Her story"])
     .split(/^### /m)
     .filter(Boolean)
     .map((c) => {
@@ -64,7 +66,7 @@ export default function DoctorPage() {
   const d = doc.data;
   const intro = sec(doc.body, "Intro (word light-up)");
   const story = chapters(doc.body);
-  const practise = sec(doc.body, "Where she practises");
+  const practise = sec(doc.body, ["Where I practise", "Where she practises"]);
   const cta = sec(doc.body, "CTA");
   const ctaHead = cta.match(/^.*?\.\*?(?=\s|$)/)?.[0] ?? "Meet her *in person.*";
   const introWords = intro.replace(/\s*themselves\.\s*$/, "").split(" ");
@@ -122,8 +124,8 @@ export default function DoctorPage() {
             <div className="dbento" id="dbento">
               <figure className="db db-ph">
                 <img
-                  src="/images/doctor/dr-divya-sahai-seated.jpg"
-                  alt="Dr. Divya Sahai seated in a white coat"
+                  src="/images/doctor/dr-divya-sahai-desk.jpg"
+                  alt="Dr. Divya Sahai at her desk in Pristine Poliklinic scrubs"
                   loading="lazy"
                 />
                 <figcaption>Sees every patient herself</figcaption>

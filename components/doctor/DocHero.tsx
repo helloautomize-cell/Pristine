@@ -2,6 +2,7 @@ import { Crumbs } from "@/components/Crumbs";
 import { Icon } from "@/components/icons/Icon";
 import { LiveStatus } from "@/components/home/LiveStatus";
 import { TLink } from "@/components/home/TLink";
+import { siteConfig } from "@/lib/site-config";
 
 /**
  * Doctor hero: a layered name plate. "Divya" sits behind the portrait and
@@ -98,6 +99,20 @@ export function DocHero({
             <div>
               <dt>Every visit</dt>
               <dd>Examined by her, every time</dd>
+            </div>
+            <div>
+              <dt>Elsewhere</dt>
+              <dd>
+                <a
+                  className="dx-soc"
+                  href={siteConfig.social.linkedin}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <Icon name="in" size={15} />
+                  LinkedIn
+                </a>
+              </dd>
             </div>
           </dl>
         </aside>

@@ -101,7 +101,9 @@ export function VisitPass({
               </div>
             </dl>
             <div className="vp-days">
-              <span className="vp-dt">Open the next seven days, 11 am to 5 pm</span>
+              <span className="vp-dt">
+                Open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm
+              </span>
               <PassDays />
             </div>
           </div>

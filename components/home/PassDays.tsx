@@ -5,12 +5,13 @@ import { useEffect, useState } from "react";
 
 const WD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
-type Day = { wd: string; d: number; key: string };
+type Day = { wd: string; d: number; key: string; closed: boolean };
 
 const PLACEHOLDER: Day[] = Array.from({ length: 7 }, (_, i) => ({
   wd: "",
   d: 0,
   key: `p${i}`,
+  closed: false,
 }));
 
 /** Today in Jaipur, then the six days after it. */
@@ -25,6 +26,7 @@ function nextDays(): Day[] {
       wd: i === 0 ? "Today" : WD[x.getDay()],
       d: x.getDate(),
       key: `${x.getFullYear()}-${x.getMonth() + 1}-${x.getDate()}`,
+      closed: x.getDay() === 0,
     };
   });
 }
@@ -47,8 +49,14 @@ export function PassDays() {
         <li key={d.key} style={{ ["--i" as string]: i }}>
           <Link
             href="/contact/#book"
-            className={d.d ? undefined : "ph"}
-            aria-label={d.d ? `Book a visit, ${d.wd} ${d.d}` : "Book a visit"}
+            className={d.d ? (d.closed ? "closed" : undefined) : "ph"}
+            aria-label={
+              d.d
+                ? d.closed
+                  ? `Closed on ${d.wd} ${d.d}`
+                  : `Book a visit, ${d.wd} ${d.d}`
+                : "Book a visit"
+            }
           >
             <small>{d.wd || " "}</small>
             <b>{d.d || " "}</b>

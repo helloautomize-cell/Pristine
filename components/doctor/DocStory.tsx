@@ -11,12 +11,12 @@ export interface StoryChapter {
 
 const PHOTOS = [
   {
-    src: "/images/doctor/dr-divya-sahai-editorial.jpg",
-    alt: "Dr. Divya Sahai in a plum blazer",
+    src: "/images/doctor/dr-divya-sahai-desk-blazer.webp",
+    alt: "Dr. Divya Sahai, MDS, FFAC, at her desk at Pristine Poliklinic",
   },
   {
-    src: "/images/doctor/dr-divya-sahai-consultation.jpg",
-    alt: "Dr. Divya Sahai talking a patient through her skin",
+    src: "/images/doctor/dr-divya-sahai-skin-analyser.webp",
+    alt: "Dr. Divya Sahai beside the skin analyser in her examination room",
   },
   {
     src: "/images/treatments/hair-microneedling-chair.jpg",

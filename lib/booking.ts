@@ -8,9 +8,9 @@ export const GUARDIAN_CONSENT_TEXT =
 export const UNSURE = "Not sure, I would like advice";
 
 export const TIME_SLOTS = [
-  { value: "morning", label: "Morning", hint: "11 am to 1 pm" },
-  { value: "afternoon", label: "Afternoon", hint: "1 pm to 3 pm" },
-  { value: "late", label: "Late afternoon", hint: "3 pm to 5 pm" },
+  { value: "morning", label: "Morning", hint: "11 am to 2 pm" },
+  { value: "evening", label: "Evening", hint: "4 pm to 6 pm" },
+  { value: "late", label: "Late evening", hint: "6 pm to 8 pm" },
 ] as const;
 
 export type BookingState =

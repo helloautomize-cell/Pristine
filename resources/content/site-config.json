@@ -1,6 +1,6 @@
 {
   "name": "Pristine Poliklinic",
-  "legalName": "[CONFIRM legal entity name]",
+  "legalName": "Pristine Poliklinic",
   "tagline": "Skin, hair and face, thoughtfully.",
   "description": "Doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur, run by Dr. Divya Sahai, cosmetic and maxillofacial surgeon (MDS, FFAC).",
   "url": "https://www.pristinepoliklinic.com",
@@ -11,11 +11,11 @@
     "addressRegion": "Rajasthan",
     "postalCode": "302004",
     "addressCountry": "IN",
-    "landmark": "[CONFIRM nearest landmark]"
+    "landmark": "L.B.S. College"
   },
   "geo": {
-    "latitude": "[CONFIRM from Google Business Profile pin]",
-    "longitude": "[CONFIRM]"
+    "latitude": "26.8922122",
+    "longitude": "75.8236108"
   },
   "phone": {
     "display": "91165 22203",
@@ -24,11 +24,13 @@
   },
   "email": "pristinepoliklinic@gmail.com",
   "hours": {
-    "days": "Mo-Su",
-    "opens": "11:00",
-    "closes": "17:00",
-    "display": "Open all 7 days, 11 am to 5 pm",
-    "confirm": "[CONFIRM hours and holiday rule]"
+    "days": "Mo-Sa",
+    "blocks": [
+      { "opens": "11:00", "closes": "14:00" },
+      { "opens": "16:00", "closes": "20:00" }
+    ],
+    "display": "Open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm. Sunday closed",
+    "confirm": "Timings may change on public holidays — call or WhatsApp before you set out."
   },
   "foundingYear": "2018",
   "experienceYears": "15",
@@ -36,7 +38,8 @@
   "social": {
     "instagram": "https://www.instagram.com/pristinepoliklinic",
     "facebook": "https://www.facebook.com/profile.php?id=61552377607340",
-    "googleBusinessProfile": "[CONFIRM GBP / Maps share URL]"
+    "linkedin": "https://linkedin.com/in/divya-sahai-58310a16a",
+    "googleBusinessProfile": "https://maps.app.goo.gl/HsuSDkLzrkJpDHnC9"
   },
   "serviceArea": [
     "Jaipur",
@@ -46,7 +49,11 @@
     "Malviya Nagar",
     "C-Scheme",
     "Bapu Nagar",
-    "[CONFIRM catchment towns]"
+    "Adarsh Nagar",
+    "Jyoti Nagar",
+    "Sethi Colony",
+    "Lalkothi",
+    "Gurunanakpura"
   ],
   "emergencyLine": "Medical emergency? Call 108 or 112.",
   "doctor": {

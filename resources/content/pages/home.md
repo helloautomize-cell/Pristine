@@ -3,7 +3,7 @@ type: "page"
 slug: ""
 title: "Skin and Hair Clinic in Jaipur | Pristine Poliklinic"
 description: "Doctor-led skin, hair and facial aesthetic care in Tilak Nagar, Jaipur. Examination first, a written plan and cost, treatments by Dr. Divya Sahai."
-answer: "Pristine Poliklinic is a doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur. Dr. Divya Sahai, a cosmetic and maxillofacial surgeon (MDS, FFAC), examines every patient before suggesting treatment and gives a written plan and cost. The clinic offers 17 treatments across skin care, injectables, laser and hair restoration, and is open every day from 11 am to 5 pm."
+answer: "Pristine Poliklinic is a doctor-led skin, hair and facial aesthetics clinic in Tilak Nagar, Jaipur. Dr. Divya Sahai, a cosmetic and maxillofacial surgeon (MDS, FFAC), examines every patient before suggesting treatment and gives a written plan and cost. The clinic offers 17 treatments across skin care, injectables, laser and hair restoration, and is open Monday to Saturday from 11 am to 2 pm and 4 pm to 8 pm, closed on Sundays."
 reviewer: "dr-divya-sahai"
 lastReviewed: "2026-11-12"
 ---
@@ -14,13 +14,13 @@ lastReviewed: "2026-11-12"
 - Eyebrow: Pristine Poliklinic · Tilak Nagar, Jaipur
 - H1 (three lines, last line in Instrument Serif italic): Skin, hair / and face, / *thoughtfully.*
 - Doctor cutout: `/images/doctor/dr-divya-sahai-standing-cutout.png` (LCP image, priority, never animated in before paint)
-- Live status pill (client-side, IST): "Open now, until 5 pm" / "Opens today at 11 am" / "Closed now, opens 11 am"
+- Live status pill (client-side, IST): "Open now, until 2 pm" / "Open now, until 8 pm" / "Opens today at 11 am" / "Opens today at 4 pm" / "Closed now, opens 11 am" / Sundays: "Closed today, opens Monday at 11 am"
 - Name: Dr. Divya Sahai
 - Credentials: MDS, FFAC · Cosmetic and maxillofacial surgeon
 - Sub-line: She examines your skin or scalp first, explains what she sees in plain words, and suggests only what you need.
 - Buttons: Book a consultation (to /contact/#book) and tel link 91165 22203
 - Seven vertical columns behind the doctor, labelled Skin, Injectables, Laser, Hair (decorative, aria-hidden)
-- Marquee bar (decorative, aria-hidden): Examination before treatment / A written plan and cost / Treatments by the doctor / Open all 7 days / Tilak Nagar, Jaipur / 17 treatments, skin to hair
+- Marquee bar (decorative, aria-hidden): Examination before treatment / A written plan and cost / Treatments by the doctor / Open Monday to Saturday / Tilak Nagar, Jaipur / 17 treatments, skin to hair
 - Visually hidden answer paragraph for AEO directly under the H1: use `answer` from the frontmatter, rendered as real text with `data-answer` (it may be visually hidden on desktop only if it is also shown in section 3; preferred: show it as the statement in section 2).
 
 ## 2. Statement ("The Pristine way")
@@ -37,7 +37,7 @@ Intro: Pristine is built around one idea: you should understand your skin before
 Tiles:
 1. Doctor-led. Every plan is made by a doctor, after she has examined you.
 2. Checking below the surface. Acne, pigmentation and hair fall often begin below the surface. I look there first.
-3. 11 am to 5 pm. Every day, Sunday included.
+3. 11 am to 2 pm and 4 pm to 8 pm. Monday to Saturday; Sundays closed.
 4. 17 treatments across skin, injectables, laser and hair.
 5. Quote: "When you look good, you feel even better, and that feeling should come from trust, not trends." Dr. Divya Sahai
 6. Natural. A fresher you, not a different face. If a change would look unnatural on you, we will say so.

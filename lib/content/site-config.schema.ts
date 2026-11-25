@@ -21,8 +21,9 @@ export const SiteConfig = z.object({
   email: z.string().email(),
   hours: z.object({
     days: z.string(),
-    opens: z.string(),
-    closes: z.string(),
+    blocks: z
+      .array(z.object({ opens: z.string(), closes: z.string() }))
+      .min(1),
     display: z.string(),
     confirm: z.string(),
   }),
@@ -32,6 +33,7 @@ export const SiteConfig = z.object({
   social: z.object({
     instagram: z.string(),
     facebook: z.string(),
+    linkedin: z.string(),
     googleBusinessProfile: z.string(),
   }),
   serviceArea: z.array(z.string()),

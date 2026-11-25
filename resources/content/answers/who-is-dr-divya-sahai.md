@@ -86,4 +86,4 @@ She is not a dermatologist or a plastic surgeon. When a concern needs another sp
 
 ## How can you consult her?
 
-Consultations are in English, Hindi or Rajasthani at Pristine Poliklinic, Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur 302004, open all 7 days from 11 am to 5 pm. Book by phone or WhatsApp on +91 91165 22203. Her full profile is on the [Dr. Divya Sahai page](/dr-divya-sahai/).
+Consultations are in English, Hindi or Rajasthani at Pristine Poliklinic, Gate 2, C-22, Bhagat Singh Marg, Tilak Nagar, Jaipur 302004, open Monday to Saturday from 11 am to 2 pm and 4 pm to 8 pm, closed on Sundays. Book by phone or WhatsApp on +91 91165 22203. Her full profile is on the [Dr. Divya Sahai page](/dr-divya-sahai/).

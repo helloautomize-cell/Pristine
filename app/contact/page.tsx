@@ -21,7 +21,7 @@ export const metadata: Metadata = buildMetadata({
   path: "/contact/",
   title: "Book a Consultation | Pristine Poliklinic Jaipur",
   description:
-    "Book with Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur. Open daily 11 am to 5 pm. Call or WhatsApp 91165 22203.",
+    "Book with Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur. Open Monday to Saturday, 11 am to 2 pm and 4 pm to 8 pm. Call or WhatsApp 91165 22203.",
 });
 
 const DAYS = [
@@ -38,7 +38,7 @@ function localities(): string {
   const towns = siteConfig.serviceArea.filter(
     (a) => a !== "Jaipur" && !a.startsWith("[CONFIRM"),
   );
-  return `Patients visit from ${towns.join(", ")} and across Jaipur. [CONFIRM]`;
+  return `Patients visit from ${towns.join(", ")} and across Jaipur.`;
 }
 
 export default function ContactPage() {
@@ -101,8 +101,7 @@ export default function ContactPage() {
                     {siteConfig.address.postalCode}
                   </b>
                   <span>
-                    Open in Google Maps. Near{" "}
-                    <ConfirmText text="[CONFIRM nearest landmark]" />
+                    Open in Google Maps. Near {siteConfig.address.landmark}
                   </span>
                 </span>
               </TLink>
@@ -114,8 +113,7 @@ export default function ContactPage() {
                   <small>Call</small>
                   <b>{siteConfig.phone.display}</b>
                   <span>
-                    Second line 91168 22231{" "}
-                    <ConfirmText text="[CONFIRM]" />
+                    Second line 91168 22231
                   </span>
                 </span>
               </TLink>
@@ -152,16 +150,77 @@ export default function ContactPage() {
                     color: "var(--ink-2)",
                   }}
                 >
-                  Hours <ConfirmText text="[CONFIRM hours and holiday rule]" />
+                  Follow
+                </small>
+                <span className="soc-links">
+                  <a
+                    className="soc"
+                    href={siteConfig.social.instagram}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <Icon name="ig" size={17} />
+                    Instagram
+                  </a>
+                  <a
+                    className="soc"
+                    href={siteConfig.social.facebook}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <Icon name="fb" size={17} />
+                    Facebook
+                  </a>
+                  <a
+                    className="soc"
+                    href={siteConfig.social.linkedin}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <Icon name="in" size={17} />
+                    LinkedIn
+                  </a>
+                </span>
+              </div>
+              <div className="it" style={{ display: "block" }}>
+                <small
+                  style={{
+                    display: "block",
+                    font: "600 12px/1 var(--sans)",
+                    letterSpacing: "0.16em",
+                    textTransform: "uppercase",
+                    color: "var(--ink-2)",
+                  }}
+                >
+                  Hours
                 </small>
                 <div className="hours">
                   {DAYS.map(([d, i]) => (
                     <div key={d} data-d={i}>
                       <span>{d}</span>
-                      <span>11 am to 5 pm</span>
+                      <span>{i === 0 ? "Closed" : "11 am–2 pm, 4–8 pm"}</span>
                     </div>
                   ))}
                 </div>
+                <p style={{ margin: "10px 0 0", fontSize: 13, color: "var(--ink-2)" }}>
+                  {siteConfig.hours.confirm}
+                </p>
+              </div>
+              <div className="it it-doc">
+                <Image
+                  src="/images/doctor/dr-divya-sahai-clinic.webp"
+                  alt="Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur"
+                  width={750}
+                  height={937}
+                  loading="lazy"
+                />
+                <span>
+                  <b>You&apos;ll be seen by Dr. Divya herself</b>
+                  <span>
+                    The doctor you book with is the doctor who examines you,
+                    explains your options and does your treatment.
+                  </span>
+                </span>
               </div>
               <p className="loc">
                 <ConfirmText text={localities()} />
@@ -258,8 +317,8 @@ export default function ContactPage() {
                 </span>
                 <h3>Parking and access</h3>
                 <p>
-                  Ground floor entrance.{" "}
-                  <ConfirmText text="[CONFIRM parking and wheelchair access]" />
+                  Ground floor entrance. Parking and wheelchair access
+                  available.
                 </p>
               </div>
             </div>

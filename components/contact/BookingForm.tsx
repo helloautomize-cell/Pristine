@@ -515,7 +515,8 @@ export function BookingForm({
         will ask about your health at the consultation.
       </p>
       <p className="small">
-        Prefer to talk? Call {siteConfig.phone.display} between 11 am and 5 pm.
+        Prefer to talk? Call {siteConfig.phone.display} between 11 am and 2 pm
+        or 4 pm and 8 pm, Monday to Saturday.
       </p>
     </form>
   );

@@ -13,7 +13,7 @@ status: "Published"
 
 You can book by phone or WhatsApp on 91165 22203, or with the form on the contact page. A booking is confirmed only when the clinic replies with a date and time. We usually reply within working hours on the same day.
 
-The clinic is open every day from 11 am to 5 pm.
+The clinic is open Monday to Saturday, from 11 am to 2 pm and 4 pm to 8 pm. It is closed on Sundays.
 
 ## Rescheduling and cancelling
 

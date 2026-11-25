@@ -4647,6 +4647,17 @@ html:not(.js) .dintro-t .w {
   font-size: 15px;
   color: var(--ink-2);
 }
+.info .it-doc {
+  grid-template-columns: 96px minmax(0, 1fr);
+}
+.info .it-doc img {
+  width: 96px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 14px;
+}
 .info .loc {
   padding: 16px 22px;
   border-radius: 20px;
@@ -4661,6 +4672,35 @@ html:not(.js) .dintro-t .w {
   background: #fff1ee;
   color: #a3352a;
   font-weight: 600;
+}
+.soc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.soc {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px 9px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  font: 600 14px/1 var(--sans);
+  color: var(--ink);
+  transition:
+    border-color 0.25s,
+    background 0.25s,
+    color 0.25s;
+}
+.soc svg {
+  color: var(--plum);
+}
+.soc:hover {
+  border-color: var(--lav-soft);
+  background: var(--plum-50);
+  color: var(--plum);
 }
 .hours {
   display: grid;

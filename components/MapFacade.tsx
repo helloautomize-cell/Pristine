@@ -24,7 +24,7 @@ export function MapFacade({
   const [near, setNear] = useState(false);
   const [live, setLive] = useState(false);
   const q = encodeURIComponent(
-    `Pristine Poliklinic, ${siteConfig.address.streetAddress}, ${siteConfig.address.addressLocality}, ${siteConfig.address.addressRegion} ${siteConfig.address.postalCode}`,
+    `${siteConfig.geo.latitude},${siteConfig.geo.longitude}`,
   );
 
   useEffect(() => {
@@ -52,7 +52,7 @@ export function MapFacade({
       {near && (
         <iframe
           title={`Map to ${siteConfig.name}`}
-          src={`https://www.google.com/maps?q=${q}&output=embed`}
+          src={`https://www.google.com/maps?q=${q}&z=17&output=embed`}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           onLoad={() => {

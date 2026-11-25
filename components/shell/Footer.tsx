@@ -87,6 +87,35 @@ export function Footer({ nav }: { nav: NavData }) {
               </a>
               <EmailLink />
             </span>
+            <span className="fsoc">
+              <a
+                href={siteConfig.social.instagram}
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <Icon name="ig" size={17} />
+              </a>
+              <a
+                href={siteConfig.social.facebook}
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+                title="Facebook"
+              >
+                <Icon name="fb" size={17} />
+              </a>
+              <a
+                href={siteConfig.social.linkedin}
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <Icon name="in" size={17} />
+              </a>
+            </span>
           </div>
         </div>
 
