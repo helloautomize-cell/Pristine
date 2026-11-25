@@ -66,7 +66,7 @@ Typical duration is 6 to 18 months, varying by product and area.
 
 ## Can fillers help sunken cheeks and facial volume loss?
 
-Yes. This is what fillers do best. Restoring the midface often makes the whole face look less tired, and can soften folds lower down without filling them directly.
+Yes. Restoring lost volume is the main job fillers are designed for. Restoring the midface often makes the whole face look less tired, and can soften folds lower down without filling them directly.
 
 ## How do you get fillers done safely?
 

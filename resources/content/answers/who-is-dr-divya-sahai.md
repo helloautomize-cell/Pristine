@@ -2,7 +2,7 @@
 type: "answer"
 slug: "who-is-dr-divya-sahai"
 title: "Who Is Dr. Divya Sahai? Qualifications Explained"
-description: "Dr. Divya Sahai, MDS (Oral and Maxillofacial Surgery), FFAC, RSDC Reg. No. A-5277: training, registration, experience and how she treats patients in Jaipur."
+description: "Dr. Divya Sahai, MDS (Oral and Maxillofacial Surgery), FFAC, RSDC Reg. No. A-5277: training, registration and experience, Jaipur."
 h1: "Who is Dr. Divya Sahai? Qualifications and registration explained"
 h1Accent: "registration explained"
 category: "About the clinic"
