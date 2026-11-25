@@ -1,6 +1,8 @@
 import { env } from "@/lib/env";
 import { siteConfig } from "@/lib/site-config";
 import {
+  getAnswer,
+  getAnswers,
   getArticle,
   getArticles,
   getDoctor,
@@ -43,7 +45,7 @@ function ascii(text: string): string {
     .replace(/[“”]/g, '"')
     .replace(/[‘’]/g, "'")
     .replace(/—|–/g, "-")
-    .replace(/\u00a0/g, " ");
+    .replace(/ /g, " ");
 }
 
 /** Text safe for llms output: CONFIRM sentences out, ASCII, accent asterisks out (bold ** kept). */
@@ -126,6 +128,12 @@ export function llmsTxt(): string {
   out.push("", "## Journal", "");
   for (const a of articles) {
     out.push(`- [${a.data.title}](${SITE}/journal/${a.data.slug}/): ${clean(a.data.description)}`);
+  }
+
+  out.push("", "## Patient answers", "");
+  out.push(`- [All patient answers](${SITE}/answers/): question-led answer pages reviewed by Dr. Divya Sahai`);
+  for (const a of getAnswers()) {
+    out.push(`- [${clean(a.data.h1)}](${SITE}/answers/${a.data.slug}/): ${clean(a.data.description)}`);
   }
 
   out.push("", "## Optional", "");
@@ -287,6 +295,27 @@ export function articleBlock(slug: string): string {
   return out.join("\n").replace(/\n{3,}/g, "\n\n").trimEnd();
 }
 
+/** The llms-full block for one patient answer (also the page's index.md). */
+export function answerBlock(slug: string): string {
+  const { data: a, body } = getAnswer(slug);
+  const out: string[] = [
+    `## ${clean(a.h1)}`,
+    "",
+    `URL: ${SITE}/answers/${a.slug}/  `,
+    `By ${DOCTOR_BYLINE}. Published ${a.datePublished}, medically reviewed ${a.lastReviewed}.`,
+    "",
+    clean(a.answer),
+    "",
+    clean(shiftHeadings(body)),
+  ];
+  const kept = a.faqs.filter((f) => !faqHasConfirm(f));
+  if (kept.length) {
+    out.push("", "### Questions", "");
+    for (const f of kept) out.push(`**${clean(f.q)}** ${clean(f.a)}`, "");
+  }
+  return out.join("\n").replace(/\n{3,}/g, "\n\n").trimEnd();
+}
+
 export function llmsFullTxt(): string {
   const treatments = getTreatments();
   const articles = llmsArticleEntries();
@@ -316,6 +345,7 @@ export function llmsFullTxt(): string {
   const docs = [
     ...treatments.map((t) => treatmentBlock(t.data, t.body)),
     ...articles.map((a) => articleBlock(a.data.slug)),
+    ...getAnswers().map((a) => answerBlock(a.data.slug)),
   ];
   return header.join("\n") + "\n\n---\n\n" + docs.join("\n\n---\n\n") + "\n";
 }
@@ -333,6 +363,8 @@ export function mirrorRoutes(): string[] {
     "/faq/",
     "/journal/",
     ...llmsArticleEntries().map((a) => `/journal/${a.data.slug}/`),
+    "/answers/",
+    ...getAnswers().map((a) => `/answers/${a.data.slug}/`),
     "/treatments/",
     ...getHubs().data.hubs.map((h) => `/treatments/${h.slug}/`),
     ...getTreatments().map((t) => `/treatments/${t.data.slug}/`),
@@ -437,6 +469,17 @@ export function pageMarkdown(path: string): string | null {
       ),
     ].join("\n") + "\n";
   }
+  if (path === "/answers/") {
+    return [
+      "## Patient answers",
+      "",
+      url,
+      "",
+      ...getAnswers().map(
+        (a) => `- [${clean(a.data.h1)}](${SITE}/answers/${a.data.slug}/): ${clean(a.data.description)}`,
+      ),
+    ].join("\n") + "\n";
+  }
   if (path === "/treatments/") {
     const hubs = getHubs().data.hubs;
     const out = ["## Treatments", "", url];
@@ -473,6 +516,8 @@ export function pageMarkdown(path: string): string | null {
     }
     const am = path.match(/^\/journal\/([^/]+)\/$/);
     if (am) return articleBlock(am[1]) + "\n";
+    const pm = path.match(/^\/answers\/([^/]+)\/$/);
+    if (pm) return answerBlock(pm[1]) + "\n";
     const slug = path.replace(/^\/|\/$/g, "");
     const legal = getLegals().find((l) => l.data.slug === slug);
     if (legal) return legalBlock(legal.data, legal.body) + "\n";

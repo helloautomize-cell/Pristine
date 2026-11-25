@@ -65,6 +65,7 @@ export function MobileSheet({
             {[
               { href: "/dr-divya-sahai/", label: "Dr. Divya" },
               { href: "/journal/", label: "Journal" },
+              { href: "/answers/", label: "Answers" },
               { href: "/faq/", label: "FAQ" },
               { href: "/contact/", label: "Contact" },
             ].map((l) => (

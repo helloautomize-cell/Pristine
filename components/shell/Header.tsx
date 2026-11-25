@@ -20,6 +20,7 @@ import type { NavData } from "@/lib/nav";
 const ITEMS: { href: string; label: string; prefix?: boolean }[] = [
   { href: "/dr-divya-sahai/", label: "Dr. Divya" },
   { href: "/journal/", label: "Journal", prefix: true },
+  { href: "/answers/", label: "Answers", prefix: true },
   { href: "/faq/", label: "FAQ" },
   { href: "/contact/", label: "Contact" },
 ];

@@ -5,6 +5,7 @@ import { z } from "zod";
 import { renderMarkdown } from "@/lib/markdown";
 import { validateSiteConfig } from "@/lib/content/site-config.schema";
 import {
+  Answer,
   Article,
   Doctor,
   FaqPage,
@@ -12,6 +13,7 @@ import {
   Hubs,
   Legal,
   Treatment,
+  type AnswerData,
   type ArticleData,
   type DoctorData,
   type FaqPageData,
@@ -103,6 +105,25 @@ export function getArticle(slug: string): Entry<ArticleData> {
   return a;
 }
 
+let answers: Entry<AnswerData>[] | null = null;
+/** Patient answer pages, newest first (ties by slug for a stable order). */
+export function getAnswers(): Entry<AnswerData>[] {
+  if (!answers) {
+    answers = loadDir("answers", Answer).sort(
+      (a, b) =>
+        b.data.datePublished.localeCompare(a.data.datePublished) ||
+        a.data.slug.localeCompare(b.data.slug),
+    );
+  }
+  return answers;
+}
+
+export function getAnswer(slug: string): Entry<AnswerData> {
+  const a = getAnswers().find((a) => a.data.slug === slug);
+  if (!a) throw new Error(`Answer not found: ${slug}`);
+  return a;
+}
+
 export function getLegal(slug: string): Entry<LegalData> {
   return load(path.join("legal", `${slug}.md`), Legal);
 }
@@ -128,6 +149,7 @@ export function validateAll(): void {
   validateSiteConfig();
   getTreatments();
   getArticles();
+  getAnswers().forEach((a) => a.data.treatments.forEach((s) => getTreatment(s)));
   getLegals();
   getHubs();
   getFaq();

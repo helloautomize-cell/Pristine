@@ -72,6 +72,29 @@ export const Article = z.object({
   oldUrl: z.string(),
 });
 
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Patient answer page: one question, answered first, text only (no images). */
+export const Answer = z.object({
+  type: z.literal("answer"),
+  slug: z.string(),
+  title: z.string().max(60),
+  description: z.string().max(155),
+  h1: z.string(),
+  h1Accent: z.string(),
+  category: z.string(),
+  excerpt: z.string(),
+  answer: z.string().min(150).max(600),
+  datePublished: z.string().regex(ISO_DATE),
+  dateModified: z.string().regex(ISO_DATE),
+  readingTime: z.string(),
+  reviewer: z.literal("dr-divya-sahai"),
+  lastReviewed: z.string().regex(ISO_DATE),
+  treatments: z.array(z.string()),
+  faqs: z.array(Faq).min(3).max(8),
+  cta: z.object({ heading: z.string(), text: z.string() }),
+});
+
 export const Legal = z.object({
   type: z.literal("legal"),
   slug: z.string(),
@@ -149,6 +172,7 @@ export const Doctor = z.object({
 export type FaqItem = z.infer<typeof Faq>;
 export type TreatmentData = z.infer<typeof Treatment>;
 export type ArticleData = z.infer<typeof Article>;
+export type AnswerData = z.infer<typeof Answer>;
 export type LegalData = z.infer<typeof Legal>;
 export type FaqPageData = z.infer<typeof FaqPage>;
 export type HubsData = z.infer<typeof Hubs>;

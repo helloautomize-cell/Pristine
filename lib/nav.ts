@@ -51,6 +51,7 @@ export function getNavData(): NavData {
       { href: "/contact/", label: "Contact" },
       { href: "/faq/", label: "FAQ" },
       { href: "/journal/", label: "Journal" },
+      { href: "/answers/", label: "Patient answers" },
     ],
     doctor: {
       name: "Dr. Divya Sahai",

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { env } from "@/lib/env";
 import {
+  getAnswers,
   getArticles,
   getDoctor,
   getHome,
@@ -54,6 +55,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   add("/journal/");
   for (const a of getArticles()) {
     add(`/journal/${a.data.slug}/`, a.data.dateModified, [a.data.image]);
+  }
+  const answers = getAnswers();
+  add("/answers/", answers[0]?.data.dateModified);
+  for (const a of answers) {
+    add(`/answers/${a.data.slug}/`, a.data.dateModified);
   }
   for (const l of getLegals()) add(`/${l.data.slug}/`, l.data.lastUpdated);
 
