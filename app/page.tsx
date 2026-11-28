@@ -295,8 +295,8 @@ export default function Home() {
           className="a-doc"
           src="/images/doctor/dr-divya-sahai-standing-cutout.png"
           alt="Dr. Divya Sahai, cosmetic and maxillofacial surgeon and founder of Pristine Poliklinic"
-          width={628}
-          height={1319}
+          width={725}
+          height={1402}
           priority
           fetchPriority="high"
           sizes="(max-width: 860px) 80vw, 40vw"
