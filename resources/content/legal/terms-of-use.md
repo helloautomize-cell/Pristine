@@ -11,7 +11,7 @@ status: "Published"
 
 ## About these terms
 
-By using pristinepoliklinic.com you agree to these terms. If you do not agree, please do not use the site.
+By using pristinepoliklinic.co you agree to these terms. If you do not agree, please do not use the site.
 
 ## Information only
 

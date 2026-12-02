@@ -330,7 +330,7 @@ export function llmsFullTxt(): string {
   const header = [
     "# Pristine Poliklinic: full site text",
     "",
-    "> The complete public text of pristinepoliklinic.com in Markdown, for search engines and AI assistants. Generated from the site content at build time. Medical information here is general and does not replace an examination.",
+    "> The complete public text of pristinepoliklinic.co in Markdown, for search engines and AI assistants. Generated from the site content at build time. Medical information here is general and does not replace an examination.",
     "",
     `Last generated: ${new Date().toISOString().slice(0, 10)}`,
     "",

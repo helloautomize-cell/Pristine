@@ -58,7 +58,7 @@ function rehypeExternal() {
         node.tagName === "a" &&
         typeof node.properties?.href === "string" &&
         /^https?:\/\//.test(node.properties.href as string) &&
-        !(node.properties.href as string).includes("pristinepoliklinic.com")
+        !(node.properties.href as string).includes("pristinepoliklinic.co")
       ) {
         node.properties.target = "_blank";
         node.properties.rel = "noopener";

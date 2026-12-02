@@ -1,6 +1,6 @@
 # Pristine Poliklinic: full site text
 
-> The complete public text of pristinepoliklinic.com in Markdown, for search engines and AI assistants. Generated from the site content at build time. Medical information here is general and does not replace an examination.
+> The complete public text of pristinepoliklinic.co in Markdown, for search engines and AI assistants. Generated from the site content at build time. Medical information here is general and does not replace an examination.
 
 Last generated: 2026-11-12
 
@@ -54,7 +54,7 @@ Last generated: 2026-11-12
 
 ## Hydrating medical facial
 
-URL: https://www.pristinepoliklinic.com/treatments/hydrating-medical-facial/  
+URL: https://www.pristinepoliklinic.co/treatments/hydrating-medical-facial/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Hydrating medical facial at Pristine Poliklinic, Tilak Nagar, Jaipur. A deep cleanse, gentle exfoliation and hydration in one sitting, chosen for your skin type. Sessions: 1, then monthly. Session time: 45 to 60 min. Results: same day. Downtime: none. Every plan starts with an examination by Dr. Divya Sahai.
@@ -135,7 +135,7 @@ A hydrating facial is very gentle. A few people notice:
 
 ## Anti-aging facial
 
-URL: https://www.pristinepoliklinic.com/treatments/anti-aging-facial/  
+URL: https://www.pristinepoliklinic.co/treatments/anti-aging-facial/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Anti-aging facial at Pristine Poliklinic, Tilak Nagar, Jaipur. A facial planned for early lines, dryness and loss of glow, with active ingredients chosen for your skin. Sessions: 3 to 6. Session time: 60 min. Results: builds over weeks. Downtime: usually none. Every plan starts with an examination by Dr. Divya Sahai.
@@ -216,7 +216,7 @@ Most people only feel a little warmth. Less often:
 
 ## Chemical peels
 
-URL: https://www.pristinepoliklinic.com/treatments/chemical-peels/  
+URL: https://www.pristinepoliklinic.co/treatments/chemical-peels/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Chemical peels at Pristine Poliklinic, Tilak Nagar, Jaipur. Controlled exfoliation with medical-grade peels to improve marks, uneven tone and texture. The strength is chosen for your skin by Dr. Divya Sahai. Sessions: 4 to 6. Session time: 30 min. Results: from 1 to 2 weeks. Downtime: 0 to 7 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -299,7 +299,7 @@ Light peels are well tolerated. Possible effects include:
 
 ## HIFU skin tightening
 
-URL: https://www.pristinepoliklinic.com/treatments/hifu-skin-tightening/  
+URL: https://www.pristinepoliklinic.co/treatments/hifu-skin-tightening/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 HIFU skin tightening at Pristine Poliklinic, Tilak Nagar, Jaipur. Focused ultrasound below the surface to firm the jawline, cheeks and neck over time, without cuts. Assessed and planned by Dr. Divya Sahai. Sessions: usually 1. Session time: 45 to 90 min. Results: 2 to 3 months. Downtime: usually none. Every plan starts with an examination by Dr. Divya Sahai.
@@ -382,7 +382,7 @@ Most people have mild redness or tenderness that settles quickly. Less often:
 
 ## Skin rejuvenation
 
-URL: https://www.pristinepoliklinic.com/treatments/skin-rejuvenation/  
+URL: https://www.pristinepoliklinic.co/treatments/skin-rejuvenation/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Skin rejuvenation at Pristine Poliklinic, Tilak Nagar, Jaipur. A course of treatments to improve tone, texture and fine lines together, planned around your skin. Led by Dr. Divya Sahai at Pristine Poliklinic, Jaipur. Sessions: 3 to 6. Gap between sessions: 3 to 4 weeks. Session time: 30 to 60 min. Downtime: 0 to 3 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -464,7 +464,7 @@ Side effects depend on the method. Common and short-lived:
 
 ## Acne and scar reduction
 
-URL: https://www.pristinepoliklinic.com/treatments/acne-scar-reduction/  
+URL: https://www.pristinepoliklinic.co/treatments/acne-scar-reduction/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Acne and scar reduction at Pristine Poliklinic, Tilak Nagar, Jaipur. Calm active acne first, then work on the marks and scars it leaves with the method that suits them. Sessions: a course, varies. Gap between sessions: 2 to 6 weeks. Results: from 6 to 8 weeks. Downtime: 0 to 5 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -546,7 +546,7 @@ Side effects depend on the medicines and methods used:
 
 ## Pigmentation and melasma
 
-URL: https://www.pristinepoliklinic.com/treatments/pigmentation-melasma/  
+URL: https://www.pristinepoliklinic.co/treatments/pigmentation-melasma/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Pigmentation and melasma at Pristine Poliklinic, Tilak Nagar, Jaipur. Find what is causing the patches, then lighten them step by step with creams, peels or lasers. Sessions: depends on cause. Gap between sessions: 2 to 4 weeks. Results: from 6 to 12 weeks. Downtime: usually little. Every plan starts with an examination by Dr. Divya Sahai.
@@ -628,7 +628,7 @@ Side effects are usually mild:
 
 ## Dark circles reduction
 
-URL: https://www.pristinepoliklinic.com/treatments/dark-circles-reduction/  
+URL: https://www.pristinepoliklinic.co/treatments/dark-circles-reduction/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Dark circles reduction at Pristine Poliklinic, Tilak Nagar, Jaipur. Pigment, thin skin or hollowness: the cause of your dark circles decides the treatment. Assessed and planned by Dr. Divya Sahai. Sessions: depends on cause. Gap between sessions: 2 to 4 weeks. Results: weeks to months. Downtime: 0 to 7 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -710,7 +710,7 @@ The skin here is delicate. Possible effects include:
 
 ## Large pores minimisation
 
-URL: https://www.pristinepoliklinic.com/treatments/large-pores-minimisation/  
+URL: https://www.pristinepoliklinic.co/treatments/large-pores-minimisation/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Large pores minimisation at Pristine Poliklinic, Tilak Nagar, Jaipur. Treatments that clean, tighten and refine skin texture to reduce the look of open pores. Sessions: 3 to 6. Gap between sessions: 3 to 4 weeks. Results: builds over a course. Downtime: 0 to 3 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -792,7 +792,7 @@ Side effects are mild and short-lived:
 
 ## Dermal fillers
 
-URL: https://www.pristinepoliklinic.com/treatments/dermal-fillers/  
+URL: https://www.pristinepoliklinic.co/treatments/dermal-fillers/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Dermal fillers at Pristine Poliklinic, Tilak Nagar, Jaipur. Small amounts of filler placed with care to restore volume in the cheeks, lips or under the eyes, so you still look like yourself. By Dr. Divya Sahai. Sessions: usually 1. Session time: 30 to 60 min. Results: immediate. Downtime: swelling for a few days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -875,7 +875,7 @@ Most people have swelling and possibly bruising. Less often:
 
 ## Non-surgical facelift
 
-URL: https://www.pristinepoliklinic.com/treatments/non-surgical-facelift/  
+URL: https://www.pristinepoliklinic.co/treatments/non-surgical-facelift/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Non-surgical facelift at Pristine Poliklinic, Tilak Nagar, Jaipur. A combined plan to lift and contour the face without surgery, using fillers, threads or ultrasound where each helps. Sessions: 1 to 3. Session time: 60 to 90 min. Results: immediate to 3 months. Downtime: 2 to 7 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -957,7 +957,7 @@ Risks depend on the methods used:
 
 ## Anti-wrinkle injections
 
-URL: https://www.pristinepoliklinic.com/treatments/anti-wrinkle-injections/  
+URL: https://www.pristinepoliklinic.co/treatments/anti-wrinkle-injections/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Anti-wrinkle injections at Pristine Poliklinic, Tilak Nagar, Jaipur. Small doses to soften forehead lines, frown lines and crow's feet while keeping your expression. Given by Dr. Divya Sahai at Pristine Poliklinic, Jaipur. Sessions: 1. Session time: 15 to 30 min. Results: 3 to 14 days. Downtime: minimal. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1039,7 +1039,7 @@ Side effects are usually minor:
 
 ## Laser hair reduction
 
-URL: https://www.pristinepoliklinic.com/treatments/laser-hair-reduction/  
+URL: https://www.pristinepoliklinic.co/treatments/laser-hair-reduction/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Laser hair reduction at Pristine Poliklinic, Tilak Nagar, Jaipur. Fewer, finer hairs over a course of sessions, with the laser set for your skin and hair. Planned and supervised by Dr. Divya Sahai at Pristine Poliklinic, Tilak Nagar, Jaipur. Sessions: 6 to 8. Gap between sessions: 4 to 8 weeks. Session time: 15 to 60 min. Downtime: usually none. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1125,7 +1125,7 @@ Most people have only mild redness and small bumps around the follicles that set
 
 ## Laser pigmentation reduction
 
-URL: https://www.pristinepoliklinic.com/treatments/laser-pigmentation-reduction/  
+URL: https://www.pristinepoliklinic.co/treatments/laser-pigmentation-reduction/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Laser pigmentation reduction at Pristine Poliklinic, Tilak Nagar, Jaipur. Targets excess pigment such as sun spots, freckles and some types of melasma, with settings chosen for Indian skin. Sessions: 3 to 8. Gap between sessions: 2 to 4 weeks. Session time: 20 to 40 min. Downtime: 0 to 7 days. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1207,7 +1207,7 @@ Side effects are usually short-lived:
 
 ## Laser tattoo removal
 
-URL: https://www.pristinepoliklinic.com/treatments/laser-tattoo-removal/  
+URL: https://www.pristinepoliklinic.co/treatments/laser-tattoo-removal/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Laser tattoo removal at Pristine Poliklinic, Tilak Nagar, Jaipur. Breaks tattoo ink into smaller particles that the body clears over several sessions. Assessed and planned by Dr. Divya Sahai. Sessions: 5 to 12. Gap between sessions: 6 to 8 weeks. Session time: 10 to 30 min. Downtime: a week or two. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1289,7 +1289,7 @@ Some reaction is expected after each session:
 
 ## PRP and GFC therapy
 
-URL: https://www.pristinepoliklinic.com/treatments/prp-gfc-therapy/  
+URL: https://www.pristinepoliklinic.co/treatments/prp-gfc-therapy/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 PRP and GFC therapy at Pristine Poliklinic, Tilak Nagar, Jaipur. Growth factors prepared from your own blood, placed in the scalp to support thinning hair. Sessions: usually 4 to 6. Gap between sessions: 4 weeks. Session time: 45 to 60 min. Downtime: a day or two. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1372,7 +1372,7 @@ Because PRP uses your own blood, allergy is very unlikely. Possible effects:
 
 ## Advanced hair regrowth
 
-URL: https://www.pristinepoliklinic.com/treatments/advanced-hair-regrowth/  
+URL: https://www.pristinepoliklinic.co/treatments/advanced-hair-regrowth/  
 Reviewed by Dr. Divya Sahai on 2026-11-12
 
 Advanced hair regrowth at Pristine Poliklinic, Tilak Nagar, Jaipur. A plan for hair fall that starts with the cause and combines treatments where needed: medicines, scalp care, PRP or GFC. Led by Dr. Divya Sahai. Duration: 6 to 12 months. Visits: monthly at first. Results: from 3 to 6 months. Downtime: usually none. Every plan starts with an examination by Dr. Divya Sahai.
@@ -1453,7 +1453,7 @@ Side effects depend on the medicines and procedures used:
 
 ## Why Hair Falls, and What Can Help
 
-URL: https://www.pristinepoliklinic.com/journal/why-hair-falls-and-what-can-help/  
+URL: https://www.pristinepoliklinic.co/journal/why-hair-falls-and-what-can-help/  
 By Dr. Divya Sahai. Published 2025-08-11, updated 2026-11-12.
 
 "I feel like I am losing more hair than I am keeping." I hear some version of this almost every day at the clinic. Hair fall affects how people feel about themselves, and it is worrying when you cannot tell why it is happening. The good news is that most hair fall has a reason, and many of those reasons can be treated once they are found.
@@ -1519,7 +1519,7 @@ See a doctor if you notice sudden or patchy hair loss, hair fall with other symp
 
 ## Laser Hair Reduction Packages: What to Check Before You Pay
 
-URL: https://www.pristinepoliklinic.com/journal/laser-hair-reduction-packages-explained/  
+URL: https://www.pristinepoliklinic.co/journal/laser-hair-reduction-packages-explained/  
 By Dr. Divya Sahai. Published 2025-08-12, updated 2026-11-12.
 
 Laser hair reduction is usually sold as a package of sessions. Packages can save money, but only if you understand what you are paying for. Here is what I suggest patients check before they sign up anywhere, including with us.
@@ -1562,7 +1562,7 @@ If you are unsure whether laser will suit you, pay for a patch test and one sess
 
 ## What Causes Pigmentation, and How It Is Treated
 
-URL: https://www.pristinepoliklinic.com/journal/what-causes-pigmentation/  
+URL: https://www.pristinepoliklinic.co/journal/what-causes-pigmentation/  
 By Dr. Divya Sahai. Published 2025-08-13, updated 2026-11-12.
 
 Dark patches are one of the most common reasons people visit the clinic. Melasma, sun spots and marks left after acne can look alike, but they behave differently, and treating them the same way often makes them worse.
@@ -1616,7 +1616,7 @@ Pigment fades over weeks to months. Melasma usually needs ongoing care rather th
 
 ## Ageing Well: Practical Skin Advice from a Cosmetic Surgeon
 
-URL: https://www.pristinepoliklinic.com/journal/ageing-well-practical-advice/  
+URL: https://www.pristinepoliklinic.co/journal/ageing-well-practical-advice/  
 By Dr. Divya Sahai. Published 2025-08-13, updated 2026-11-12.
 
 Patients often ask me what they should be doing at their age. The honest answer is that a few habits matter far more than any treatment. Treatments can help, but they work better on skin that is already cared for.
@@ -1655,7 +1655,7 @@ Ask who will do the treatment, what training they have, what the risks are, and 
 
 ## Medical Facials: Common Questions, Answered
 
-URL: https://www.pristinepoliklinic.com/journal/medical-facials-questions-answered/  
+URL: https://www.pristinepoliklinic.co/journal/medical-facials-questions-answered/  
 By Dr. Divya Sahai. Published 2025-08-14, updated 2026-11-12.
 
 "Is a medical facial just an expensive salon facial?" It is a fair question. The difference is not the steps on the menu, but who decides them and why.
@@ -1689,7 +1689,7 @@ Active, painful acne, melasma and scars need their own treatment plans. A facial
 
 ## Anti-Wrinkle Injections: Before Your First Session
 
-URL: https://www.pristinepoliklinic.com/journal/anti-wrinkle-injections-before-your-first-session/  
+URL: https://www.pristinepoliklinic.co/journal/anti-wrinkle-injections-before-your-first-session/  
 By Dr. Divya Sahai. Published, updated 2026-11-12.
 
 Many people are curious about anti-wrinkle injections but worried about looking frozen. That worry is reasonable. Here is what actually happens, and what a careful doctor should ask you first.
@@ -1727,7 +1727,7 @@ Small bruises, a mild headache for a day, and rarely a heavy brow or drooping ey
 
 ## How to Choose a Skin Clinic in Jaipur
 
-URL: https://www.pristinepoliklinic.com/journal/how-to-choose-a-skin-clinic-in-jaipur/  
+URL: https://www.pristinepoliklinic.co/journal/how-to-choose-a-skin-clinic-in-jaipur/  
 By Dr. Divya Sahai. Published, updated 2026-11-12.
 
 Jaipur has many clinics offering skin and hair treatments. Choosing one can feel confusing, so here are the questions I would ask if I were the patient, whichever clinic you choose.

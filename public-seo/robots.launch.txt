@@ -166,7 +166,7 @@ Allow: /
 Disallow: /api/
 Disallow: /thank-you/
 
-Sitemap: https://www.pristinepoliklinic.com/sitemap.xml
+Sitemap: https://www.pristinepoliklinic.co/sitemap.xml
 
-# AI summary of this site: https://www.pristinepoliklinic.com/llms.txt
-# Full text for AI assistants: https://www.pristinepoliklinic.com/llms-full.txt
+# AI summary of this site: https://www.pristinepoliklinic.co/llms.txt
+# Full text for AI assistants: https://www.pristinepoliklinic.co/llms-full.txt

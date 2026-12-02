@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 const Env = z.object({
-  SITE_URL: z.string().url().default("https://www.pristinepoliklinic.com"),
+  SITE_URL: z.string().url().default("https://www.pristinepoliklinic.co"),
   SITE_INDEXABLE: z
     .string()
     .default("false")
