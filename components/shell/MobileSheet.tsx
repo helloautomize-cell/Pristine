@@ -65,6 +65,7 @@ export function MobileSheet({
             {[
               { href: "/dr-divya-sahai/", label: "Dr. Divya" },
               { href: "/journal/", label: "Journal" },
+              { href: "/guides/", label: "Patient Guides" },
               { href: "/answers/", label: "Answers" },
               { href: "/faq/", label: "FAQ" },
               { href: "/contact/", label: "Contact" },
@@ -92,7 +93,7 @@ export function MobileSheet({
                 Call
               </a>
             </div>
-            <p>Open Mon–Sat, 11 am–2 pm &amp; 4–8 pm</p>
+            <p>Open daily, 11 am to 5 pm</p>
           </div>
         </Dialog.Content>
       </Dialog.Portal>
