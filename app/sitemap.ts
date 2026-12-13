@@ -9,6 +9,7 @@ import {
   getLegals,
   getTreatments,
 } from "@/lib/content";
+import { getGuides } from "@/lib/content/guides";
 
 const abs = (p: string) => `${env.SITE_URL}${p}`;
 
@@ -37,12 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const home = getHome().data;
   const doctor = getDoctor().data;
   add("/", home.lastReviewed, [
-    "/images/doctor/dr-divya-sahai-desk-blazer.webp",
+    "/images/doctor/dr-divya-sahai-hero.jpg",
     "/images/clinic/clinic-front.jpg",
   ]);
   add("/dr-divya-sahai/", doctor.lastReviewed, [
-    "/images/doctor/dr-divya-sahai-desk-blazer.webp",
-    "/images/doctor/dr-divya-sahai-skin-analyser.webp",
+    "/images/doctor/dr-divya-sahai-portrait.jpg",
   ]);
 
   add("/treatments/");
@@ -61,6 +61,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   add("/answers/", answers[0]?.data.dateModified);
   for (const a of answers) {
     add(`/answers/${a.data.slug}/`, a.data.dateModified);
+  }
+  const guides = getGuides();
+  add("/guides/", guides[guides.length - 1]?.data.dateModified);
+  for (const g of guides) {
+    add(`/guides/${g.data.slug}/`, g.data.dateModified);
   }
   for (const l of getLegals()) add(`/${l.data.slug}/`, l.data.lastUpdated);
 
