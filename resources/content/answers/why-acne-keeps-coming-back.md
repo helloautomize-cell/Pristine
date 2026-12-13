@@ -2,12 +2,12 @@
 type: "answer"
 slug: "why-acne-keeps-coming-back"
 title: "Why Does My Acne Keep Coming Back? Jaipur Guide"
-description: "Why acne returns after creams, hormonal acne and PCOS, when teenagers should see a doctor, and treatment options at Pristine Poliklinic, Jaipur."
+description: "Why acne returns after creams, hormonal acne and PMOS, when teenagers should see a doctor, and treatment options at Pristine Poliklinic, Jaipur."
 h1: "Why does my acne keep coming back?"
 h1Accent: "keep coming back?"
 category: "Acne and scars"
 excerpt: "Four drivers, stopping too early, and hormones. Plus a note for parents of teenagers with persistent acne."
-answer: "Acne usually keeps coming back because its four drivers, excess oil, clogged pores, acne bacteria and inflammation, often with hormones, were not treated together, or treatment stopped too early. Wrong products, picking and conditions such as PCOS also play a part. If acne is leaving marks or scars, get it examined early. At Pristine Poliklinic, Tilak Nagar, Dr. Divya Sahai assesses the cause and refers for prescription medicines when needed."
+answer: "Acne usually keeps coming back because its four drivers, excess oil, clogged pores, acne bacteria and inflammation, often with hormones, were not treated together, or treatment stopped too early. Wrong products, picking and conditions such as PMOS (formerly PCOS) also play a part. If acne is leaving marks or scars, get it examined early. At Pristine Poliklinic, Tilak Nagar, Dr. Divya Sahai assesses the cause and refers for prescription medicines when needed."
 datePublished: "2026-11-22"
 dateModified: "2026-11-22"
 readingTime: "6 min"
@@ -18,7 +18,7 @@ faqs:
   - q: "Why does my acne come back after I stop treatment?"
     a: "Most acne treatments control acne rather than switching it off. If you stop once the skin clears, the drivers return. A maintenance routine, often a retinoid, keeps acne from coming back."
   - q: "Is my acne hormonal?"
-    a: "Possibly, if breakouts cluster on the jaw and chin, flare before periods, or come with irregular periods, extra facial hair or scalp thinning. These signs can point to PCOS and are worth checking."
+    a: "Possibly, if breakouts cluster on the jaw and chin, flare before periods, or come with irregular periods, extra facial hair or scalp thinning. These signs can point to PMOS (formerly PCOS) and are worth checking."
   - q: "At what age should a teenager see a doctor for acne?"
     a: "At any age, if acne is painful, leaving marks or scars, not improving after a couple of months of basic care, or affecting confidence. Early treatment prevents scarring."
   - q: "Can wrong skincare products make acne worse?"
@@ -43,9 +43,9 @@ Acne has four drivers:
 
 A single cream usually treats one or two of these. Acne also returns when treatment stops too early, when antibiotic creams are used alone for long periods (bacteria become resistant), when heavy or comedogenic products keep blocking pores, or when steroid creams are used, which can cause steroid acne.
 
-## Hormonal acne and PCOS
+## Hormonal acne and PMOS
 
-Hormonal acne tends to sit along the jaw, chin and neck, and flare before periods. If it comes with irregular periods, extra facial or body hair or thinning scalp hair, it may be linked to PCOS (polycystic ovary syndrome) and higher androgen activity. Hormone tests and a gynaecologist or endocrinologist referral may be part of the plan.
+Hormonal acne tends to sit along the jaw, chin and neck, and flare before periods. If it comes with irregular periods, extra facial or body hair or thinning scalp hair, it may be linked to PMOS (polyendocrine metabolic ovarian syndrome, formerly called polycystic ovary syndrome or PCOS) and higher androgen activity. Hormone tests and a gynaecologist or endocrinologist referral may be part of the plan.
 
 ## Teenage acne: when should parents seek a doctor?
 

@@ -53,7 +53,7 @@ The Fitzpatrick scale grades skin from type I (very fair, always burns) to type 
 
 - Dark, coarse hair responds most.
 - Grey, white, red, blond or very fine hair responds poorly.
-- Hormonal hair growth, as in PCOS, responds more slowly and may need more sessions and top-ups. See [is laser hair reduction permanent](/answers/is-laser-hair-reduction-permanent/).
+- Hormonal hair growth, as in PMOS (formerly PCOS), responds more slowly and may need more sessions and top-ups. See [is laser hair reduction permanent](/answers/is-laser-hair-reduction-permanent/) and the guide to [laser hair reduction for PMOS-related hair growth](/guides/laser-hair-reduction-pmos/).
 
 ## Laser vs waxing, shaving, threading and creams
 

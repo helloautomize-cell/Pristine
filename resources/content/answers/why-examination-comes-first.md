@@ -48,7 +48,7 @@ The first visit is a conversation and an examination, in four parts.
 Because the visible problem is often only part of the story. Three common examples:
 
 - **Melasma treated like a tan.** Melasma (jhaiyan) is driven by hormones, heat and light. Treating it with strong peels or aggressive laser, as you might a tan, can make it darker.
-- **Hormonal facial hair treated only with laser.** Excess facial hair in women can be linked to PCOS or other hormonal conditions. Laser reduces hair, but if the cause is not evaluated, regrowth can disappoint.
+- **Hormonal facial hair treated only with laser.** Excess facial hair in women can be linked to PMOS (formerly PCOS) or other hormonal conditions. Laser reduces hair, but if the cause is not evaluated, regrowth can disappoint.
 - **Hair fall from thyroid or low iron treated only with PRP.** If an underactive thyroid or iron deficiency is driving the shedding, injections alone will not fix it. Blood tests first can change the plan.
 
 ## Medical treatment vs salon treatment: what is the difference?
