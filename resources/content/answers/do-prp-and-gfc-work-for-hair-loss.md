@@ -24,7 +24,7 @@ faqs:
   - q: "Is PRP or GFC painful?"
     a: "Numbing reduces discomfort. Most people feel pressure and pricking during the injections and some tenderness for a day or two afterwards."
   - q: "Can women get PRP for hair thinning?"
-    a: "Yes. Women with a widening parting or diffuse thinning can benefit, once causes such as low iron, thyroid problems or PCOS have been checked and treated."
+    a: "Yes. Women with a widening parting or diffuse thinning can benefit, once causes such as low iron, thyroid problems or PMOS (formerly PCOS) have been checked and treated."
   - q: "Do I need blood tests before starting PRP or GFC?"
     a: "Usually, yes. Tests such as iron (ferritin), thyroid and vitamin levels often find a cause that changes the plan. Bring any recent reports to your consultation."
 cta:
@@ -82,7 +82,7 @@ Because injections do not fix low iron, an underactive thyroid or a hormonal imb
 - Iron stores (ferritin) and haemoglobin.
 - Thyroid function (TSH).
 - Vitamin D and vitamin B12.
-- Hormonal signs, such as PCOS in women.
+- Hormonal signs, such as PMOS (formerly PCOS) in women.
 - Medicines, crash diets, recent illness or stress.
 - A close examination of the scalp, often with magnification.
 

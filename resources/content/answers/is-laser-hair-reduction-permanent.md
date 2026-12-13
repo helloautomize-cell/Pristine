@@ -23,8 +23,8 @@ faqs:
     a: "Most people describe a quick snap or warmth with each pulse. The skin is cooled, and sensitive areas such as the upper lip can feel sharper. Sessions are usually well tolerated without numbing cream."
   - q: "Is laser hair reduction safe for dark or Indian skin?"
     a: "Yes, when the laser type and settings are chosen for your skin and a patch test is done first. Recent tanning raises the risk of marks, so come untanned. See the guide on laser for Indian skin."
-  - q: "Can laser remove facial hair caused by PCOS?"
-    a: "Laser can reduce it, but hormones keep stimulating new growth, so results are slower and top-ups are more likely. Hormonal evaluation and treatment of PCOS alongside laser usually gives a better outcome."
+  - q: "Can laser remove facial hair caused by PMOS?"
+    a: "Laser can reduce it, but hormones keep stimulating new growth, so results are slower and top-ups are more likely. Hormonal evaluation and treatment of PMOS (formerly PCOS) alongside laser usually gives a better outcome."
   - q: "Can my teenage daughter get laser hair reduction?"
     a: "Possibly, after a consultation with a parent present. Hormones are still settling in the teenage years and excess hair can signal a hormonal condition worth checking first. The decision is made carefully and with consent."
 cta:
@@ -52,11 +52,11 @@ The upper lip, chin, sideburns, jawline and neck are among the most common areas
 
 ### Body areas
 
-Underarms, arms, legs, bikini line, chest, back, shoulders and the beard line in men. The number of sessions and session time vary by area.
+Underarms, arms, legs, bikini line, chest, back, shoulders and the beard line in men. The number of sessions and session time vary by area. The guide to [laser hair reduction by body area](/guides/laser-hair-reduction-by-body-area/) compares them in detail.
 
 ## Why are hormonal causes checked first?
 
-Excess hair in women, called hirsutism, can be linked to PCOS (polycystic ovary syndrome), thyroid problems or other hormonal conditions. Signs include irregular periods, acne, thinning scalp hair or sudden new hair growth.
+Excess hair in women, called hirsutism, can be linked to PMOS (polyendocrine metabolic ovarian syndrome, formerly called polycystic ovary syndrome or PCOS), thyroid problems or other hormonal conditions. Signs include irregular periods, acne, thinning scalp hair or sudden new hair growth.
 
 If hormones are driving growth, laser alone may disappoint because new follicles keep being stimulated. You may be advised to have blood tests or see a gynaecologist or endocrinologist, so laser becomes part of a medical plan rather than a stand-alone fix.
 

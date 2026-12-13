@@ -51,7 +51,7 @@ The aim is to calm breakouts quickly, because every inflamed spot is a chance fo
 - **Chemical peels**, particularly salicylic acid peels for oily, acne-prone skin.
 - **Referral for oral medicines** when acne is moderate to severe, scarring, or not responding. Isotretinoin and some other tablets need a doctor's prescription and monitoring, and you will be told when that route is appropriate.
 
-Hormonal acne, often along the jaw and chin and sometimes linked to PCOS, may need hormone tests. More in [why acne keeps coming back](/answers/why-acne-keeps-coming-back/).
+Hormonal acne, often along the jaw and chin and sometimes linked to PMOS (formerly PCOS), may need hormone tests. More in [why acne keeps coming back](/answers/why-acne-keeps-coming-back/).
 
 ## How are acne marks treated?
 
