@@ -115,4 +115,4 @@ Dark or light patches that appear after a session should also be shown to the do
 
 ## Final Thoughts
 
-If anything in your routine changes during the course, such as a new medicine, a holiday in the sun or pregnancy, tell the clinic before your next appointment. Dr. Divya Sahai gives individual instructions to every patient at [laser hair reduction at Pristine Poliklinic](/treatments/laser-hair-reduction/), and WhatsApp support is available between visits on 91165 22203.
+If anything in your routine changes during the course, such as a new medicine, a holiday in the sun or pregnancy, tell the clinic before your next appointment. Dr. Divya Sahai gives individual instructions to every patient having [laser hair reduction at Pristine Poliklinic](/treatments/laser-hair-reduction/), and WhatsApp support is available between visits on 91165 22203.
