@@ -42,7 +42,7 @@ A package should name the area, the number of sessions and the time limit in wri
 ## Questions to ask before paying
 
 - Is my hair dark enough to respond well?
-- Do I have a hormonal cause, such as PCOS, that may need more sessions?
+- Do I have a hormonal cause, such as PMOS (formerly PCOS), that may need more sessions?
 - What settings will be used for my skin type, and will there be a patch test?
 - Can I pause the package if I become pregnant?
 - What is the refund policy if laser does not suit me?

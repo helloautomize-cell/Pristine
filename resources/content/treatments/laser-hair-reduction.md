@@ -36,7 +36,7 @@ layerNote: "The target is the hair root, deep in the dermis. The surface is cool
 fitYes:
   - "Dark brown or black hair"
   - "Tired of waxing, threading or ingrown hairs"
-  - "Hair growth linked to PCOS, as part of a wider plan"
+  - "Hair growth linked to PMOS (formerly PCOS), as part of a wider plan"
   - "Men and women, most skin types"
 fitNo:
   - "You are pregnant or breastfeeding"

@@ -6,7 +6,7 @@ description: "Dr. Divya Sahai explains the common causes of hair fall, how the c
 h1: "Why hair falls, and what can help"
 category: "Hair"
 excerpt: "Nutrition, hormones, stress, genetics and the scalp itself: how Dr. Divya finds the cause before choosing a treatment."
-inBrief: "Losing 50 to 100 hairs a day is normal. More than that usually has a cause: low iron, vitamin D or B12, thyroid or PCOS, a recent illness or stress, genetics, or a scalp condition. A doctor finds the cause with questions, a scalp check and blood tests, then treats that cause. Most treatments need 3 to 6 months to show."
+inBrief: "Losing 50 to 100 hairs a day is normal. More than that usually has a cause: low iron, vitamin D or B12, thyroid or PMOS (formerly PCOS), a recent illness or stress, genetics, or a scalp condition. A doctor finds the cause with questions, a scalp check and blood tests, then treats that cause. Most treatments need 3 to 6 months to show."
 intro: "\"I feel like I am losing more hair than I am keeping.\" I hear some version of this almost every day at the clinic. Hair fall affects how people feel about themselves, and it is worrying when you cannot tell why it is happening. The good news is that most hair fall has a reason, and many of those reasons can be treated once they are found."
 datePublished: "2025-08-11"
 dateModified: "2026-11-12"
@@ -37,7 +37,7 @@ Skipped meals, restrictive diets and heavy menstrual bleeding can leave you shor
 
 ### 2. Hormonal changes
 
-PCOS, thyroid disorders and the months after childbirth can all increase shedding. Irregular periods, acne or weight changes alongside hair fall are clues. Treating only the scalp will not help much until the hormonal cause is addressed.
+PMOS (polyendocrine metabolic ovarian syndrome, formerly called PCOS), thyroid disorders and the months after childbirth can all increase shedding. Irregular periods, acne or weight changes alongside hair fall are clues. Treating only the scalp will not help much until the hormonal cause is addressed.
 
 ### 3. Stress and illness
 
@@ -60,7 +60,7 @@ At Pristine, a hair fall consultation includes questions about your diet, period
 - Iron studies including ferritin
 - Thyroid function
 - Vitamin D and vitamin B12
-- Hormone tests when PCOS is suspected
+- Hormone tests when PMOS is suspected
 
 **Bring your reports**
 
