@@ -7,7 +7,7 @@ h1: "How much hair fall is normal, and when should you see a doctor?"
 h1Accent: "should you see a doctor?"
 category: "Hair"
 excerpt: "50 to 100 hairs a day is normal. The common causes of thinning, red flags, and why the cause comes before PRP."
-answer: "Losing about 50 to 100 hairs a day is normal. Hair thinning has several common causes: genetic pattern hair loss, shedding after illness, stress or childbirth (telogen effluvium), thyroid problems, low iron or vitamins, PCOS and some medicines. If you have been losing more hair than usual for over 3 months, or your scalp is becoming visible, see a doctor. At Pristine Poliklinic, Tilak Nagar, Dr. Divya Sahai finds the cause before recommending treatment."
+answer: "Losing about 50 to 100 hairs a day is normal. Hair thinning has several common causes: genetic pattern hair loss, shedding after illness, stress or childbirth (telogen effluvium), thyroid problems, low iron or vitamins, PMOS (formerly PCOS) and some medicines. If you have been losing more hair than usual for over 3 months, or your scalp is becoming visible, see a doctor. At Pristine Poliklinic, Tilak Nagar, Dr. Divya Sahai finds the cause before recommending treatment."
 datePublished: "2026-11-20"
 dateModified: "2026-11-20"
 readingTime: "7 min"
@@ -49,7 +49,7 @@ Most people lose around 50 to 100 hairs a day as part of the normal hair cycle: 
 - **Pattern hair loss in women:** a widening parting with the hairline usually kept. Who: women, often after 30 or around menopause.
 - **Telogen effluvium:** diffuse shedding 2 to 3 months after fever, COVID, childbirth, surgery, crash diets or major stress. Usually temporary.
 - **Thyroid, iron, vitamin D and B12:** deficiencies and thyroid problems cause diffuse thinning and are easily tested.
-- **PCOS and hormones:** thinning scalp hair, sometimes with acne, irregular periods or extra facial hair.
+- **PMOS and hormones:** thinning scalp hair, sometimes with acne, irregular periods or extra facial hair.
 - **Alopecia areata and scalp conditions:** patchy loss, scaling or scalp inflammation, which need medical assessment.
 
 ### Pattern hair loss in men
@@ -68,9 +68,9 @@ The trigger pushes many hairs into the resting phase at once, so they shed toget
 
 Low ferritin is one of the most common findings in women with hair fall. Correcting it takes months.
 
-### PCOS and hormones
+### PMOS and hormones
 
-Higher androgen activity can thin scalp hair. It needs evaluation, often with a gynaecologist or endocrinologist.
+In PMOS (polyendocrine metabolic ovarian syndrome, formerly called PCOS), higher androgen activity can thin scalp hair. It needs evaluation, often with a gynaecologist or endocrinologist.
 
 ### Alopecia areata and scalp conditions
 

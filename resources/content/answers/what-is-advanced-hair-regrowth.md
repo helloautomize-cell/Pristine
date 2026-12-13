@@ -22,7 +22,7 @@ faqs:
   - q: "How long does it take to see hair regrowth?"
     a: "Shedding usually slows within 1 to 3 months. Visible change in density typically takes 3 to 6 months, because hair grows slowly. The programme runs 6 to 12 months."
   - q: "Is this treatment suitable for women?"
-    a: "Yes. Women with a widening parting, diffuse thinning, or hair fall after childbirth, illness or stress are common patients. Causes such as PCOS, thyroid problems and low iron are checked."
+    a: "Yes. Women with a widening parting, diffuse thinning, or hair fall after childbirth, illness or stress are common patients. Causes such as PMOS (formerly PCOS), thyroid problems and low iron are checked."
   - q: "When should I consider a hair transplant instead?"
     a: "When hair loss is advanced and stable, with areas where follicles are gone. Pristine Poliklinic does not perform transplants, and Dr. Divya Sahai can refer you if a transplant is the more suitable route."
 cta:
