@@ -5783,3 +5783,38 @@ html:not(.js) .dintro-t .w {
     color: #000 !important;
   }
 }
+
+/* Desktop quick actions: circular booking + WhatsApp pair with hover/focus labels. */
+.dqa{display:none}
+@media (min-width:1024px){
+  .dqa{display:flex;flex-direction:column;align-items:flex-end;gap:12px;position:fixed;right:24px;bottom:24px;z-index:70}
+}
+.dqa-item{position:relative;display:flex;align-items:center}
+.dqa-btn{position:relative;width:56px;height:56px;border:0;padding:0;border-radius:999px;display:grid;place-items:center;text-decoration:none;font:inherit;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}
+.dqa-btn:hover{transform:translateY(-2px)}
+.dqa-btn svg{width:26px;height:26px;display:block}
+.dqa-book{background:var(--dqa-book,var(--accent,var(--teal,var(--brand,#0f766e))));color:#fff;box-shadow:0 14px 34px -16px rgba(20,40,58,.55)}
+.dqa-book:hover{box-shadow:0 18px 38px -16px rgba(20,40,58,.62)}
+.dqa-wa{background:#25d366;color:#fff;box-shadow:0 14px 34px -14px rgba(37,211,102,.55)}
+.dqa-wa:hover{box-shadow:0 18px 40px -14px rgba(37,211,102,.64)}
+.dqa-wa::after{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid rgba(37,211,102,.42);opacity:0;transform:scale(.92);animation:dqa-ping 4.8s ease-out infinite;pointer-events:none}
+@keyframes dqa-ping{
+  0%,72%,100%{opacity:0;transform:scale(.92)}
+  76%{opacity:.5}
+  96%{opacity:0;transform:scale(1.28)}
+}
+.dqa-tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translate(6px,-50%);padding:7px 10px;border-radius:9px;background:#17211d;color:#fff;font-family:inherit;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;opacity:0;pointer-events:none;box-shadow:0 10px 24px -12px rgba(0,0,0,.35);transition:opacity .18s ease,transform .18s ease}
+.dqa-item:hover .dqa-tip,.dqa-item:focus-within .dqa-tip{opacity:1;transform:translate(0,-50%)}
+.dqa-btn:focus-visible{outline:2px solid #17211d;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  .dqa-btn,.dqa-tip{transition:none}
+  .dqa-wa::after{animation:none}
+}
+
+.dqa{--dqa-book:var(--plum)}
+
+/* Pristine keeps its scroll-in behaviour for the whole desktop pair. */
+.dqa{opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.dqa.on{opacity:1;transform:none;pointer-events:auto}
+
+@media print{.dqa{display:none!important}}
