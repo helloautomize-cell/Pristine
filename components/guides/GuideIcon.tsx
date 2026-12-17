@@ -80,6 +80,70 @@ const SHAPES: Record<GuideIconName, JSX.Element> = {
       <path d="M8.5 12l2 2 4-4M8.5 17.5h7" />
     </>
   ),
+  ink: (
+    <>
+      <path d="M4 20l5-1L19.5 8.5a2.1 2.1 0 0 0-3-3L6 16z" />
+      <path d="M14.5 7.5l2 2" />
+    </>
+  ),
+  zap: <path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z" />,
+  bandage: (
+    <>
+      <rect x="2.8" y="8.2" width="18.4" height="7.6" rx="3.8" transform="rotate(-45 12 12)" />
+      <path d="M10.5 10.5h.01M13.5 13.5h.01M13.5 10.5h.01M10.5 13.5h.01" />
+    </>
+  ),
+  brush: (
+    <>
+      <path d="M14 4l6 6-8.5 8.5-6-6z" />
+      <path d="M5.5 12.5L3 21l8.5-2.5" />
+    </>
+  ),
+  scar: (
+    <>
+      <path d="M4 18L20 6" />
+      <path d="M7 12.5l3 3M10.5 10l3 3M14 7.5l3 3" />
+    </>
+  ),
+  syringe: (
+    <>
+      <path d="M17 3l4 4M19 5l-9.5 9.5" />
+      <path d="M15 5l4 4-9 9H6v-4z" />
+      <path d="M6 18l-3 3M10 10l2 2M12.5 7.5l2 2" />
+    </>
+  ),
+  lips: (
+    <>
+      <path d="M3 12c2.5-3.5 5-5 7-4l2 1 2-1c2-1 4.5.5 7 4-2.5 4-5.5 6-9 6s-6.5-2-9-6z" />
+      <path d="M3 12h18" />
+    </>
+  ),
+  eye: (
+    <>
+      <path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z" />
+      <circle cx="12" cy="12" r="2.5" />
+      <path d="M7 17.5c1.5 1 3.2 1.5 5 1.5" />
+    </>
+  ),
+  jaw: (
+    <>
+      <path d="M5 4v7c0 3 1.5 5.5 4 7.5l1.5 1a3 3 0 0 0 3 0l1.5-1c2.5-2 4-4.5 4-7.5V4" />
+      <path d="M9.5 15.5h5" />
+    </>
+  ),
+  cheek: (
+    <>
+      <path d="M7 3.5c-2 2.5-3 5.5-3 8.5 0 5 3.5 8.5 8 8.5s8-3.5 8-8.5c0-3-1-6-3-8.5" />
+      <path d="M7.5 12.5a2 2 0 0 0 3 0M13.5 12.5a2 2 0 0 0 3 0" />
+    </>
+  ),
+  calendar: (
+    <>
+      <rect x="3.5" y="5" width="17" height="15.5" rx="2.5" />
+      <path d="M16 3v4M8 3v4M3.5 10h17" />
+      <path d="M9 15l2 2 4-4" />
+    </>
+  ),
 };
 
 export function GuideIcon({ name, size = 24 }: { name: GuideIconName; size?: number }) {

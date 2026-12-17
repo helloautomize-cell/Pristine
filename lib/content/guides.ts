@@ -21,6 +21,17 @@ export const GUIDE_ICONS = [
   "hormone",
   "beard",
   "checklist",
+  "ink",
+  "zap",
+  "bandage",
+  "brush",
+  "scar",
+  "syringe",
+  "lips",
+  "eye",
+  "jaw",
+  "cheek",
+  "calendar",
 ] as const;
 export type GuideIconName = (typeof GUIDE_ICONS)[number];
 
@@ -60,6 +71,16 @@ export const GUIDE_CLUSTERS = [
     category: "Laser hair reduction",
     eyebrow: "Laser hair reduction by body area",
     heading: "Laser hair reduction, *area by area*",
+  },
+  {
+    category: "Laser tattoo removal",
+    eyebrow: "Laser tattoo removal",
+    heading: "Laser tattoo removal, *explained*",
+  },
+  {
+    category: "Dermal fillers",
+    eyebrow: "Dermal fillers by face area",
+    heading: "Dermal fillers, *face area by area*",
   },
 ] as const;
 
