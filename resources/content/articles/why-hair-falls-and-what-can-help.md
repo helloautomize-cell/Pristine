@@ -72,7 +72,7 @@ The plan depends on the cause, and often combines more than one approach:
 
 - **Correcting deficiencies** with supplements and diet changes.
 - **Medicines** applied to the scalp or taken by mouth, when suitable.
-- **PRP or GFC therapy**, where growth factors prepared from your own blood are placed in the scalp over a course of sessions. [About hair treatments](/treatments/#hair)
+- **PRP or GFC therapy**, where growth factors prepared from your own blood are placed in the scalp over a course of sessions. [About hair treatments](/treatments/hair-restoration/)
 - **Scalp care** for dandruff or inflammation.
 - **Referral for a hair transplant** when loss is advanced and stable.
 

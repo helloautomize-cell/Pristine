@@ -5818,3 +5818,24 @@ html:not(.js) .dintro-t .w {
 .dqa.on{opacity:1;transform:none;pointer-events:auto}
 
 @media print{.dqa{display:none!important}}
+
+/* ── Premium CTA kit (Dec 2026): aurora glow, arrow-launch chip, floating plum dock ── */
+@keyframes pp-launch { 0% { transform: translateX(0); } 45% { transform: translateX(26px); } 45.1% { transform: translateX(-26px); } 100% { transform: translateX(0); } }
+@keyframes pp-aurora { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+body .btn .ar { overflow: hidden; }
+body .btn:hover .ar { transform: rotate(-45deg) scale(1.08); }
+body .btn:hover .ar svg { animation: pp-launch .6s cubic-bezier(.65,0,.35,1); }
+body .btn:active { transform: scale(.97); }
+body .btn-plum::before { background: linear-gradient(90deg, var(--color-plum-deep), #6a3596, #8c5fc0, var(--color-plum-deep)); background-size: 200% 100%; }
+body .btn-plum:hover { transform: translateY(-2px); box-shadow: 0 18px 38px -14px rgba(91,44,131,.75), 0 0 0 5px rgba(185,166,232,.28), 0 0 34px -4px rgba(231,184,200,.55); }
+body .btn-plum:hover::before { animation: pp-aurora 2.4s linear infinite; }
+body .btn-ghost:hover, body .btn-lav:hover, body .btn-light:hover { transform: translateY(-2px); }
+@media (max-width: 1023.98px) {
+  body .mbar.mbar { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); padding: 6px; gap: 6px; border-radius: 24px; border: 1px solid rgba(255,255,255,.14); background: rgba(58,30,82,.86); box-shadow: 0 20px 44px -16px rgba(23,12,32,.65); }
+  body .mbar.mbar a:first-child { background: linear-gradient(135deg, #b9a6e8, #e7b8c8); color: #241b2c; box-shadow: 0 8px 20px -10px rgba(185,166,232,.9); }
+  body .mbar.mbar.off { transform: translateY(140%); }
+  body main#main { padding-bottom: 96px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body .btn:hover .ar svg, body .btn-plum:hover::before { animation: none; }
+}
