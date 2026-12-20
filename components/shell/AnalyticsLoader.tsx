@@ -19,8 +19,10 @@ export function AnalyticsLoader({ gaId }: { gaId?: string }) {
     window.dataLayer = window.dataLayer || [];
     window.gtag =
       window.gtag ||
-      function gtag(...args: unknown[]) {
-        window.dataLayer!.push(args);
+      function gtag(..._args: unknown[]) {
+        // gtag.js only reads Arguments objects, not arrays.
+        // eslint-disable-next-line prefer-rest-params
+        window.dataLayer!.push(arguments);
       };
 
     window.gtag("consent", "default", {
