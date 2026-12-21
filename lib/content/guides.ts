@@ -32,6 +32,14 @@ export const GUIDE_ICONS = [
   "jaw",
   "cheek",
   "calendar",
+  "smile",
+  "drop",
+  "clock",
+  "hair",
+  "baby",
+  "flask",
+  "part",
+  "thermo",
 ] as const;
 export type GuideIconName = (typeof GUIDE_ICONS)[number];
 
@@ -39,7 +47,7 @@ export type GuideIconName = (typeof GUIDE_ICONS)[number];
 export const Guide = z.object({
   type: z.literal("guide"),
   slug: z.string(),
-  title: z.string().max(70),
+  title: z.string().max(100),
   description: z.string().max(170),
   h1: z.string(),
   h1Accent: z.string(),
@@ -81,6 +89,16 @@ export const GUIDE_CLUSTERS = [
     category: "Dermal fillers",
     eyebrow: "Dermal fillers by face area",
     heading: "Dermal fillers, *face area by area*",
+  },
+  {
+    category: "Anti-wrinkle injections",
+    eyebrow: "What anti-wrinkle injections can treat",
+    heading: "Anti-wrinkle injections, *beyond wrinkles*",
+  },
+  {
+    category: "Hair loss in women",
+    eyebrow: "Hair loss in women",
+    heading: "Hair loss in women, *at every life stage*",
   },
 ] as const;
 

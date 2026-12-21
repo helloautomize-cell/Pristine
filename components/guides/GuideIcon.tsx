@@ -144,6 +144,56 @@ const SHAPES: Record<GuideIconName, JSX.Element> = {
       <path d="M9 15l2 2 4-4" />
     </>
   ),
+  smile: (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M8 13.5c1 1.8 2.4 2.7 4 2.7s3-.9 4-2.7" />
+      <path d="M8.5 13.5h7" />
+    </>
+  ),
+  drop: (
+    <>
+      <path d="M12 3c4 5 6 8.5 6 11a6 6 0 0 1-12 0c0-2.5 2-6 6-11z" />
+      <path d="M9 15a3 3 0 0 0 3 3" />
+    </>
+  ),
+  clock: (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 7.5V12l3 2" />
+    </>
+  ),
+  hair: (
+    <>
+      <path d="M3 21h18" />
+      <path d="M7 21c0-6 1-11 3-16M12 21c0-6 .5-11 1.5-16M17 21c0-5-.5-9-2-13" />
+    </>
+  ),
+  baby: (
+    <>
+      <circle cx="12" cy="10" r="6" />
+      <path d="M10 9h.01M14 9h.01M10.5 12c.9.6 2.1.6 3 0" />
+      <path d="M8 16.5c-1.5 1.2-2.5 2.6-3 4.5M16 16.5c1.5 1.2 2.5 2.6 3 4.5" />
+    </>
+  ),
+  flask: (
+    <>
+      <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3" />
+      <path d="M7.5 14h9" />
+    </>
+  ),
+  part: (
+    <>
+      <path d="M12 3v18" />
+      <path d="M4 20c1-6 3-11 7-16M20 20c-1-6-3-11-7-16" />
+    </>
+  ),
+  thermo: (
+    <>
+      <path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z" />
+      <path d="M12 9v7" />
+    </>
+  ),
 };
 
 export function GuideIcon({ name, size = 24 }: { name: GuideIconName; size?: number }) {
