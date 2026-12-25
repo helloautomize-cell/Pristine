@@ -194,6 +194,75 @@ const SHAPES: Record<GuideIconName, JSX.Element> = {
       <path d="M12 9v7" />
     </>
   ),
+  head: (
+    <>
+      <path d="M6 20v-3.5C4.7 15 4 13.2 4 11a8 8 0 0 1 16 0c0 2.2-.7 4-2 5.5V20" />
+      <path d="M4.3 13c1.7-.6 2.4-1.8 2.4-3.5M19.7 13c-1.7-.6-2.4-1.8-2.4-3.5" />
+    </>
+  ),
+  hairline: (
+    <>
+      <path d="M5 21v-8a7 7 0 0 1 14 0v8" />
+      <path d="M5 13c0-2 1-3.5 2.5-4.5L9 12l3-3 3 3 1.5-3.5C18 9.5 19 11 19 13" />
+    </>
+  ),
+  pill: (
+    <>
+      <path d="M10.5 20.5a4.95 4.95 0 0 1-7-7l10-10a4.95 4.95 0 0 1 7 7z" />
+      <path d="M8.5 8.5l7 7" />
+    </>
+  ),
+  flakes: (
+    <>
+      <path d="M3 9c2.5-4 5.5-6 9-6s6.5 2 9 6" />
+      <path d="M7 9V7M12 8V6M17 9V7" />
+      <path d="M7 13.5h.01M12 12.5h.01M17 13.5h.01M9.5 17h.01M14.5 17h.01M7 20.5h.01M12 20.5h.01M17 20.5h.01" />
+    </>
+  ),
+  helmet: (
+    <>
+      <path d="M3 14a9 9 0 0 1 18 0v4a2 2 0 0 1-2 2H7a4 4 0 0 1-4-4z" />
+      <path d="M21 11h-7a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2h7" />
+    </>
+  ),
+  scales: (
+    <>
+      <path d="M12 3v18M8 21h8M5 7h14" />
+      <path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z" />
+    </>
+  ),
+  bottle: (
+    <>
+      <path d="M7 10h10v9a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" />
+      <path d="M10 10V6h4v4M12 6V3h4" />
+      <path d="M10 15h4" />
+    </>
+  ),
+  moon: (
+    <>
+      <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" />
+      <path d="M17 4v3M15.5 5.5h3" />
+    </>
+  ),
+  dropper: (
+    <>
+      <path d="M10 9V5a2 2 0 0 1 4 0v4" />
+      <path d="M8 9h8M10 9v6l2 3 2-3V9" />
+      <path d="M12 21h.01" />
+    </>
+  ),
+  shield: (
+    <>
+      <path d="M12 3l7 3v5c0 4.5-2.8 8-7 10-4.2-2-7-5.5-7-10V6z" />
+      <path d="M9 12l2 2 4-4" />
+    </>
+  ),
+  alert: (
+    <>
+      <path d="M12 4l9 16H3z" />
+      <path d="M12 10v4M12 17h.01" />
+    </>
+  ),
 };
 
 export function GuideIcon({ name, size = 24 }: { name: GuideIconName; size?: number }) {

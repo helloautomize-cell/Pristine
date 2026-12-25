@@ -40,6 +40,17 @@ export const GUIDE_ICONS = [
   "flask",
   "part",
   "thermo",
+  "head",
+  "hairline",
+  "pill",
+  "flakes",
+  "helmet",
+  "scales",
+  "bottle",
+  "moon",
+  "dropper",
+  "shield",
+  "alert",
 ] as const;
 export type GuideIconName = (typeof GUIDE_ICONS)[number];
 
@@ -63,7 +74,7 @@ export const Guide = z.object({
   reviewer: z.literal("dr-divya-sahai"),
   lastReviewed: z.string().regex(ISO_DATE),
   treatments: z.array(z.string()),
-  faqs: z.array(Faq).min(3).max(8),
+  faqs: z.array(Faq).min(3).max(10),
   cta: z.object({ heading: z.string(), text: z.string() }),
 });
 export type GuideData = z.infer<typeof Guide>;
@@ -99,6 +110,16 @@ export const GUIDE_CLUSTERS = [
     category: "Hair loss in women",
     eyebrow: "Hair loss in women",
     heading: "Hair loss in women, *at every life stage*",
+  },
+  {
+    category: "Hair loss in men",
+    eyebrow: "Male pattern baldness and receding hairline",
+    heading: "Hair loss in men, *stage by stage*",
+  },
+  {
+    category: "Daily skincare",
+    eyebrow: "Daily skincare for Indian skin",
+    heading: "Daily skincare, *kept simple*",
   },
 ] as const;
 
