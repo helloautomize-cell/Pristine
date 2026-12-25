@@ -39,10 +39,10 @@ export function buildMetadata({
   return {
     title: { absolute: fullTitle },
     description,
-    alternates: {
-      canonical: url,
-      types: { "text/markdown": absUrl(path === "/" ? "/index.md" : `${path}index.md`) },
-    },
+    // No <link rel="alternate" type="text/markdown"> here: it made Google crawl
+    // every index.md copy (68 sat in "crawled, not indexed"). The .md copies
+    // still exist for AI crawlers, and the same text is in llms-full.txt.
+    alternates: { canonical: url },
     robots: indexable
       ? {
           index: true,

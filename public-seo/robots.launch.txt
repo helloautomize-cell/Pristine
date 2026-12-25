@@ -5,166 +5,199 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Googlebot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Googlebot-Image
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Googlebot-Video
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Bingbot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Applebot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: DuckDuckBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: YandexBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: GPTBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Claude-User
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Meta-ExternalFetcher
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Amazonbot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: MistralAI-User
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: cohere-ai
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: YouBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: CCBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: DiffBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Bytespider
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: facebookexternalhit
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: WhatsApp
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: LinkedInBot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 User-agent: Twitterbot
 Allow: /
 Disallow: /api/
 Disallow: /thank-you/
+Disallow: /*?_rsc=
 
 Sitemap: https://www.pristinepoliklinic.co/sitemap.xml
 

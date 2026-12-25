@@ -17,6 +17,7 @@ for (const r of redirects) {
 
 const FILE_ROUTE = /(?:^|\/)[^/]*\.[^/]+$/;
 const META_ROUTE = /\/(opengraph-image|twitter-image|icon|apple-icon)$/;
+const NOINDEX_FILE = /(\.md$|\/(opengraph-image|twitter-image)[^/]*$)/;
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -46,6 +47,9 @@ export function proxy(request: NextRequest) {
   const response = NextResponse.next();
   if (!isIndexableRequest(request.headers.get("host"))) {
     response.headers.set("X-Robots-Tag", "noindex, nofollow");
+  } else if (NOINDEX_FILE.test(pathname)) {
+    // Markdown copies and share images: readable by crawlers, kept out of Google's index.
+    response.headers.set("X-Robots-Tag", "noindex");
   }
   return response;
 }
