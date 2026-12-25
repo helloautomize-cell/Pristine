@@ -12,7 +12,7 @@ icon: "head"
 excerpt: "A receding hairline or thinning crown is common in men. Learn the stages, the causes, the checks that come first and the non-surgical options that may slow it down."
 answer: "Male pattern baldness (androgenetic alopecia) happens when hair follicles that are genetically sensitive to the hormone dihydrotestosterone (DHT) slowly shrink and produce thinner, shorter hairs. It cannot be cured, but its progress can often be slowed with medicines prescribed by a doctor, and some men also try platelet-rich plasma (PRP) or growth factor concentrate (GFC) therapy. The first step is a scalp examination, and sometimes blood tests, to confirm the cause, because other conditions can look similar."
 datePublished: "2026-12-02"
-dateModified: "2026-12-02"
+dateModified: "2026-12-25"
 readingTime: "15 min"
 reviewer: "dr-divya-sahai"
 lastReviewed: "2026-12-02"
@@ -35,7 +35,7 @@ faqs:
   - q: "How often are PRP sessions repeated?"
     a: "At Pristine Poliklinic, PRP and GFC sessions are spaced 4 to 6 weeks apart, and some people continue with maintenance sessions later. How many sessions are needed depends on the stage of hair loss and is set after examination, so a number cannot be promised in advance."
   - q: "Does Dr. Divya prescribe minoxidil for hair loss?"
-    a: "Dr. Divya prescribes topical minoxidil and other hair loss medicines after examination, where they are needed. Starting treatment without an examination is not advisable, because the cause of hair loss may not be male pattern baldness."
+    a: "Dr. Divya prescribes minoxidil (topical or tablet), finasteride and other hair loss medicines after examination, where they are needed. Starting treatment without an examination is not advisable, because the cause of hair loss may not be male pattern baldness."
 cta:
   heading: "Know your stage, *then decide.*"
   text: "A scalp examination shows what is causing the change and which options are realistic."
@@ -148,7 +148,7 @@ Two medicines are the most widely studied for male pattern baldness. Minoxidil i
 
 Both need to be used for months before any change shows, and both usually need to be continued to keep the benefit. Both can cause side effects. Minoxidil may cause scalp irritation and a temporary increase in shedding when starting. Finasteride has been linked with sexual side effects and mood changes in some men.
 
-At Pristine Poliklinic, Dr. Divya prescribes topical minoxidil and other hair loss medicines after examination, where they are needed. Finasteride acts on hormones and carries its own side effects, so whether it suits you is decided after examination and a talk about your health and family plans. Please do not start any of these based on a video, a friend's advice or a chemist's recommendation. Our guide, [Minoxidil and Finasteride: What Men Should Know Before Starting](/guides/minoxidil-finasteride-men/), explains what men should know first.
+At Pristine Poliklinic, Dr. Divya prescribes minoxidil (topical or tablet), finasteride and other hair loss medicines after examination, where they are needed. Finasteride acts on hormones and carries its own side effects, so whether it suits you is decided after examination and a talk about your health and family plans. Please do not start any of these based on a video, a friend's advice or a chemist's recommendation. Our guide, [Minoxidil and Finasteride: What Men Should Know Before Starting](/guides/minoxidil-finasteride-men/), explains what men should know first.
 
 ### Platelet-Rich Plasma (PRP) and Growth Factor Concentrate (GFC) Therapy
 

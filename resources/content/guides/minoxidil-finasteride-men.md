@@ -12,7 +12,7 @@ icon: "pill"
 excerpt: "Minoxidil and finasteride are widely used for male hair loss. Here is how they work, what side effects to know about and why a doctor's examination comes first."
 answer: "Minoxidil is thought to lengthen the hair growth phase and enlarge shrinking follicles, while finasteride lowers the hormone dihydrotestosterone (DHT) that drives male pattern baldness. Both are well studied, both take months to show any change and both usually need to be continued to keep the benefit. Both can cause side effects, so a doctor should confirm the cause of your hair loss and decide whether either suits you."
 datePublished: "2026-12-07"
-dateModified: "2026-12-07"
+dateModified: "2026-12-25"
 readingTime: "5 min"
 reviewer: "dr-divya-sahai"
 lastReviewed: "2026-12-07"
@@ -100,7 +100,7 @@ There are several reasons not to start these medicines on your own:
 - Tablet forms of minoxidil need medical supervision.
 - A doctor can track progress with photos and adjust the plan.
 
-At Pristine Poliklinic, [Dr. Divya Sahai](/dr-divya-sahai/) examines your scalp before suggesting anything. She prescribes topical minoxidil and other hair loss medicines after examination, where they are needed. Dr. Divya can also explain where [PRP and GFC therapy](/treatments/prp-gfc-therapy/) or [advanced hair regrowth](/treatments/advanced-hair-regrowth/) might fit alongside medicines.
+At Pristine Poliklinic, [Dr. Divya Sahai](/dr-divya-sahai/) examines your scalp before suggesting anything. She prescribes minoxidil (topical or tablet), finasteride and other hair loss medicines after examination, where they are needed. Dr. Divya can also explain where [PRP and GFC therapy](/treatments/prp-gfc-therapy/) or [advanced hair regrowth](/treatments/advanced-hair-regrowth/) might fit alongside medicines.
 
 ## Can These Medicines Be Combined With PRP?
 

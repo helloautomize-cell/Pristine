@@ -12,7 +12,7 @@ icon: "shield"
 excerpt: "Stinging, redness and itching have several causes. Learn what makes skin sensitive, how to calm it with a simple routine and when it needs medical care."
 answer: "Most sensitive skin improves by cutting the routine back to a gentle cleanser, a fragrance-free moisturiser and a mineral or sensitive-skin sunscreen, and stopping exfoliants and strong actives for a few weeks. Avoid hot water, scrubs and new products while the skin settles. If redness persists, flares with heat or spicy food, comes with bumps or scaling, or started after using a steroid cream, a doctor should examine it."
 datePublished: "2026-12-22"
-dateModified: "2026-12-22"
+dateModified: "2026-12-25"
 readingTime: "5 min"
 reviewer: "dr-divya-sahai"
 lastReviewed: "2026-12-22"
@@ -40,9 +40,9 @@ Sensitive skin is skin that stings, burns, itches or turns red more easily than 
 - **Damaged skin barrier:** Typical clues: Stinging with products that used to feel fine; tightness. Who may help: Simplified routine; examination if it persists.
 - **Irritant contact dermatitis:** Typical clues: Burning and redness where a product was applied. Who may help: Stop the product; examination if it persists.
 - **Allergic contact dermatitis:** Typical clues: Itchy rash that may spread, a day or two after use. Who may help: Examination; patch testing by a dermatologist.
-- **Rosacea:** Typical clues: Flushing with heat or spicy food, persistent redness, bumps. Who may help: Examination; often a dermatologist.
-- **Eczema or seborrhoeic dermatitis:** Typical clues: Dry itchy patches, or red flaky patches around nose and brows. Who may help: Examination; often a dermatologist.
-- **Steroid cream damage:** Typical clues: Thin, red, burning skin after unsupervised steroid use. Who may help: Medical guidance.
+- **Rosacea:** Typical clues: Flushing with heat or spicy food, persistent redness, bumps. Who may help: A dermatologist.
+- **Eczema or seborrhoeic dermatitis:** Typical clues: Dry itchy patches, or red flaky patches around nose and brows. Who may help: A dermatologist.
+- **Steroid cream damage:** Typical clues: Thin, red, burning skin after unsupervised steroid use. Who may help: A dermatologist.
 
 ### A damaged skin barrier
 
@@ -102,7 +102,7 @@ Indian skin tends to respond to inflammation by producing extra pigment. Ongoing
 
 While skin is actively irritated, most peels, lasers and strong treatments are postponed. Once the barrier has recovered, some treatments may be considered after examination, with patch testing where needed. A gentle [hydrating medical facial](/treatments/hydrating-medical-facial/) may suit some people, but this depends on the cause of sensitivity.
 
-Rosacea, eczema, contact allergy and steroid damage often need long-term medicines and follow-up. At Pristine Poliklinic in Tilak Nagar, Jaipur, [Dr. Divya Sahai](/dr-divya-sahai/) examines the skin first, can prescribe topical creams where they are needed, and will say when a dermatologist is the right person.
+Rosacea, eczema, contact allergy and steroid damage often need long-term medicines and follow-up. At Pristine Poliklinic in Tilak Nagar, Jaipur, [Dr. Divya Sahai](/dr-divya-sahai/) examines the skin first. If the cause looks like rosacea, eczema or steroid-damaged skin, including mild cases, she refers you to a dermatologist for treatment.
 
 ## When Should You See a Doctor?
 

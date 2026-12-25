@@ -12,7 +12,7 @@ icon: "moon"
 excerpt: "Retinol can help acne, texture and fine lines, but starting too fast causes peeling and dark marks. Here is how to begin gently and who should wait."
 answer: "Start retinol two or three nights a week on dry skin after cleansing, using a small pea-sized amount for the whole face, followed by moisturiser. Increase slowly over several weeks if your skin is comfortable. Some dryness and flaking early on is common. Use sunscreen every morning, and avoid retinoids in pregnancy, while trying to conceive and while breastfeeding unless a doctor advises otherwise."
 datePublished: "2026-12-17"
-dateModified: "2026-12-17"
+dateModified: "2026-12-25"
 readingTime: "5 min"
 reviewer: "dr-divya-sahai"
 lastReviewed: "2026-12-17"
@@ -109,7 +109,7 @@ Yes. Retinoids can make skin more sensitive to sun, and sun exposure undoes much
 
 ## When Should You Ask a Doctor?
 
-Ask a doctor if retinol keeps irritating your skin despite going slowly, if acne is moderate to severe or scarring, or if you are unsure whether retinol suits your concern. Prescription-strength retinoids and acne medicines need a doctor's examination first.
+Ask a doctor if retinol keeps irritating your skin despite going slowly, if acne is moderate to severe or scarring, or if you are unsure whether retinol suits your concern. Prescription-strength retinoids and acne medicines need a doctor's examination first. Dr. Divya prescribes prescription-strength topical retinoids, such as tretinoin, after examination where they are needed.
 
 At Pristine Poliklinic in Tilak Nagar, Jaipur, [Dr. Divya Sahai](/dr-divya-sahai/) examines the skin before suggesting anything and gives individual advice on home care, including whether to pause retinol before treatments such as [chemical peels](/treatments/chemical-peels/) or an [anti-aging facial](/treatments/anti-aging-facial/).
 
