@@ -51,6 +51,18 @@ export const GUIDE_ICONS = [
   "dropper",
   "shield",
   "alert",
+  "pimple",
+  "search",
+  "cycle",
+  "torso",
+  "microscope",
+  "apple",
+  "rings",
+  "hourglass",
+  "sparkle",
+  "razor",
+  "comb",
+  "calcheck",
 ] as const;
 export type GuideIconName = (typeof GUIDE_ICONS)[number];
 
@@ -120,6 +132,16 @@ export const GUIDE_CLUSTERS = [
     category: "Daily skincare",
     eyebrow: "Daily skincare for Indian skin",
     heading: "Daily skincare, *kept simple*",
+  },
+  {
+    category: "Types of acne",
+    eyebrow: "Hormonal, adult, fungal and body acne",
+    heading: "Types of acne, *told apart*",
+  },
+  {
+    category: "Pre-wedding care",
+    eyebrow: "Skin and hair before the wedding",
+    heading: "Before the wedding, *month by month*",
   },
 ] as const;
 

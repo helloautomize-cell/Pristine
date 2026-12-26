@@ -263,6 +263,88 @@ const SHAPES: Record<GuideIconName, JSX.Element> = {
       <path d="M12 10v4M12 17h.01" />
     </>
   ),
+  pimple: (
+    <>
+      <path d="M3 17h4c1.5 0 2-1 2.5-2.5C10 13 10.8 12 12 12s2 1 2.5 2.5C15 16 15.5 17 17 17h4" />
+      <path d="M12 8.5V6M8 9.5L6.5 7.5M16 9.5l1.5-2" />
+      <path d="M3 21h18" />
+    </>
+  ),
+  search: (
+    <>
+      <path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13z" />
+      <path d="M15.3 15.3L21 21" />
+      <path d="M8.5 9.5h.01M12.5 9h.01M10.5 12.5h.01" />
+    </>
+  ),
+  cycle: (
+    <>
+      <path d="M20 11a8 8 0 0 0-14.5-3.5L4 9" />
+      <path d="M4 4v5h5" />
+      <path d="M4 13a8 8 0 0 0 14.5 3.5L20 15" />
+      <path d="M20 20v-5h-5" />
+    </>
+  ),
+  torso: (
+    <>
+      <path d="M9 3v2.5L4.5 7.5V13l2 1v7h11v-7l2-1V7.5L15 5.5V3" />
+      <path d="M12 9v8" />
+      <path d="M9.5 11h.01M14.5 13h.01M9.5 15.5h.01" />
+    </>
+  ),
+  microscope: (
+    <>
+      <path d="M9 4l4-1 2 7-4 1z" />
+      <path d="M14.5 7a6 6 0 0 1 1.5 11" />
+      <path d="M5 21h14M7 17h7" />
+      <path d="M12 11.5l.5 2" />
+    </>
+  ),
+  apple: (
+    <>
+      <path d="M12 8c-2-1.5-6.5-1.5-6.5 4 0 4.5 3 9 5 9 .8 0 1-.5 1.5-.5s.7.5 1.5.5c2 0 5-4.5 5-9 0-5.5-4.5-5.5-6.5-4z" />
+      <path d="M12 8c0-2.5 1-4 3-5" />
+    </>
+  ),
+  rings: (
+    <>
+      <path d="M9 9a6 6 0 1 1 0 12A6 6 0 0 1 9 9z" />
+      <path d="M15 9a6 6 0 1 1 0 12 6 6 0 0 1 0-12z" />
+      <path d="M7.5 6L9 4l1.5 2L9 8z" />
+    </>
+  ),
+  hourglass: (
+    <>
+      <path d="M6 3h12M6 21h12" />
+      <path d="M7 3v4l5 5 5-5V3M7 21v-4l5-5 5 5v4" />
+    </>
+  ),
+  sparkle: (
+    <>
+      <path d="M11 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" />
+      <path d="M19 3v4M17 5h4" />
+    </>
+  ),
+  razor: (
+    <>
+      <path d="M5 4h14v5H5z" />
+      <path d="M8 6.5h8" />
+      <path d="M12 9v3M10.5 12h3v9h-3z" />
+    </>
+  ),
+  comb: (
+    <>
+      <path d="M3 7h18v4H3z" />
+      <path d="M4.5 11v7M8 11v6M11.5 11v6M15 11v6M19.5 11v7" />
+    </>
+  ),
+  calcheck: (
+    <>
+      <path d="M4 6h16v14H4z" />
+      <path d="M4 10h16M8 3.5V7M16 3.5V7" />
+      <path d="M9 15l2 2 4-4" />
+    </>
+  ),
 };
 
 export function GuideIcon({ name, size = 24 }: { name: GuideIconName; size?: number }) {
