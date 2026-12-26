@@ -1,8 +1,6 @@
-import { hasAnalytics } from "@/lib/consent";
-
 /**
- * GA4 event helpers. Every helper is a no-op until analytics consent is
- * granted and gtag exists. No names, phone numbers or health details are
+ * GA4 event helpers. Until analytics consent is granted, Consent Mode v2
+ * (advanced) sends them as anonymous, cookie-free pings. No names, phone numbers or health details are
  * ever sent.
  */
 
@@ -24,7 +22,7 @@ export function sanitizedLocation(): string | undefined {
 }
 
 function send(event: string, params: Record<string, unknown> = {}) {
-  if (typeof window === "undefined" || !hasAnalytics() || typeof window.gtag !== "function") {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") {
     return;
   }
   window.gtag("event", event, { ...params, page_location: sanitizedLocation() });

@@ -14,8 +14,8 @@ export function CookieBanner() {
       <p className="cookie-h">Cookies</p>
       <p>
         We use essential cookies to keep this site working. With your permission we
-        also use analytics cookies to see how the site is used. You can change this
-        later from Cookie settings in the footer.
+        also use analytics cookies to see how the site is used. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you. You can
+        change this later from Cookie settings in the footer.
       </p>
       {view === "settings" && (
         <div className="cookie-opts">

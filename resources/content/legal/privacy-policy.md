@@ -53,7 +53,7 @@ You can ask to see your information, correct it, or withdraw consent for anythin
 
 ## Cookies and analytics
 
-This website uses no advertising cookies. If we add analytics later, we will update this page and ask for your consent where required.
+This website uses no advertising cookies. We use Google Analytics to see how the site is used. Analytics cookies are set only if you accept them. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you.
 
 ## Contact and grievances
 

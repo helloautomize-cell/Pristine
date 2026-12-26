@@ -5,16 +5,21 @@ import { useConsent } from "@/lib/consent";
 import { sanitizedLocation } from "@/lib/analytics";
 
 /**
- * Injects GA4 only after analytics consent. Consent Mode v2 defaults are set
- * before the tag loads, with ad_storage, ad_user_data and ad_personalization
- * always denied.
+ * GA4 with Consent Mode v2 (advanced): the tag loads on every visit with
+ * analytics_storage denied until the visitor accepts, so a visitor who has not
+ * accepted sends only anonymous, cookie-free pings. ad_storage, ad_user_data
+ * and ad_personalization are always denied.
  */
 export function AnalyticsLoader({ gaId }: { gaId?: string }) {
   const { consent } = useConsent();
 
   useEffect(() => {
-    if (!consent?.analytics || !gaId || typeof window === "undefined") return;
-    if (document.getElementById("ga4")) return;
+    if (!gaId || typeof window === "undefined") return;
+    const analytics_storage = consent?.analytics ? "granted" : "denied";
+    if (document.getElementById("ga4")) {
+      window.gtag?.("consent", "update", { analytics_storage });
+      return;
+    }
 
     window.dataLayer = window.dataLayer || [];
     window.gtag =
@@ -29,7 +34,8 @@ export function AnalyticsLoader({ gaId }: { gaId?: string }) {
       ad_storage: "denied",
       ad_user_data: "denied",
       ad_personalization: "denied",
-      analytics_storage: "granted",
+      analytics_storage,
+      wait_for_update: 500,
     });
     window.gtag("js", new Date());
     window.gtag("config", gaId, { page_location: sanitizedLocation() });
